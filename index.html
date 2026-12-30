@@ -1,192 +1,735 @@
-<!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ibrahim SOUMAHORO, consultant SIG senior et topographe</title>
-<meta name="description" content="Portfolio d'Ibrahim SOUMAHORO, consultant SIG senior, ingénieur géomaticien et topographe : un voyage sur la carte, de projet en projet.">
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibrahim SOUMAHORO · Consultant SIG senior et ingénieur géomaticien</title>
+<meta name="description" content="Explorez un profil altimétrique en 3D et six missions d’Ibrahim SOUMAHORO en géomatique, topographie, énergie et bases de données spatiales.">
 <link rel="canonical" href="https://ibrahsoumahoro.com/">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap">
+<link rel="preload" as="image" href="visuels/relief.webp" type="image/webp">
+<script>// Anciens liens directs vers la carte, les étapes et les fiches.
+{const h=location.hash;if(/^#(carte|projets|etape-\d+|projet-.+)$/.test(h))location.replace('carte.html'+location.search+h);else if(h==='#realisations')history.replaceState(null,'',location.pathname+location.search+'#missions')}</script>
+<meta name="theme-color" content="#05151e">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MiA1MiI+PHJlY3Qgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTIiIGZpbGw9IiMwNTE1MWUiLz48ZyBzdHJva2U9IiNmZmNmMzYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyLjY1IiBmaWxsPSJub25lIj48cGF0aCBkPSJNNSAyMiAxNyAxMGw3IDcgNi03IDE3IDE3LTE3IDE2LTYtNi02IDZMNSAzMGwxMi0xMiA3IDcgNi03IDkgOS05IDgtNi02LTYgNi01LTUgNC00Ii8+PHBhdGggZD0ibTI3IDI4IDMtMyAyIDItMiAyIi8+PC9nPjwvc3ZnPgo=">
 <style>
-:root{--ink:#06262f;--sea:#0b4a5a;--land:#dcebe4;--sun:#ffd02e;--red:#ff4b2b;--line:#d3dfe1;--mute:#4c666d}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,ol{margin:0}h1,h2{line-height:1;letter-spacing:-.03em}h2{font-size:clamp(34px,4.6vw,58px)}
-a{color:inherit}button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.in{max-width:1240px;margin:auto;padding-inline:max(18px,4vw)}
-nav{position:fixed;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;gap:12px;padding:10px max(14px,2.4vw);pointer-events:none}
-nav>*{pointer-events:auto;display:flex;gap:4px;background:#fff;border-radius:6px;padding:0 6px}
-nav a,#lang{min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center;padding:0 10px;text-decoration:none;font-weight:600;background:none;border:0;cursor:pointer}nav a:hover,#lang:hover{text-decoration:underline;text-underline-offset:4px}
-#v{position:relative;background:var(--sea)}
-#st{position:sticky;top:0;height:100svh;overflow:hidden}#cv{width:100%;height:100%;display:block}
-#pos{background:#06262fd9;border-radius:6px;padding:6px 12px 10px;position:absolute;right:max(14px,2.4vw);bottom:16px;color:#fff;font-variant-numeric:tabular-nums;font-size:15px;text-align:right}
-#pos i{display:block;height:7px;border:2px solid #fff;border-top:0;margin:2px 0 0 auto}
-#ra{background:#06262fd9;border-radius:6px;padding:8px 12px!important;position:absolute;right:max(14px,2.4vw);top:50%;transform:translateY(-50%);list-style:none;padding:0;display:grid;justify-items:end}
-#ra a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:34px;font-size:15px}#ra a::after{content:"";width:12px;height:12px;border:2px solid #fff;border-radius:50%}#ra a[aria-current]{font-weight:700}#ra a[aria-current]::after{background:var(--sun);border-color:var(--sun)}
-nav img{display:none;border-radius:50%;object-fit:cover}.hero{pointer-events:auto;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(20px,3vw,48px);align-items:center;padding:76px max(18px,4vw) 24px;background:radial-gradient(circle at 75% 45%,#0f5d6e,#06303b 75%)}
-#rf{background:#fff;color:var(--ink);border-radius:12px;padding:14px 20px 18px;display:grid;gap:8px;box-shadow:0 20px 70px #0000004d}.rh{display:flex;align-items:center;gap:12px;justify-content:space-between}.rh h2{font-size:24px}.sim{border:1.5px solid var(--ink);border-radius:6px;padding:3px 10px;font-size:15px}#r3{width:100%;height:clamp(170px,calc(100svh - 530px),460px);border-radius:8px;background:#0b4a5a;touch-action:pan-y;cursor:grab}#r3:active{cursor:grabbing}#rf .rt{font-size:15px;color:var(--mute);max-width:none;line-height:1.35}.rv{display:flex;gap:28px}.rv b{font-size:24px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-left:4px;display:inline-block;min-width:4.4ch}#rs{width:100%;height:auto;touch-action:pan-y;cursor:ew-resize}#rs text{font-size:14px;fill:var(--mute)}#rf input{appearance:none;background:none;width:calc(90.67% + 24px);margin:0 0 0 calc(7.33% - 12px);height:34px;cursor:ew-resize}#rf input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:var(--ink)}#rf input::-moz-range-track{height:6px;border-radius:3px;background:var(--ink)}#rf input::-webkit-slider-thumb{appearance:none;width:24px;height:24px;margin-top:-9px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 0 0 1.5px var(--ink)}#rf input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 0 0 1.5px var(--ink)}#rf .btn{border:0;cursor:pointer;justify-content:center;min-height:46px;font-size:16px}
-.film{pointer-events:auto;background:#fff;color:var(--ink)}.film .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:24px clamp(28px,5vw,72px);align-items:center}.film h2{font-size:clamp(32px,3.6vw,50px);margin-bottom:14px}.fv{position:relative}.fv video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:#06262f}.fv .btn{position:absolute;left:5.8%;bottom:7%;border:0;cursor:pointer;white-space:nowrap}.fv .btn[hidden]{display:none}
-#qt{position:absolute;left:max(14px,2.4vw);bottom:16px;background:var(--ink);color:#fff;border-radius:6px;min-height:44px;display:flex;align-items:center;padding:0 16px;font-weight:700;text-decoration:none;visibility:hidden;z-index:1}#qt.on{visibility:visible}#qt::before{content:"×";font-size:22px;line-height:1;margin-right:9px;color:var(--sun)}
-.steps{position:relative;margin-top:-100svh;pointer-events:none}
-.step{min-height:112svh;display:flex;align-items:center;padding:80px max(14px,4vw)}
-.step:first-child{min-height:115svh;flex-direction:column;align-items:stretch;padding:0 0 60svh}.open .role{max-width:none;font-size:clamp(26px,3vw,40px);font-weight:700;line-height:1.1;color:var(--sun)}
-.six{pointer-events:auto;background:#edf3f1;color:var(--ink);padding:clamp(56px,8vw,104px) 0}.six h2{margin-bottom:28px}.six .sb{display:grid;grid-template-columns:.85fr 1.05fr 1.35fr 38px;gap:8px 32px;align-items:baseline;width:100%;text-align:left;background:none;border:0;padding:20px 0;cursor:pointer}.six .sw{border-top:2px solid var(--ink)}.six .sw:last-child{border-bottom:2px solid var(--ink)}.six .dm{margin:-6px 0 20px}.six .dm::before{color:inherit}.six b{font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-.02em}.six span:nth-child(2){font-weight:600}.six .sb::after{content:"→";font-size:22px;line-height:38px;width:38px;text-align:center;border-radius:6px;background:var(--sun);transition:transform .2s}.six .sb:hover::after{transform:translateX(6px)}.six .sb:hover b{text-decoration:underline;text-underline-offset:4px}
-.card{pointer-events:auto;background:#fff;border-radius:8px;padding:26px 28px;width:min(440px,100%)}
-.card h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:8px}.card>p{margin-bottom:14px}.card small{font-size:15px;font-weight:600;color:var(--mute)}
-.pw{border-top:1px solid var(--line)}.dm{min-height:44px;padding:6px 16px;margin:0 0 14px;border:2px solid var(--ink);border-radius:6px;background:none;font-weight:700;cursor:pointer}.dm::before{content:"▶";font-size:.75em;margin-right:9px;color:var(--red)}.dm:hover{background:var(--ink);color:#fff}
-.pj{display:block;width:100%;text-align:left;background:none;border:0;padding:12px 34px 12px 0;cursor:pointer;position:relative}.pj b{display:block;font-size:19px;line-height:1.2}.pj span{display:block;font-size:15px;color:var(--mute)}.pj::after{content:"→";position:absolute;right:4px;top:12px;font-size:20px;color:var(--red)}.pj:hover b{text-decoration:underline;text-underline-offset:3px}
-.open{pointer-events:auto;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:18px;align-items:flex-start}
-.open h1{font-size:clamp(48px,6.7vw,112px);line-height:.88;letter-spacing:-.05em}.open p{font-size:20px;line-height:1.45;max-width:40ch}
-.cta{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:6px;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none}.btn.o{background:var(--ink);color:#fff}
-section{padding-block:clamp(56px,7vw,100px)}
-.bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin:26px 0 20px}
-#f,#ct{display:flex;flex-wrap:wrap;gap:8px}#f button,#ct button{min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--ink);background:#fff;cursor:pointer}#f button[aria-pressed=true],#ct button[aria-pressed=true]{background:var(--ink);color:#fff}
-#q{min-height:44px;width:min(100%,330px);padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:#fff}
-.ex{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:28px;align-items:start}#mb{position:relative;height:min(640px,76svh);border-radius:8px;overflow:hidden;background:var(--sea)}#mc{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}#mc.g{cursor:grabbing}.zz{position:absolute;right:12px;top:12px;display:grid;gap:6px}.zz button{width:46px;height:46px;border:0;border-radius:6px;background:#fff;font-size:24px;font-weight:600;cursor:pointer}#ml{max-height:min(640px,76svh);overflow:auto}.lp{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:52px;align-items:center;padding:8px 12px;border:0;border-top:1px solid var(--line);background:none;text-align:left;font-size:20px;font-weight:700;cursor:pointer}.lp:hover{background:#e9f0ee}.lp[aria-expanded=true]{background:var(--ink);color:#fff;border-radius:6px}.lm{padding:0 12px 10px}.lm .pw:first-child{border-top:0}
-#l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 36px}
-.yel{background:#edf3f1}.sk h3::before{content:"";display:block;width:34px;height:5px;border-radius:3px;background:var(--sun);margin-bottom:14px}.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px 36px;margin-top:34px}.sk h3{font-size:22px;line-height:1.15;margin-bottom:8px}
-.me{display:flex;gap:22px;align-items:center;margin:26px 0 34px}.me img{width:120px;height:120px;border-radius:8px}.me p{max-width:62ch}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:36px 56px}.cols h3{font-size:24px;margin-bottom:10px}.cols ul{list-style:none;padding:0}.cols li{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px}.cols li b{display:block}
-.end{background:var(--sea);color:#fff}.end h2{margin-bottom:26px;overflow-wrap:anywhere}
-footer{background:var(--ink);color:#c5d7db;font-size:15px;padding-block:20px}
-#sh{width:max(70vw,min(760px,94vw));max-width:none;height:min(90dvh,1000px);max-height:none;margin:auto;border:0;border-radius:12px;padding:0;background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 20px 80px #06262f80}
-dialog::backdrop{background:#06262fb8}#sh[open]{display:flex}#sw{display:flex;flex-direction:column;width:100%}#dc{position:relative;overflow:auto;overscroll-behavior:contain;padding:22px clamp(18px,4vw,56px) 36px;flex:1}#dc>p,#dc>ul{max-width:72ch}html.lk{overflow:hidden}
-#sh .kf{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:16px 44px;max-width:none}#sh .kf li{margin:0;font-size:16px;color:var(--mute)}.kf b{display:block;font-size:clamp(30px,3.4vw,44px);line-height:1.05;letter-spacing:-.03em;color:var(--ink)}.six em{display:block;font-style:normal;font-weight:700;margin-top:6px}
-.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}.gal figure:first-child,.gal figure:last-child:nth-child(2){grid-column:1/-1}.gal button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:8px;background:#edf3f1;cursor:zoom-in;overflow:hidden;position:relative}.gal img{display:block;width:100%;height:auto;max-height:66dvh;object-fit:contain}.gal button::after{content:attr(data-t);position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;border-radius:6px;padding:6px 12px;font-size:15px;font-weight:600}
-#lb{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#06262f;color:#fff}#lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}#lb .ctl{border:0}#lb .ctl button{background:var(--ink);color:#fff;border-color:#ffffff80}#lb button:disabled{opacity:.35;cursor:default}#lz{overflow:auto;display:grid;place-items:center;overscroll-behavior:contain}#lz img{display:block;max-width:100%;max-height:100%;cursor:zoom-in;background:#fff}#lz.z{place-items:start}#lz.z img{max-width:none;max-height:none;cursor:zoom-out}#lc{padding:12px 18px 18px;text-align:center}
-#sh h2{font-size:clamp(30px,4vw,42px);margin:6px 0 12px}#sh .cl{background:var(--ink);color:#fff;border-radius:6px;padding:10px 14px;margin:0 0 14px;font-size:15px}.cl b{display:block;font-size:19px;line-height:1.3}#sh figure{margin:0}#sh figcaption{font-size:15px;color:var(--mute);margin-top:8px}#demo{background:#e9f0ee;border-radius:8px;padding:18px 20px;margin-top:20px}#demo h3{margin:0 0 10px!important;color:var(--ink)!important}#demo svg{display:block;width:100%;height:auto;margin:10px 0}#demo label{display:flex;align-items:center;gap:12px;min-height:44px}#demo input{accent-color:var(--red)}#demo input[type=range]{flex:1}#demo input[type=checkbox]{width:22px;height:22px}#demo output{display:block;font-weight:700;margin:6px 0}#demo .note{font-size:15px;color:var(--mute)}.lots{display:flex;gap:8px;flex-wrap:wrap}.lots button{min-height:44px;padding:6px 14px;border:1px solid var(--ink);border-radius:6px;background:#fff;cursor:pointer}.lots [aria-pressed=true]{background:var(--ink);color:#fff}.lot{fill:#fff;stroke:#06262f;stroke-width:1.5}.house{fill:#9db4ba}#demo [data-plot] text{text-anchor:middle;font-size:17px;font-weight:600}#demo [data-plot]{cursor:pointer}.chosen .lot{fill:#ffd02e}.chosen .house{fill:#06262f}
-#sh ul{padding-left:20px}#sh li{margin:4px 0}#sh h3{font-size:19px;color:#b92c12;margin:20px 0 2px}.tools{font-weight:600;border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
-.ctl{display:flex;gap:8px;align-items:center;padding:12px clamp(12px,4vw,56px);border-bottom:1px solid var(--line);flex:none}.ctl span{margin-right:auto;font-weight:600}.ctl button{width:46px;height:46px;border-radius:6px;border:1px solid var(--ink);background:#fff;font-size:21px;cursor:pointer}
-#nx{width:100%;border:0;border-radius:8px;background:var(--sun);text-align:left;padding:16px 20px;margin-top:24px;cursor:pointer}#nx b{display:block;font-size:22px;line-height:1.2}
-@media(max-width:800px){#depart h1{font-size:9.4vw;white-space:nowrap}.ex{grid-template-columns:1fr;gap:14px}#mb{height:58svh}#ml{max-height:none}#ra{display:none}.step{align-items:flex-end;padding-bottom:calc(25svh + 14px)}.step:first-child{padding-bottom:50svh}.six .sb{grid-template-columns:1fr 38px;padding:18px 0}.six .sb>*{grid-column:1}.six .sb::after{grid-column:2;grid-row:1}.card .pw:nth-of-type(n+4){display:none}nav{padding-inline:10px}nav a,#lang{padding:0 7px;font-size:15px;min-width:40px;white-space:nowrap}nav>*{padding:0 3px}.card{padding:20px 20px 8px;width:100%}.film .in{grid-template-columns:1fr}.hero{grid-template-columns:1fr;gap:20px;padding:84px 14px 20px;align-items:start}.open{gap:12px}.open p{font-size:18px}.open .cta{gap:8px}#rf{padding:12px 14px 16px;gap:6px}#rs text{font-size:20px}#r3{height:clamp(170px,30svh,250px)}nav img{display:block}.nm span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}#qt{bottom:auto;top:66px;left:10px;font-size:15px;padding:0 12px}#pos{bottom:auto;top:66px}#sh{width:100vw;height:100dvh;border-radius:0}.gal{grid-template-columns:1fr}.me{align-items:flex-start;flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#sh{transition:none}}
-@media(max-width:370px){nav{gap:6px;padding-inline:6px}nav a,#lang{font-size:13px;padding:0 5px}}
-</style></head><body>
-<nav aria-label="Principale"><div class="nm"><a href="#depart"><img src="portrait.jpg" alt="" width="34" height="34"><span>Ibrahim SOUMAHORO</span></a></div><div><a href="#realisations" data-en="Work">Réalisations</a><a href="#carte" data-en="Map">Carte</a><a href="#parcours" data-en="Background">Parcours</a><a href="#contact">Contact</a><button id="lang" type="button">EN</button></div></nav>
-<main><div id="v"><div id="st"><canvas id="cv" role="img" aria-label="Carte du voyage, d'Abidjan à Tunis, puis à la France"></canvas><ol id="ra"></ol><a id="qt" href="#realisations" data-en="Leave the journey">Quitter le voyage</a><div id="pos"></div></div><div class="steps" id="sp"></div></div>
-<section id="carte"><div class="in"><h2 data-en="Explore my assignments">Explorer mes missions</h2><div class="bar"><div id="ct" role="group" aria-label="Pays"></div></div><div class="ex"><div id="mb"><canvas id="mc" tabindex="0"></canvas><div class="zz"><button type="button" id="zi">+</button><button type="button" id="zo">−</button></div></div><div id="ml"></div></div></div></section>
-<section id="projets" style="padding-top:0;scroll-margin-top:84px"><div class="in"><h2 data-en="All projects">Tous les projets</h2><div class="bar"><div id="f" role="group" aria-label="Thèmes"></div><input id="q" type="search"></div><div id="l"></div><p id="none" hidden data-en="No project matches this search.">Aucun projet ne correspond à cette recherche.</p></div></section>
-<section class="yel"><div class="in"><h2 data-en="Skills">Compétences</h2><div class="sk" id="s"></div></div></section>
-<section id="parcours"><div class="in"><h2 data-en="Background">Parcours</h2><div class="me"><img src="portrait.jpg" alt="Portrait d'Ibrahim SOUMAHORO" width="200" height="200"><p data-en="I started with land surveys in Abidjan. From Tunis to France, I then specialised in mapping applications and spatial databases. I now work as a senior GIS consultant in France.">J’ai commencé par les levés topographiques à Abidjan. De Tunis à la France, je me suis ensuite spécialisé dans les applications cartographiques et les bases de données spatiales. Aujourd’hui, je suis consultant SIG senior en France.</p></div><div class="cols"><div><h3 data-en="Experience">Expérience</h3><ul id="xp"></ul></div><div><h3 data-en="Education">Formation</h3><ul id="ed"></ul></div></div></div></section>
-<section class="end" id="contact"><div class="in"><h2><a href="mailto:iblosoum@gmail.com">iblosoum@gmail.com</a></h2><div class="cta"><a class="btn" href="https://www.linkedin.com/in/ibrahim-soumahoro-b91651182/">LinkedIn</a><a class="btn cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf" data-en="My CV (PDF)">Mon CV (PDF)</a></div></div></section></main>
-<footer><div class="in">© 2026 Ibrahim SOUMAHORO. <span data-en="Base map: Natural Earth. For projects located only by country or region, the position is indicative.">Fond de carte : Natural Earth. Pour les projets situés seulement par pays ou région, la position est indicative.</span></div></footer>
-<dialog id="sh" aria-labelledby="dt"><div id="sw"><div class="ctl"><span id="n"></span><button id="pv" type="button" aria-label="Projet précédent">←</button><button id="nt" type="button" aria-label="Projet suivant">→</button><button id="x" type="button" aria-label="Fermer">×</button></div><div id="dc" tabindex="-1"></div></div></dialog>
-<dialog id="lb"><div class="ctl"><span id="ln"></span><button id="lp" type="button">←</button><button id="lx" type="button">→</button><button id="lm" type="button">+</button><button id="lq" type="button">×</button></div><div id="lz"></div><p id="lc"></p></dialog>
-<script src="contenu.js"></script><script src="fond.js"></script><script src="demos.js"></script><script src="relief.js"></script>
-<script>{
-// Étapes : lieu tel qu'il figure dans les fiches, position, largeur visible en degrés, pays mis en avant.
-const E=[
-{t:['Départ','Start'],c:[8,24],w:62},
-{k:'Abidjan, Côte d’Ivoire',t:['Abidjan','Abidjan'],c:[-4.02,5.34],w:9,n:"Côte d'Ivoire",x:['2015 – 2018. Mes premiers levés, au cabinet de géomètre expert SOLAM.','2015 – 2018. My first surveys, at SOLAM, a licensed land surveying firm.']},
-{k:'Bondoukou, Côte d’Ivoire',t:['Bondoukou','Bondoukou'],c:[-2.8,8.04],w:8,n:"Côte d'Ivoire",x:['2017. Donner un nom à chaque rue.','2017. Giving every street a name.']},
-{k:'Côte d’Ivoire',t:['Côte d’Ivoire','Côte d’Ivoire'],c:[-5.5,7.6],w:14,n:"Côte d'Ivoire",x:['2017. Une plateforme pour suivre les dossiers fonciers.','2017. A platform for tracking land files.']},
-{k:'Tunis, Tunisie',t:['Tunis','Tunis'],c:[10.18,36.8],w:9,n:'Tunisia',x:['2018 – 2021. Diplôme d’ingénieur en géomatique et topographie à l’ESAT.','2018 – 2021. Engineering degree in geomatics and surveying at ESAT.']},
-{k:'Caen la mer, France',t:['Caen','Caen'],c:[-.37,49.18],w:8,n:'France',x:['2021. Projet de fin d’études.','2021. Graduation project.']},
-{k:'Paris-Saclay',f:1,t:['Paris-Saclay','Paris-Saclay'],c:[2.17,48.71],w:7,n:'France',x:['2021 – 2022. Mastère spécialisé SILAT à AgroParisTech, en alternance au bureau d’études techniques Groupe NAT, aux Ulis, comme chargé d’études SIG.','2021 – 2022. Advanced Master’s degree in GIS (SILAT) at AgroParisTech, combined with work as a GIS analyst at Groupe NAT, a technical design office in Les Ulis.']},
-{k:'France',t:['France','France'],c:[2.5,46.6],w:18,n:'France',x:['Énergie, foncier, réseaux : des outils SIG pour des équipes métier.','Energy, land, utilities: GIS tools for operational teams.']},
-{k:'Niort Agglo, France',t:['Niort Agglo','Niort Agglo'],c:[-.46,46.32],w:8,n:'France',x:['2026. Migrer une géodatabase et étudier le réseau d’eau.','2026. Migrating a geodatabase and studying the water network.']},
-{k:'Fuveau, France',t:['Fuveau','Fuveau'],c:[5.54142,43.47722],w:8,n:'France',x:['Au siège de Tenergie : où implanter un projet d’énergie ?','Home of Tenergie: where can an energy project be built?']},
-{k:['Paris, France','Paris La Défense'],t:['Paris','Paris'],c:[2.35,48.86],w:6,n:'France',x:['Des terrains de l’État aux immeubles de La Défense.','From state-owned land to the buildings of La Défense.']},
-{k:'Boulogne-Billancourt, France',t:['Boulogne-Billancourt','Boulogne-Billancourt'],c:[2.24,48.835],w:6,n:'France',x:['Pour Idex Énergies : réseaux, énergie et prospection foncière.','For Idex Énergies: utilities, energy and land prospecting.']},
-{k:'Valenciennes, France',t:['Valenciennes','Valenciennes'],c:[3.52,50.36],w:6,n:'France',x:['De l’adresse au bon bureau de vote.','From an address to the right polling station.']}];
-E.forEach(e=>e.p=P.filter(p=>[].concat(e.k).includes(p.fr[1])));
-const still=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('cv'),g=cv.getContext('2d'),R=Math.PI/180;
-const my=l=>-Math.log(Math.tan(Math.PI/4+l*R/2))/R,ly=y=>(2*Math.atan(Math.exp(-y*R))-Math.PI/2)/R;
-const land=LAND.features.map(f=>{const d=new Path2D();for(const p of f.geometry.coordinates)for(const r of p){r.forEach((c,i)=>i?d.lineTo(c[0],my(c[1])):d.moveTo(c[0],my(c[1])));d.closePath()}return[f.properties.n,d]});
-const grid=new Path2D();for(let x=-180;x<=180;x+=5){grid.moveTo(x,my(-70));grid.lineTo(x,my(75))}for(let y=-70;y<=75;y+=5){grid.moveTo(-180,my(y));grid.lineTo(180,my(y))}
-let W=1,H=1,th='',cur=null,cam=null,raf=0,go=null,mid=0,last=0;
-// Ibrahim voyage sur la carte : son portrait, cadré sur le visage, suit l'itinéraire.
-const face=new Image;face.onload=()=>{ask();op.ask()};face.src='portrait.jpg';
-const pin=(g,x,y,f)=>{const cy=y-f-16;g.fillStyle='#ff4b2b';g.beginPath();g.moveTo(x-13,cy+f-3);g.lineTo(x,y-1);g.lineTo(x+13,cy+f-3);g.fill();g.beginPath();g.arc(x,cy,f+3,0,7);g.fill();g.beginPath();g.arc(x,cy,f,0,7);g.fillStyle='#fff';g.fill();if(face.naturalWidth){g.save();g.beginPath();g.arc(x,cy,f-2,0,7);g.clip();g.drawImage(face,40,22,106,106,x-f+2,cy-f+2,2*f-4,2*f-4);g.restore()}};
-const mob=()=>W<800,view=e=>[e.c[0],my(e.c[1]),Math.log((mob()?W:W*.62)/e.w)];
-function prog(){const y=scrollY,s=[...$('sp').children].map(d=>d.offsetTop+$('v').offsetTop+d.offsetHeight/2-innerHeight/2);s[0]=Math.max(0,$('depart').offsetHeight-innerHeight*1.1);let i=0;while(i<s.length-1&&y>=s[i+1])i++;if(i===s.length-1)return i;const t=(y-s[i])/(s[i+1]-s[i]);return i+Math.max(0,Math.min(1,mob()?(t-.36)/.6:(t-.14)/.72))}
-const ease=t=>{t=Math.max(0,Math.min(1,t));return t*t*t*(t*(6*t-15)+10)};
-function mix(q){const i=Math.min(E.length-2,Math.floor(q)),t=ease(q-i),a=view(E[i]),b=view(E[i+1]),m=(a[2]+b[2])/2,d=Math.hypot(a[0]-b[0],a[1]-b[1])||1,z=Math.min(m,Math.log(W*(mob()?.7:.5)/d));
-return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t+4*t*(1-t)*(z-m)]}
-// Deux lissages successifs, réglés sur le temps écoulé : le mouvement reste continu quel que soit le défilement ou l'écran.
-function draw(now){raf=0;const aim=prog(),dt=Math.min(.05,Math.max(.004,(now-last)/1000||.016));last=now;
-if(go===null||still)go=mid=aim;else{const s=1-Math.exp(-dt/.12),v=Math.max(2.5,Math.abs(aim-go)*2.2)*dt,lim=d=>Math.max(-v,Math.min(v,d));mid+=lim((aim-mid)*s);go+=lim((mid-go)*s);if(Math.abs(aim-go)+Math.abs(aim-mid)<.0006)go=mid=aim}
-const q=go,far=go!==aim;cam=mix(q);
-const k=Math.exp(cam[2]),r=Math.min(devicePixelRatio||1,2),ox=(mob()?.5:.62)*W,oy=(mob()?.22+.1*ease(q):.5)*H,X=x=>ox+(x-cam[0])*k,Y=y=>oy+(y-cam[1])*k;
-g.setTransform(r,0,0,r,0,0);g.fillStyle='#0b4a5a';g.fillRect(0,0,W,H);
-g.setTransform(k*r,0,0,k*r,(ox-cam[0]*k)*r,(oy-cam[1]*k)*r);g.lineWidth=1/k;g.strokeStyle='#ffffff1c';g.stroke(grid);
-const A=Math.round(q);g.lineJoin='round';
-for(const[n,d]of land){g.fillStyle='#2a6f74';g.fill(d);g.strokeStyle='#0b4a5a';g.lineWidth=1.1/k;g.stroke(d);let o=0;E.forEach((e,i)=>{if(e.n===n)o+=Math.max(0,1-Math.abs(q-i))});if(o>.01){g.globalAlpha=ease(o);g.fillStyle='#a5d0c3';g.fill(d);g.strokeStyle='#ffd02e';g.lineWidth=2/k;g.stroke(d);g.globalAlpha=1}}
-g.setTransform(r,0,0,r,0,0);
-const pt=e=>[X(e.c[0]),Y(my(e.c[1]))];
-// itinéraire : tracé au fil du défilement
-const arc=(a,b,t)=>{const mx=(a[0]+b[0])/2-(b[1]-a[1])*.16,m2=(a[1]+b[1])/2+(b[0]-a[0])*.16,u=1-t;return[u*u*a[0]+2*u*t*mx+t*t*b[0],u*u*a[1]+2*u*t*m2+t*t*b[1]]};
-g.lineWidth=4;g.strokeStyle='#ff4b2b';g.lineCap='round';let tip=pt(E[1]);
-for(let i=1;i<E.length-1;i++){const f=ease(q-i);if(f<=0)break;const a=pt(E[i]),b=pt(E[i+1]);g.beginPath();g.moveTo(...a);for(let j=1;j<=40;j++){tip=arc(a,b,f*j/40);g.lineTo(...tip)}g.stroke()}
-g.font='600 16px "Familjen Grotesk",sans-serif';g.textBaseline='middle';const used=[-30,-58].map(d=>[tip[0]-34,tip[1]+d,68]);
-E.map((e,i)=>[e,i]).slice(1).sort((a,b)=>(b[1]===A)-(a[1]===A)).forEach(([e,i])=>{const[x,y]=pt(e);if(x<-80||x>W+80||y<-40||y>H+40)return;const c=i===A,o=pt(E[A]);if(!c&&A&&Math.hypot(x-o[0],y-o[1])<34)return;
-g.beginPath();g.arc(x,y,c?10:6,0,7);g.fillStyle=c?'#ff4b2b':'#06262f';g.fill();g.lineWidth=3;g.strokeStyle='#fff';g.stroke();
-const s=e.t[+en],w=g.measureText(s).width+16,bx=x+16;if(used.some(u=>bx<u[0]+u[2]&&bx+w>u[0]&&Math.abs(y-u[1])<28))return;used.push([bx,y,w]);g.fillStyle=c?'#06262f':'#ffffffe6';g.fillRect(bx,y-14,w,28);g.fillStyle=c?'#fff':'#06262f';g.fillText(s,bx+8,y+1)});
-pin(g,...tip,mob()?27:32);
-const la=ly(cam[1]),kmpx=111.32*Math.cos(la*R)/k,n=[1000,500,200,100,50,20,10].find(v=>v/kmpx<170)||10,fm=v=>Math.abs(v).toLocaleString(en?'en':'fr',{minimumFractionDigits:2,maximumFractionDigits:2});
-$('pos').innerHTML=`${fm(la)}° ${la<0?'S':'N'}, ${fm(cam[0])}° ${cam[0]<0?(en?'W':'O'):'E'}<br>${n} km<i style="width:${n/kmpx}px"></i>`;
-$('qt').classList.toggle('on',A>0&&!cur);$('ra').querySelectorAll('a').forEach((a,i)=>i===A?a.setAttribute('aria-current','step'):a.removeAttribute('aria-current'));
-if(far)ask()}
-function ask(){if(!raf)raf=requestAnimationFrame(draw)}
-function size(){const b=$('st').getBoundingClientRect(),r=Math.min(devicePixelRatio||1,2);W=b.width;H=b.height;cv.width=W*r;cv.height=H*r;go=null;ask()}
-const dem=p=>DEMOS.includes(p.id)?`<button type="button" class="dm" data-id="${p.id}" data-demo>${en?'Try the demo':'Voir la démo'}</button>`:'';
-const btn=p=>`<div class="pw"><button type="button" class="pj" data-id="${p.id}"><b>${tx(p)[0]}</b><span>${tx(p)[1]}${p.year?', '+yr(p):''}. ${tx(p)[2]}</span>${p.client?`<span>Client${en?'':' '}: ${p.client[+en]}</span>`:''}</button>${dem(p)}</div>`;
-function list(){const A=P.filter(p=>found(p,th,$('q').value));for(const b of $('f').children)b.setAttribute('aria-pressed',b.dataset.v===th);$('none').hidden=A.length>0;$('l').innerHTML=A.map(btn).join('')}
-const jr=[...E.flatMap(e=>e.p),...P.filter(p=>!E.some(e=>e.p.includes(p)))];
-const nxt=k=>jr[(jr.indexOf(cur)+k+jr.length)%jr.length];
-const pics=p=>[p.img,p.img2,p.img3].filter(Boolean);
-function show(p){cur=p;$('x').setAttribute('aria-label',en?'Close':'Fermer');$('pv').setAttribute('aria-label',en?'Previous project':'Projet précédent');$('nt').setAttribute('aria-label',en?'Next project':'Projet suivant');const a=tx(p);$('n').textContent=(jr.indexOf(p)+1)+' / '+jr.length;$('dc').innerHTML=`<p>${a[1]}${p.year?', '+yr(p):''}. ${a[2]}</p><h2 id="dt">${a[0]}</h2>${p.client?`<p class="cl">Client<b>${p.client[+en]}</b></p>`:''}<p>${a[3]}</p>${p.kf?`<ul class="kf">${p.kf.map(k=>`<li><b>${k[+en]}</b>${k[2+en]}</li>`).join('')}</ul>`:''}${pics(p).length?`<div class="gal">${pics(p).map((m,i)=>`<figure><button type="button" data-pic="${i}" data-t="${en?'Enlarge':'Agrandir'}"><img src="visuels/${m[+en]}.webp" width="${m[4]}" height="${m[5]}" alt="${m[2+en]}"></button><figcaption>${m[2+en]}</figcaption></figure>`).join('')}</div>`:''}${DEMOS.includes(p.id)?'<div id="demo"></div>':''}${parts(p)}<button id="nx" type="button">${en?'Next stop':'Prochaine étape'}<b>${tx(nxt(1))[0]}</b></button>`;demo(p.id);$('nx').onclick=()=>show(nxt(1));if(!$('sh').open)$('sh').showModal();document.documentElement.classList.add('lk');$('dc').scrollTop=0;history.replaceState(null,'','#projet-'+p.id);ask()}
-let back=null;
-function hide(){$('sh').close()}
-$('sh').addEventListener('close',()=>{cur=null;document.documentElement.classList.remove('lk');history.replaceState(null,'',location.pathname+location.search);if(back?.isConnected)back.focus({preventScroll:true})});
-const film=()=>{const l=en?'en':'fr';return`<section class="film"><div class="in"><div><h2>${en?'My career in 30 seconds':'Mon parcours en 30 secondes'}</h2><p>${en?'From my first surveys in Abidjan to GIS applications in France. Video without sound.':'De mes premiers levés à Abidjan aux applications SIG en France. Vidéo sans son.'}</p></div><div class="fv"><video src="video/presentation-${l}.mp4" poster="video/presentation-${l}.webp" width="1920" height="1080" preload="none" muted playsinline aria-label="${en?'Video introduction to Ibrahim SOUMAHORO':'Vidéo de présentation d’Ibrahim SOUMAHORO'}"></video><button type="button" class="btn" data-film>▶&ensp;${en?'Watch the video':'Voir la vidéo'}</button></div></div></section>`};
-const six=()=>`<section class="six" id="realisations"><div class="in"><h2>${en?'Six major projects':'Six réalisations majeures'}</h2>${M.map(m=>{return`<div class="sw"><button class="sb" type="button" data-id="${m[0]}"><b>${m[1+en]}</b><span>${m[3+en]}</span><span>${m[5+en]}${(k=>k?`<em>${k.map(x=>x[+en]+' '+x[2+en]).join(', ')}</em>`:'')(P.find(p=>p.id===m[0]).kf)}</span></button>${dem({id:m[0]})}</div>`}).join('')}<a class="btn o" style="margin-top:28px" href="#projets">${en?`See all ${P.length} projects`:`Voir les ${P.length} projets`}</a></div></section>`;
-// Carte libre : on déplace, on zoome, on ouvre les missions d'un lieu.
-const CT=[['','Toutes','All',[3,30],62],['France','France','France',[2.4,46.7],16.5],['Tunisia','Tunisie','Tunisia',[9.6,34.2],13],["Côte d'Ivoire",'Côte d’Ivoire','Côte d’Ivoire',[-5.5,7.5],9]];
-const mg=$('mc').getContext('2d'),LO=E.slice(1).filter(e=>e.p.length||e.f);let ce='',lo=null,fm=0,mw=1,mh=1,mv=null,mt=null,mf=0;
-const fit=(c,h)=>[c[0],my(c[1]),Math.log(Math.min(mh/h,mw/h/.8))],mask=()=>{if(!mf)mf=requestAnimationFrame(md)};
-const mp=e=>[mw/2+(e.c[0]-mv[0])*Math.exp(mv[2]),mh/2+(my(e.c[1])-mv[1])*Math.exp(mv[2])];
-function md(){mf=0;if(!mv)return;let far=0;if(mt){mv=mv.map((c,i)=>{const d=mt[i]-c;far=Math.max(far,Math.abs(d)*(i<2?Math.exp(mv[2]):200));return c+d*(still?1:.16)});if(far<.4)mt=null}
-const k=Math.exp(mv[2]),r=Math.min(devicePixelRatio||1,2);mg.setTransform(r,0,0,r,0,0);mg.fillStyle='#0b4a5a';mg.fillRect(0,0,mw,mh);mg.setTransform(k*r,0,0,k*r,(mw/2-mv[0]*k)*r,(mh/2-mv[1]*k)*r);
-for(const[n,d]of land){const m=CT.some(c=>c[0]===n);mg.fillStyle=m&&(!ce||ce===n)?'#a5d0c3':'#2a6f74';mg.fill(d);mg.strokeStyle='#0b4a5a';mg.lineWidth=1.1/k;mg.stroke(d)}
-for(const[n,d]of land)if(CT.some(c=>c[0]===n)&&(!ce||ce===n)){mg.strokeStyle='#ffd02e';mg.lineWidth=2/k;mg.stroke(d)}
-mg.setTransform(r,0,0,r,0,0);mg.textBaseline='middle';const used=[];
-[...LO].sort((a,b)=>(b===lo)-(a===lo)||(a.f||0)-(b.f||0)).forEach(e=>{const[x,y]=mp(e),on=e===lo,R=on?17:14;if(x<-40||x>mw+40||y<-40||y>mh+40)return;if(used.some(u=>Math.hypot(u[0]-x,u[1]-y)<20)&&!on)return;
-mg.beginPath();mg.arc(x,y,R,0,7);mg.fillStyle=on?'#ff4b2b':'#06262f';mg.fill();mg.lineWidth=3;mg.strokeStyle='#fff';mg.stroke();mg.fillStyle='#fff';mg.font='700 15px "Familjen Grotesk",sans-serif';mg.textAlign='center';e.f?(mg.beginPath(),mg.arc(x,y,5,0,7),mg.fill()):mg.fillText(e.p.length,x,y+1);mg.textAlign='left';
-const s=e.t[+en],w=mg.measureText(s).width+14,bx=x+R+5;const hit=!on&&LO.some(o=>{if(o===e)return;const q=mp(o);return q[0]>bx-15&&q[0]<bx+w+15&&Math.abs(q[1]-y)<28})||used.some(u=>u[2]&&bx<u[2]+u[3]&&bx+w>u[2]&&Math.abs(y-u[1])<26);used.push(hit?[x,y]:[x,y,bx,w]);if(hit)return;mg.fillStyle=on?'#06262f':'#ffffffee';mg.fillRect(bx,y-13,w,26);mg.fillStyle=on?'#fff':'#06262f';mg.fillText(s,bx+7,y+1)});if(mt)mask()}
-function ms(){const b=$('mb').getBoundingClientRect(),r=Math.min(devicePixelRatio||1,2);mw=b.width;mh=b.height;$('mc').width=mw*r;$('mc').height=mh*r;const c=CT.find(c=>c[0]===ce);mv=lo?[lo.c[0],my(lo.c[1]),mv?mv[2]:5]:fit(c[3],c[4]);mt=null;mask()}
-function mlist(){$('mc').setAttribute('aria-label',en?'Interactive map of assignments. The list beside it gives the same places.':'Carte interactive des missions. La liste à côté donne les mêmes lieux.');$('zi').setAttribute('aria-label',en?'Zoom in':'Zoomer');$('zo').setAttribute('aria-label',en?'Zoom out':'Dézoomer');
-$('ct').innerHTML=CT.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]===ce}">${c[1+en]}</button>`).join('');
-$('ml').innerHTML=LO.filter(e=>!ce||e.n===ce).sort((a,b)=>fm&&mob()?(b===lo)-(a===lo):0).map(e=>{const i=LO.indexOf(e);return`<button type="button" class="lp" data-l="${i}" aria-expanded="${e===lo}"><span>${e.k==='France'?(en?'Across France':'France entière'):e.k==='Côte d’Ivoire'?(en?'Across Côte d’Ivoire':'Côte d’Ivoire entière'):e.t[+en]}</span><span>${e.f?(en?'Training':'Formation'):e.p.length}</span></button>${e===lo?`<div class="lm">${e.f?`<p style="margin:0;padding:12px 10px">${e.x[+en]}</p>`:e.p.map(btn).join('')}</div>`:''}`}).join('')}
-function place(e,z){lo=e;mlist();if(e&&z)mt=[e.c[0],my(e.c[1]),Math.max(mv[2],Math.log(mh/9))];mask();const b=$('ml').querySelector('[aria-expanded=true]');if(b)$('ml').scrollTop=b.offsetTop-$('ml').offsetTop}
-$('ct').onclick=e=>{const b=e.target.closest('button');if(!b)return;ce=b.dataset.c;lo=null;const c=CT.find(c=>c[0]===ce);mt=fit(c[3],c[4]);mlist();mask();$('ct').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
-$('ml').onclick=e=>{const b=e.target.closest('.lp');if(b){const l=LO[b.dataset.l];place(l===lo?null:l,1);$('ml').querySelector(`[data-l="${b.dataset.l}"]`)?.focus({preventScroll:true})}};
-const zoom=(f,x=mw/2,y=mh/2)=>{const s=mt||mv,k=Math.exp(mv[2]),z=Math.max(Math.log(mh/90),Math.min(Math.log(mh/1.2),s[2]+f)),q=Math.exp(z);mt=null;const gx=mv[0]+(x-mw/2)/k,gy=mv[1]+(y-mh/2)/k;return[gx-(x-mw/2)/q,gy-(y-mh/2)/q,z]};
-$('zi').onclick=()=>{mt=zoom(.7);mask()};$('zo').onclick=()=>{mt=zoom(-.7);mask()};
-$('mc').addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();mv=zoom(-e.deltaY*.01,e.offsetX,e.offsetY);mask()},{passive:false});
-$('mc').ondblclick=e=>{mt=zoom(.8,e.offsetX,e.offsetY);mask()};
-const pp=new Map;let mo=0;$('mc').onpointerdown=e=>{pp.set(e.pointerId,[e.offsetX,e.offsetY]);if(pp.size===1)mo=0;$('mc').setPointerCapture(e.pointerId);$('mc').classList.add('g')};
-$('mc').onpointermove=e=>{const a=pp.get(e.pointerId);if(!a)return;const n=[e.offsetX,e.offsetY],k=Math.exp(mv[2]),d=pp.size;mo+=Math.hypot(n[0]-a[0],n[1]-a[1]);mt=null;
-if(d===2){const o=[...pp].find(x=>x[0]!==e.pointerId)[1],D=(p)=>Math.hypot(p[0]-o[0],p[1]-o[1])||1;mv=zoom(Math.log(D(n)/D(a)),(n[0]+o[0])/2,(n[1]+o[1])/2)}mv=[mv[0]-(n[0]-a[0])/k/d,mv[1]-(n[1]-a[1])/k/d,mv[2]];pp.set(e.pointerId,n);mask()};
-const up=e=>{if(!pp.delete(e.pointerId))return;if(!pp.size)$('mc').classList.remove('g');if(e.type==='pointerup'&&mo<8){let b=null,m=30;for(const l of LO){const[x,y]=mp(l),d=Math.hypot(x-e.offsetX,y-e.offsetY);if(d<m){m=d;b=l}}if(b){if(ce&&b.n!==ce)ce='';fm=1;place(b,1);fm=0}}};$('mc').onpointerup=up;$('mc').onpointercancel=up;
-$('mc').onkeydown=e=>{const s={ArrowLeft:[-60,0],ArrowRight:[60,0],ArrowUp:[0,-60],ArrowDown:[0,60]}[e.key],k=Math.exp(mv[2]);if(s){const b=mt||mv;mt=[b[0]+s[0]/k,b[1]+s[1]/k,b[2]]}else if(e.key==='+'||e.key==='=')mt=zoom(.7);else if(e.key==='-')mt=zoom(-.7);else return;e.preventDefault();e.stopPropagation();mask()};
-const op=relief(pin);
-function render(){words();mlist();$('f').innerHTML=TH.map(x=>`<button type="button" data-v="${x[0]}">${x[1+en]}</button>`).join('');list();
-$('sp').innerHTML=E.map((e,i)=>i?`<div class="step" id="etape-${i}"><article class="card"><h2>${e.t[+en]}</h2><p>${e.x[+en]}</p>${e.p.slice(0,5).map(btn).join('')}${e.p.length>5?`<a class="btn o" style="margin:10px 0 12px" href="#projets">${en?`See all projects`:`Voir tous les projets`}</a>`:''}</article></div>`:`<div class="step" id="depart"><div class="hero"><div class="open"><h1>Ibrahim SOUMAHORO</h1><p class="role">${en?'Senior GIS consultant':'Consultant SIG senior'}</p><p><b>${en?'Geomatics engineer and land surveyor.':'Ingénieur géomaticien et topographe.'}</b></p><div class="cta"><a class="btn" href="#realisations">${en?'See my key projects':'Découvrir mes réalisations'}</a><a class="btn o" href="#etape-1">${en?'Start the journey':'Commencer le voyage'}</a><a class="btn o cv" download href="cv/Ibrahim-Soumahoro-CV-${en?'EN':'FR'}.pdf">${en?'Download my CV':'Télécharger mon CV'}</a></div></div><div id="rf"></div></div>${film()}${six()}</div>`).join('');
-op.mount($('rf'));
-$('ra').innerHTML=E.map((e,i)=>`<li><a href="#${i?'etape-'+i:'depart'}">${e.t[+en]}</a></li>`).join('');if(cur)show(cur);ask()}
-document.addEventListener('click',e=>{const fb=e.target.closest('[data-film]');if(fb){const v=fb.previousElementSibling;v.controls=true;v.play();v.focus({preventScroll:true})}
-const b=e.target.closest('[data-id]');if(b){back=b;show(P.find(p=>p.id===b.dataset.id));$('x').focus({preventScroll:true});if('demo'in b.dataset)$('dc').scrollTop=$('demo').offsetTop-16}
-const a=e.target.closest('a[href^="#etape-"]');if(a){e.preventDefault();hide();const d=$(a.hash.slice(1));scrollTo({top:d.offsetTop+$('sp').offsetTop+d.offsetHeight/2-innerHeight/2})}});
-document.addEventListener('play',e=>{if(e.target.matches('.film video'))e.target.nextElementSibling.hidden=true},true);
-$('f').onclick=e=>{const b=e.target.closest('button');if(b){th=b.dataset.v;list()}};$('q').oninput=list;$('lang').onclick=()=>{en=!en;render()};
-$('x').onclick=hide;$('sh').onclick=e=>{if(e.target===$('sh'))hide()};$('nt').onclick=()=>show(nxt(1));$('pv').onclick=()=>show(nxt(-1));
-// Images en grand : précédente, suivante, zoom au clic autour du point visé.
-let pi=0;
-function pic(i){const A=pics(cur);if(i<0||i>=A.length)return;pi=i;const m=A[i];$('lz').className='';$('lz').innerHTML=`<img src="visuels/${m[+en]}.webp" alt="${m[2+en]}">`;$('lc').textContent=m[2+en];$('ln').textContent=(i+1)+' / '+A.length;$('lp').disabled=!i;$('lx').disabled=i===A.length-1;$('lm').textContent='+';
-[['lp','Image précédente','Previous image'],['lx','Image suivante','Next image'],['lm','Zoomer','Zoom'],['lq','Fermer l’image','Close image']].forEach(x=>$(x[0]).setAttribute('aria-label',x[1+en]))}
-function zi(x=.5,y=.5){const z=$('lz'),m=z.firstChild,on=z.classList.toggle('z');$('lm').textContent=on?'−':'+';m.style.width=on?Math.max(m.naturalWidth,z.clientWidth*1.6)+'px':'';if(on){z.scrollLeft=m.offsetWidth*x-z.clientWidth/2;z.scrollTop=m.offsetHeight*y-z.clientHeight/2}}
-$('dc').addEventListener('click',e=>{const b=e.target.closest('[data-pic]');if(b){pic(+b.dataset.pic);$('lb').showModal()}});
-$('lz').onclick=e=>{if(e.target.matches('img')){const b=e.target.getBoundingClientRect();zi((e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height)}else $('lb').close()};
-$('lm').onclick=()=>zi();$('lp').onclick=()=>pic(pi-1);$('lx').onclick=()=>pic(pi+1);$('lq').onclick=()=>$('lb').close();
-addEventListener('keydown',e=>{if($('lb').open){if(e.key==='ArrowRight')pic(pi+1);if(e.key==='ArrowLeft')pic(pi-1);return}if(!cur||e.target.matches('input'))return;if(e.key==='ArrowRight')show(nxt(1));if(e.key==='ArrowLeft')show(nxt(-1))});
-addEventListener('scroll',ask,{passive:true});addEventListener('resize',()=>{size();ms()});document.fonts?.ready.then(()=>{ask();mask()});
-render();size();ms();const p0=P.find(p=>'#projet-'+p.id===location.hash);if(p0)show(p0);
-}</script></body></html>
+@font-face{font-family:Manrope;font-display:swap;src:url(polices/manrope.woff) format("woff");font-weight:700}
+@font-face{font-family:Inter;font-display:swap;src:url(polices/inter.woff) format("woff");font-weight:400}
+@font-face{font-family:Inter;font-display:swap;src:url(polices/inter-gras.woff) format("woff");font-weight:700}
+@font-face{font-family:Mono;font-display:swap;src:url(polices/dm-mono.woff) format("woff");font-weight:400}
+:root{--dark:#05151e;--ink:#071e2b;--green:#00675e;--accent:#ffd044;--aqua:#8eecdc;--muted:#a5bfca;--head:Manrope,Inter,Arial,sans-serif;--mono:Mono,ui-monospace,monospace;--side:clamp(24px,6.1vw,122px);--header:86px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+body{margin:0;color:#f8faf9;background:var(--dark);font-family:Inter,Arial,sans-serif;font-size:1rem;-webkit-font-smoothing:antialiased;line-height:1.55}
+p,h1,h2,h3,ul,figure{margin:0}
+a,button{font:inherit;color:inherit;text-decoration:none;touch-action:manipulation;cursor:pointer}
+button{border:none;background:none;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible,.visual:focus-visible{outline:3px solid #ee8740;outline-offset:5px}
+::selection{background:var(--accent);color:var(--ink)}
+.defs,.sronly{width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(100%)}
+.skip{position:fixed;left:1rem;top:1rem;z-index:200;transform:translateY(-200%);color:var(--ink);background:var(--accent);padding:10px 24px}
+.skip:focus{transform:none}
+.frame{width:min(1480px,100% - var(--side)*2);margin-inline:auto}
+.ico{display:inline-block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.action,.ctas,.bar,.brand,nav,.tools,#lang,.proof,.byline,.clients,.terrainDetails,.plotHead,.pinTag,.sectionHead,.contactrow,.caseBar,.caseBar>div,.end{display:flex;align-items:center}
+.action{display:inline-flex;justify-content:center;min-height:54px;padding:0 24px;gap:11px;font-size:.965rem;font-weight:700;letter-spacing:-.02em;border-radius:9px;white-space:nowrap;transition:background .2s,transform .2s,color .2s,border-color .2s}
+.action:hover{transform:translateY(-2px)}
+.action:active{transform:translateY(0)}
+.ctas{gap:14px;flex-wrap:wrap}
+.yellow{background:var(--accent);color:#071d23}
+.yellow:hover{background:#ffdf75}
+.ghost{color:#f3f8fa;border:1px solid #7c9aa683;background:#071e2830}
+.ghost:hover{background:#163743;border-color:#94b1bb}
+.action small{font:400 .78rem var(--mono);letter-spacing:.03em;opacity:.81;margin-left:-4px}
+#head{position:fixed;left:0;top:0;width:100%;z-index:20;background:#05151ef0;backdrop-filter:blur(16px);border-bottom:1px solid #c1e8e91c}
+.bar{min-height:var(--header);justify-content:space-between;gap:34px}
+.brand{font:700 1.15rem var(--head);letter-spacing:-.045em;gap:12px;margin-right:auto}
+.brand svg{height:42px;width:42px;stroke:var(--accent);color:var(--accent);fill:none;stroke-width:2.05;stroke-linejoin:round}
+nav{gap:clamp(20px,2.4vw,48px)}
+nav a{font-size:.94rem;color:#dfecef;line-height:44px}
+nav a:hover,nav a.active,.end a:hover{color:var(--accent)}
+#lang{font:400 .91rem var(--mono);gap:10px;min-height:44px}
+#lang i{width:1px;height:15px;background:#d6e5e75e}
+#lang span{color:#99b2b9}
+html[lang=fr] #lang span:first-child,html[lang=en] #lang span:last-child{color:var(--accent)}
+.tools{gap:clamp(18px,2.8vw,48px)}
+.navContact{min-height:44px;padding-inline:19px;font-size:.91rem}
+.navContact .ico{width:17px}
+#toggle{display:none}
+.intro{position:relative;overflow:hidden;isolation:isolate;padding-top:var(--header);background:radial-gradient(ellipse at 75% 42%,#0a394570 1%,transparent 46%),var(--dark)}
+.intro:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,#82cfc713 1px,transparent 1px),linear-gradient(#82cfc713 1px,transparent 1px);background-size:61px 61px;mask-image:radial-gradient(ellipse at 76% 34%,#000 2%,transparent 64%)}
+.hero{position:relative;display:grid;grid-template-columns:45% 55%;align-items:center;min-height:clamp(620px,calc(100svh - var(--header) - 128px),875px);padding:clamp(32px,3vw,60px) 0}
+.copy{position:relative;z-index:3;pointer-events:none}
+.copy *{pointer-events:auto}
+.kicker,.missionBrand,.micro{font:400 .868rem/1.5 var(--mono);letter-spacing:.115em;text-transform:uppercase}
+.kicker{color:var(--accent);display:flex;align-items:center;gap:14px}
+.kicker:before{content:"";display:inline-block;width:33px;height:2px;background:currentColor}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;letter-spacing:-.05em}
+h1{font-size:clamp(3.2rem,6.25vw,6.7rem);letter-spacing:-.077em;line-height:1.005;margin:23px 0 24px -.046em}
+h1 span{color:var(--accent)}
+.lead{max-width:28em;width:92%;font-size:clamp(1.05rem,1.34vw,1.265rem);color:#c3d6db;line-height:1.6;letter-spacing:-.019em}
+.copy .ctas{margin-top:33px}
+.demoOuter{position:relative;margin:0 -6.2% 0 -4%;z-index:2}
+.terrain{position:relative;--ratio:1.375;isolation:isolate}
+.visual{isolation:isolate;position:relative;aspect-ratio:var(--ratio);margin-bottom:-10.8%;cursor:crosshair;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.visual img,.visual .route{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.visual:after{position:absolute;inset:0;content:"";background:linear-gradient(0deg,#05151ed9 0%,transparent 22%);z-index:-1}
+.visual img{z-index:-2}
+.route .pathLine{stroke-width:2.2;vector-effect:non-scaling-stroke;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.route .shadow{stroke:#2a2621a8;stroke-width:4}
+.pinDot,.node{position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-50%);border-radius:50%;background:#071d27;border:2px solid var(--accent);width:10px;height:10px;pointer-events:none}
+.pinDot{width:15px;height:15px;background:var(--accent);border:3px solid #0a2328;box-shadow:0 0 0 1px #ffcf38,0 0 0 8px #ffd04044,0 0 24px #fff46a95;z-index:3}
+.pinDot:after{content:'';position:absolute;inset:-5px;border:1px solid var(--accent);border-radius:50%;animation:pulse 2.7s ease-out 2}
+@keyframes pulse{0%{transform:scale(.7);opacity:.95}100%{transform:scale(2.6);opacity:0}}
+.pinDot:before{content:"";position:absolute;width:1px;background:var(--accent);height:clamp(24px,3.8vw,64px);bottom:calc(100% + 3px);left:calc(50% - .5px)}
+.pinTag{position:absolute;gap:8px;white-space:nowrap;bottom:calc(100% + 3px + clamp(24px,3.8vw,64px));left:50%;transform:translateX(-50%);padding:7px 12px;border-radius:6px;color:#0a1c24;background:var(--accent);font:700 .94rem Inter,Arial,sans-serif;box-shadow:0 5px 19px #041e2833;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.pinTag .ico{width:18px;height:18px}
+.cardinal{position:absolute;right:5.7%;top:9%;display:grid;justify-items:center;gap:4px;color:#abc1c6;font:400 .8rem var(--mono)}
+.cardinal svg{height:26px;width:22px}
+.profileBox{position:relative;z-index:4;margin:0 5.85% 0 8%;border:1px solid #96c3cb35;background:linear-gradient(118deg,#11303aed,#09212bec 84%);border-radius:15px;padding:16px 21px 13px;backdrop-filter:blur(14px);box-shadow:0 18px 37px -25px #020e15}
+.plotHead{justify-content:space-between;gap:6px}
+.plotHead strong{font:700 .99rem var(--head);letter-spacing:-.02em}
+.plotHead .info{display:flex;flex-direction:column;gap:2px}
+.plotHead .desc{font-size:.79rem;line-height:1.4;color:#adbfc5}
+.plotHead .stats{font-size:.9rem;font-family:var(--mono);white-space:nowrap;color:var(--accent)}
+.play{width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;color:var(--accent);border:1px solid #c4d6db54;margin-right:6px}
+.play .ico{width:16px}
+.play:hover{background:#26414d}
+.chart{width:100%;position:relative;margin:8px auto 0;height:clamp(58px,4.7vw,82px);cursor:ew-resize}
+.chart svg{overflow:visible;display:block;width:100%;height:100%}
+.chart input{position:absolute;width:calc(100% + 16px);left:-8px;top:-3px;height:calc(100% + 10px);opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y;appearance:none}
+.chart input::-webkit-slider-thumb{appearance:none;width:16px;height:2.7rem}
+.chart:focus-within{outline:2px solid var(--accent);outline-offset:4px}
+.chartDot{position:absolute;left:var(--px);top:var(--py);width:10px;height:10px;border-radius:50%;background:var(--accent);transform:translate(-50%,-50%);box-shadow:0 0 0 3px #102e37;pointer-events:none}
+.terrainDetails{justify-content:space-between;gap:8px;font:400 .78rem/1.25 var(--mono);color:#b4cad2;margin-top:8px}
+.terrainDetails .hint{font:400 .8rem Inter,Arial,sans-serif;color:#c1d5db}
+.proof{border-top:1px solid #bbdfeb36;min-height:128px;padding:25px 0;justify-content:space-between;gap:22px}
+.byline{gap:15px}
+.byline img{border-radius:50%;border:1px solid #92b0bc6e;display:block;object-fit:cover}
+.byline strong{display:block;font:700 1rem var(--head);letter-spacing:-.016em}
+.byline span{display:block;color:#a8bec8;font-size:.88rem;margin-top:4px}
+.clients{gap:clamp(24px,3.4vw,70px)}
+.clients span{font:400 .81rem var(--mono);color:#9bb7c1;text-transform:uppercase;letter-spacing:.11em}
+.clients strong{font:700 clamp(1.1rem,1.42vw,1.5rem) var(--head);letter-spacing:-.04em;color:#e4edef}
+.clients strong:nth-child(3){letter-spacing:.075em;font-family:Inter,sans-serif}
+.film{background:#0a222e;border-top:1px solid #bbdfeb24;padding:clamp(56px,6vw,96px) 0}
+.film .frame{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:28px clamp(30px,5vw,76px);align-items:center}
+.film h2{font-size:clamp(2.2rem,3.3vw,3.6rem);margin:18px 0 16px}
+.film p{color:#c3d6db;font-size:1.05rem;max-width:32em}
+.fv{position:relative}
+.fv video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:13px;background:#071d27}
+.fv .action{position:absolute;left:5.8%;bottom:7%}
+.fv .action[hidden]{display:none}
+.section,footer{padding:clamp(68px,7vw,118px) 0}
+.light{color:var(--ink);background:#f7faf9}
+.section .kicker{color:var(--green)}
+.sectionHead,.end,.caseBar{justify-content:space-between}
+.sectionHead{margin:18px 0 42px;gap:22px;align-items:baseline}
+h2{font-size:clamp(2.6rem,4.2vw,4.85rem);line-height:1.09;letter-spacing:-.06em}
+.link,.openCase{color:var(--green);font-weight:700;font-size:.96rem;line-height:1.6;border-bottom:1px solid #599586;padding-bottom:2px;display:inline-block}
+.link:hover,.mission:hover .openCase{border-bottom-color:currentColor;color:#134251}
+#projectGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 2.4vw}
+.mission{display:flex;flex-direction:column;text-align:left;align-items:flex-start}
+.poster,.caseGraphic{display:block;width:100%;aspect-ratio:480/242;border-radius:13px;overflow:hidden;background:radial-gradient(ellipse at 42% 34%,#164552,#05222d);position:relative}
+.poster svg:not(.ico),.caseGraphic svg,.poster img{width:100%;height:100%;display:block;transition:transform .45s}
+.poster img{object-fit:cover;object-position:center 36%}
+@media(hover:hover){
+.mission:hover .poster>svg,.mission:hover .poster>img{transform:scale(1.05)}
+}
+.demoLabel{position:absolute;bottom:15px;left:15px;background:#05151ed9;border:1px solid #fff4;color:white;font-size:.84rem;font-weight:700;display:flex;align-items:center;gap:6px;border-radius:6px;padding:6px 11px}
+.demoLabel svg{width:12px;height:12px;color:var(--accent)}
+.mission .meta{margin:20px 0 6px;font:400 .83rem/1.5 var(--mono);letter-spacing:.065em;text-transform:uppercase;color:#13685f}
+.mission strong{font:700 clamp(1.4rem,1.9vw,2rem)/1.2 var(--head);letter-spacing:-.044em}
+.query{margin:12px 0 16px;line-height:1.6;color:#415562}
+.openCase{margin-top:auto;font-size:.93rem}
+.profile{background:#e5efee;color:var(--ink)}
+.history{display:grid;grid-template-columns:.94fr 1.06fr;gap:9%}
+.bio h2{margin:22px 0 24px}
+.bio p{font-size:1.09rem;line-height:1.75;color:#354d58;max-width:39em;margin-bottom:25px}
+.chronicle article{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:20px 0;border-top:1px solid #aebfc2}
+.chronicle article:last-child{padding-bottom:0}
+.chronicle h3,.controls h3,.role h3{font-size:1.15rem;line-height:1.35;letter-spacing:-.025em}
+.chronicle span{font:400 .86rem/1.8 var(--mono);color:var(--green)}
+.chronicle p{color:#455c69;margin-top:3px}
+footer{padding-bottom:30px}
+footer .sectionHead{margin-bottom:34px}
+.contactrow{flex-wrap:wrap;gap:14px}
+.contactrow .ctas{margin-left:auto}
+.email{font-size:clamp(1.23rem,2.2vw,2.3rem);letter-spacing:-.035em;color:#a6eee0;line-height:1.4;border-bottom:1px solid}
+#copyMail{width:43px;height:43px;border-radius:6px;color:#bcd3d9;border:1px solid #61848b78}
+#copyMail:hover{color:white;background:#163743}
+#feedback{font-size:.875rem}
+.end{margin-top:76px;padding-top:24px;border-top:1px solid #47606b;color:#bdcfd5;font-size:.87rem}
+.end a{min-height:40px;line-height:40px}
+.panelOn{overflow:hidden}
+dialog{background:#f7faf9;color:var(--ink);width:min(1120px,93vw);max-width:100%;max-height:91svh;border:0;border-radius:18px;box-shadow:0 24px 80px #01152540;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#000f1ce3;backdrop-filter:blur(8px)}
+.caseBar{position:sticky;z-index:10;top:0;padding:13px 3.8%;background:#f7faf9f7;border-bottom:1px solid #cbdbdd;backdrop-filter:blur(14px);gap:10px}
+.caseBar>div{gap:9px}
+.caseBar button{display:inline-grid;place-items:center;min-height:43px;font-weight:700;border-radius:7px;min-width:43px;padding:0 16px;font-size:.93rem;border:1px solid #b1c6c8}
+.caseBar button:hover{border-color:var(--ink)}
+#closeCase{background:var(--ink);color:white;padding-inline:0;border:0}
+#casePos{font:400 .91rem var(--mono);color:#106060}
+#caseBody{padding:clamp(24px,3vw,48px) 3.8%}
+.missionBrand{color:var(--green)}
+.caseIntro h2{font-size:clamp(2.1rem,3.8vw,3.45rem);margin:10px 0 13px}
+.caseIntro p{font-size:1.16rem;line-height:1.6;color:#344f58;max-width:73ch}
+.caseGrid{display:grid;grid-template-columns:1.1fr 1fr;align-items:start;gap:4.7%;margin-top:28px}
+#example{color:white;background:#082a36;overflow:hidden;border-radius:14px;min-width:0}
+#example.lidar{background:var(--dark);padding-bottom:16px}
+#example .profileBox{padding:13px 15px}
+.caseGraphic{border-radius:0}
+[data-parcel],[data-sector]{cursor:pointer}
+.controls{padding:18px 24px 21px}
+#options{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#options button{min-height:42px;padding:8px 14px;border:1px solid #8da7ac9e;border-radius:6px;font-size:.91rem}
+#options button[aria-pressed=true]{color:var(--ink);background:var(--accent);border-color:var(--accent);font-weight:700}
+#result{color:#fff;font-size:1rem}
+.controls small{display:block;margin-top:11px;color:#acc6cc;font-size:.827rem}
+.role h3{margin:0 0 9px}
+.role p{color:#324955;line-height:1.62;margin-bottom:20px}
+.role ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:20px 0}
+.role li{font-size:.865rem;background:#dfeeed;color:#14514e;padding:5px 10px;border-radius:4px}
+@media(min-width:1650px){.hero{min-height:852px}}
+@media(max-width:1150px){
+:root{--side:4.5vw;--header:78px}
+.bar{gap:23px}
+.tools,nav{gap:20px}
+.ctas{gap:10px}
+.action{padding:0 17px;font-size:.915rem}
+h1{font-size:6.3vw}
+.lead{font-size:1.04rem;width:95%}
+.hero{min-height:580px}
+.demoOuter{margin-right:-4.8%}
+.profileBox{margin:0 4.7% 0 6%}
+.proof{min-height:113px}
+#projectGrid{gap:38px 22px}
+.history{gap:6%}
+}
+@media(max-width:960px){
+nav{display:none}
+#toggle{display:grid;min-width:42px;min-height:42px;place-items:center;border:1px solid #98b3ba66;border-radius:7px}
+.opened nav{display:grid;gap:2px;position:absolute;inset:calc(100% + 1px) 0 auto;background:var(--dark);padding:10px var(--side) 19px;box-shadow:0 10px 15px #03172240}
+nav a{font-size:1rem;padding:5px;border-bottom:1px solid #31515c}
+.hero{min-height:520px;grid-template-columns:45% 55%}
+h1{font-size:6.2vw;margin:20px 0}
+.lead{font-size:1rem}
+.action{min-height:49px;gap:8px;padding:0 14px}
+.copy .ctas{margin-top:24px}
+.clients{gap:15px}
+.clients span{display:none}
+.copy .action small{display:none}
+.profileBox{padding:12px 14px}
+.terrainDetails .hint{font-size:.75rem}
+.history{grid-template-columns:1fr 1fr;gap:5%}
+.chronicle article{gap:10px;grid-template-columns:1fr}
+#projectGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.caseGrid{grid-template-columns:1fr 1fr;gap:4%}
+.caseGrid .profileBox{margin-inline:8px}
+}
+@media(max-width:800px){
+:root{--side:6vw;--header:72px}
+.hero{display:block;padding:44px 0 35px;max-width:630px}
+.copy{max-width:36em}
+h1{font-size:clamp(4rem,12.5vw,6.1rem);margin:14px 0 18px;line-height:1}
+.copy .ctas{margin-top:22px}
+.copy .action small{display:inline}
+.demoOuter{margin:4px -3.4% 0}
+.terrain .profileBox{margin-inline:3.1%}
+.terrain .visual{margin-bottom:-11.5%}
+.intro:before{mask-image:radial-gradient(ellipse at 50% 63%,#000,transparent 65%)}
+.proof{max-width:630px}
+.clients{flex-direction:column;align-items:flex-end;gap:4px}
+.clients strong{font-size:.95rem}
+.history,.caseGrid,.film .frame{grid-template-columns:1fr;gap:34px}
+.film .frame{gap:24px}
+.history{gap:42px}
+.chronicle article{grid-template-columns:110px 1fr}
+#example.lidar{max-width:525px;width:100%;justify-self:center}
+.sectionHead{margin-bottom:32px;align-items:flex-start;flex-direction:column;gap:12px}
+.contactrow .ctas{margin-left:0;width:100%;margin-top:15px}
+#caseBody{padding:25px 5%}
+.caseBar{padding-inline:5%}
+.byline{gap:12px}
+.byline span{font-size:.84rem}
+.byline strong{font-size:.95rem}
+.bar{gap:12px}
+.role ul{margin:16px 0}
+}
+@media(max-width:570px){
+:root{--side:5.7vw;--header:66px}
+.brand{font-size:1rem;gap:8px}
+.brand svg{height:34px;width:34px}
+.tools{gap:15px}
+.navContact{display:none}
+.ghost,.yellow{font-size:.9rem}
+.hero{padding-top:32px}
+h1{font-size:14.25vw;margin:12px 0 16px;line-height:1.01}
+.kicker,.missionBrand{font-size:.81rem;letter-spacing:.09em;gap:10px}
+.kicker:before{width:24px}
+.lead{width:100%;line-height:1.53}
+.copy .action small{display:none}
+.copy .ctas{gap:10px}
+.ctas .action{padding:0 15px;gap:8px}
+.ctas .ico{width:18px}
+.demoOuter{margin:8px -4.5% 0}
+.terrain .profileBox{margin:0 4%;padding:12px 13px}
+.plotHead strong{font-size:.91rem}
+.plotHead .stats{font-size:.84rem}
+.terrainDetails .hint{font-size:.75rem}
+.play{margin-right:2px;width:36px;height:36px}
+.chart{height:48px}
+.pinTag{font-size:.83rem;padding:5px 8px;gap:4px}
+.pinTag .ico{display:none}
+.pinDot,.node{width:9px;height:9px}
+.pinDot{width:12px;height:12px;border-width:2px}
+.proof{flex-wrap:wrap;gap:22px}
+.clients{flex-direction:row;justify-content:space-between;align-items:center;gap:10px;width:100%}
+.clients strong{font-size:1rem}
+.section,footer{padding-top:55px}
+.section{padding-bottom:58px}
+h2{font-size:2.55rem}
+#projectGrid{grid-template-columns:1fr;gap:34px}
+.mission .meta{margin-top:15px}
+.chronicle article{grid-template-columns:1fr;padding-block:15px;gap:3px}
+.chronicle h3,.role h3{font-size:1.1rem}
+.bio p{font-size:1rem}
+#casePos{font-size:.79rem}
+.caseBar>div{gap:6px}
+.caseBar button{font-size:.82rem;padding-inline:10px}
+.caseBar{gap:6px;min-height:65px;padding:10px 12px}
+dialog{width:96vw;max-height:95svh}
+#caseBody{padding-inline:5%}
+.caseIntro p{font-size:1.04rem}
+.caseGrid{margin-top:20px;gap:23px}
+#options button{padding-inline:11px}
+.controls{padding:18px}
+}
+@media(max-width:365px){
+.brand{font-size:.93rem}
+.tools{gap:8px}
+.bar{gap:6px}
+#lang{gap:6px}
+.copy .ctas{gap:7px}
+.ctas .action{font-size:.85rem;padding:0 11px}
+.play{width:30px;height:30px}
+.clients strong{font-size:.89rem}
+.terrainDetails .hint{font-size:.71rem}
+.caseBar button{padding-inline:6px;font-size:.775rem}
+.caseBar>div{gap:4px}
+#casePos{font-size:.725rem}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}
+}
+.mobileReach{display:none}
+.pinTag{transform:translateX(calc(-50% + var(--shift,0px)))}
+.openLidar{color:#8eecdc;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;position:relative}
+.openLidar:after{content:"";position:absolute;inset:-4px -3px -6px}
+.openLidar:hover{color:var(--accent)}
+.sep{margin-inline:2px}
+@media(max-width:570px){
+ .mobileReach{display:block}
+ .plotHead .desc{font-size:.77rem}
+ .sep{margin-inline:0}
+}
+@media(max-width:375px){
+ .plotHead .info{min-width:0}
+ .plotHead{gap:4px}
+ .plotHead .stats{font-size:.78rem}
+ .plotHead strong{font-size:.875rem}
+ .plotHead .desc{font-size:.75rem}
+ .plotHead .desc .sep{display:none}
+ .plotHead .desc .openLidar{display:block}
+}
+#toggle svg{pointer-events:none}
+button.openLidar:focus-visible{outline-offset:3px}
+#example .visual .pinTag{font-size:.865rem;padding:6px 9px}
+@media(min-width:801px) and (max-width:845px){
+ .copy .ctas .action{padding:0 12px}
+ .copy .ctas .action.cv .ico{display:none}
+}
+@media(max-width:375px){
+ .copy .ctas .action{font-size:.885rem;padding:0 12px}
+ .caseIntro h2{font-size:1.9rem}
+}
+@media(max-width:350px){
+ .brand{gap:6px;font-size:.875rem;white-space:nowrap}
+ .brand svg{width:26px;height:26px}
+ .ctas .action .ico{display:none}
+ .copy .ctas .action{font-size:.865rem;padding:0 13px}
+ .copy .ctas .action.cv{flex-grow:1}
+ .lead{font-size:1rem}
+ #casePos{font-size:.7rem;letter-spacing:-.04em}
+ .caseBar button{min-width:37px;padding-inline:5px;font-size:.72rem}
+ .caseBar{padding-inline:10px}
+ #casePos{white-space:nowrap}
+ .clients strong{font-size:.86rem}
+ .clients{gap:6px}
+ .caseIntro h2{font-size:1.85rem}
+}
+
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.3" width="19" height="15.4" rx="3"/><path d="m4 6 8 6.7L20 6"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M13.5 2h-7A2.5 2.5 0 0 0 4 4.5v15A2.5 2.5 0 0 0 6.5 22h11a2.5 2.5 0 0 0 2.5-2.5V8Z"/><path d="M13 2v6h7M8 13h8M8 17h5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="peak" viewBox="0 0 24 24"><path d="M1 20 8.5 7l4 6L16 5l7 15Zm12-7 2 3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4.5 16A2.5 2.5 0 0 1 2 13.5v-9A2.5 2.5 0 0 1 4.5 2h9A2.5 2.5 0 0 1 16 4.5"/></symbol>
+<symbol id="mark" viewBox="0 0 46 46"><path d="M23 2C28 2 28 10 35 12S46 18 42 27 30 43 21 43 14 35 7 32 2 21 7 14 15 3 23 2Z"/><path d="M22 8c5 0 5 6 11 8s7 5 4 10-10 12-15 11-5-7-11-9-3-7 0-12 7-8 11-8Z"/><path d="M21 14c4-1 4 4 9 6s3 5 0 8-8 5-10 0-8-3-5-8 3-5 6-6Z"/><circle cx="23" cy="23" r="2.4" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<a href="#missions" class="skip" data-en="Skip to projects">Passer aux projets</a>
+<header id="head">
+ <div class="frame bar">
+  <a class="brand" href="#accueil" aria-label="Ibrahim SOUMAHORO"><svg aria-hidden="true"><use href="#mark"/></svg><span>Ibrahim SOUMAHORO</span></a>
+  <nav id="nav" aria-label="Navigation">
+   <a href="#missions" data-en="Projects">Missions</a>
+   <a href="#parcours" data-en="Background">Parcours</a>
+   <a href="carte.html#carte" data-p="carte" data-en="Project map">Carte des projets</a>
+   <a class="mobileReach" href="#contact" data-en="Get in touch">Me contacter</a>
+  </nav>
+  <div class="tools">
+   <button id="lang" type="button" aria-label="Switch to English"><span>FR</span><i></i><span>EN</span></button>
+   <a href="#contact" class="action ghost navContact"><svg class="ico"><use href="#mail"/></svg><span data-en="Get in touch">Me contacter</span></a>
+   <button type="button" id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ico"><use href="#menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+ <section class="intro" id="accueil">
+ <div class="frame hero">
+  <div class="copy">
+   <div class="kicker" data-en="Senior GIS consultant">Consultant SIG senior</div>
+   <h1>Ibrahim<br>SOUMAHORO<span>.</span></h1>
+   <p class="lead" data-en="I’m a geomatics engineer and land surveyor. I use ArcGIS, Python and PostGIS to automate land studies and utility network analysis.">Ingénieur géomaticien et topographe, je combine ArcGIS, Python et PostGIS pour automatiser les études foncières et l’analyse des réseaux.</p>
+   <div class="ctas">
+    <a class="action yellow" href="#missions"><svg class="ico"><use href="#layers"/></svg><span data-en="Explore 6 projects">Voir mes 6 missions</span></a>
+    <a class="action ghost cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf" target="_blank" rel="noopener"><svg class="ico"><use href="#file"/></svg><span data-en="View CV">Mon CV</span><small>PDF</small></a>
+   </div>
+  </div>
+  <div class="demoOuter">
+   <div id="terrainBox"></div>
+  </div>
+ </div>
+ <div class="frame proof">
+  <div class="byline"><img src="visuels/portrait-accueil.webp" alt="Ibrahim SOUMAHORO" width="52" height="52"><div><strong data-en="Over 8 years of experience">Plus de 8 ans d’expérience</strong><span data-en="France, Tunisia and Côte d’Ivoire">France, Tunisie et Côte d’Ivoire</span></div></div>
+  <div class="clients"><span data-en="Selected clients">Références</span><strong>Paris La Défense</strong><strong>IDEX</strong><strong>Niort Agglo</strong></div>
+ </div>
+ </section>
+ <section class="film" id="video"><div class="frame">
+  <div><div class="kicker" data-en="Video">Vidéo</div><h2 data-en="My career in 30 seconds.">Mon parcours en 30 secondes.</h2><p data-en="From my first surveys in Abidjan to GIS applications in France. No sound.">De mes premiers levés à Abidjan aux applications SIG en France. Sans son.</p></div>
+  <div class="fv"></div>
+ </div></section>
+ <section id="missions" class="section light">
+ <div class="frame">
+   <div class="kicker" data-en="Selected work">Sélection de projets</div>
+   <div class="sectionHead"><h2 data-en="Six projects up close.">Six missions clés.</h2><a href="carte.html#projets" data-p="projets" class="link" data-en="Explore all 25 projects">Voir les 25 projets</a></div>
+   <div id="projectGrid"></div>
+ </div>
+ </section>
+ <section class="section profile" id="parcours">
+  <div class="frame history">
+   <div class="bio">
+    <div class="kicker" data-en="Background">Parcours</div>
+    <h2 data-en="From field surveys to web maps.">Du levé de terrain à la carte web.</h2>
+    <p data-en="I began land surveying in Abidjan. In Tunis, I trained as a geomatics engineer. Today, I build the applications and spatial databases that surveyors and analysts use every day.">J’ai commencé par les levés topographiques à Abidjan. Après ma formation d’ingénieur à Tunis, je me suis spécialisé dans les applications et les bases de données qu’utilisent les géomètres et les chargés d’études.</p>
+    <a class="link" href="carte.html#etape-1" data-p="etape-1" data-en="Follow my journey on the map">Suivre mon parcours sur la carte</a>
+   </div>
+   <div class="chronicle">
+    <article><span data-en="Since 2024">Depuis 2024</span><div><h3 data-en="Senior GIS consultant and technical lead">Consultant SIG senior et référent technique</h3><p data-en="OMÉA, consulting and engineering firm · Boulogne-Billancourt">Cabinet de conseil et d’ingénierie OMÉA · Boulogne-Billancourt</p></div></article>
+    <article><span data-en="2023">2023</span><div><h3 data-en="GIS Manager">Responsable SIG</h3><p data-en="AGILE, the French State’s property management agency · Paris">AGILE, Agence de gestion de l’immobilier de l’État français · Paris</p></div></article>
+    <article><span data-en="2021 – 2022">2021 – 2022</span><div><h3 data-en="Engineering intern, then work-study GIS analyst">Ingénieur stagiaire puis chargé d’études SIG en alternance</h3><p data-en="Groupe NAT, technical design office · Les Ulis">Bureau d’études techniques Groupe NAT · Les Ulis</p></div></article>
+    <article><span data-en="2021 – 2022">2021 – 2022</span><div><h3 data-en="Advanced Master’s in GIS (SILAT), work-study">Mastère spécialisé SILAT, en alternance</h3><p data-en="AgroParisTech · Paris-Saclay">AgroParisTech · Paris-Saclay</p></div></article>
+    <article><span data-en="2018 – 2021">2018 – 2021</span><div><h3 data-en="Engineering degree in geomatics and surveying">Diplôme d’ingénieur en géomatique et topographie</h3><p data-en="ESAT · Tunis">ESAT · Tunis</p></div></article>
+    <article><span data-en="2020">2020</span><div><h3 data-en="Surveying internship">Stage en topographie</h3><p data-en="CET, topographic survey firm · Tunis">CET, Cabinet d’études topographiques · Tunis</p></div></article>
+    <article><span data-en="2015 – 2018">2015 – 2018</span><div><h3 data-en="GIS and surveying technician">Géomaticien et topographe</h3><p data-en="SOLAM, licensed land surveying firm · Abidjan">Cabinet de géomètre expert SOLAM · Abidjan</p></div></article>
+   </div>
+  </div>
+ </section>
+</main>
+<footer id="contact"><div class="frame">
+ <div class="kicker" data-en="Get in touch">Contact</div>
+ <div class="sectionHead"><h2 data-en="Let’s talk about your GIS project.">Parlons de votre projet SIG.</h2></div>
+ <div class="contactrow">
+  <a class="email" href="mailto:iblosoum@gmail.com">iblosoum@gmail.com</a>
+  <button type="button" id="copyMail" aria-label="Copier l’adresse e-mail"><svg class="ico"><use href="#copy"/></svg></button><span id="feedback" role="status"></span>
+  <div class="ctas">
+   <a class="action ghost" href="https://www.linkedin.com/in/ibrahim-soumahoro-b91651182/" target="_blank" rel="noopener">LinkedIn</a>
+   <a class="action yellow cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf" target="_blank" rel="noopener"><svg class="ico"><use href="#file"/></svg><span data-en="View CV">Mon CV</span><small>PDF</small></a>
+  </div>
+ </div>
+ <div class="end"><span>© Ibrahim SOUMAHORO</span><a href="#accueil" data-en="Back to top">Retour en haut</a></div>
+</div></footer>
+<dialog id="caseDialog" aria-labelledby="caseTitle">
+ <div class="caseBar"><span id="casePos"></span><div><button id="prev" data-en="Previous">Précédent</button><button id="next" data-en="Next">Suivant</button><button id="closeCase" aria-label="Fermer"><svg class="ico"><use href="#close"/></svg></button></div></div>
+ <div id="caseBody"></div>
+</dialog>
+<script>
+const TRACK=[[75.338,573.492,888.39,0.0],[77.104,573.432,889.075,9.241],[78.87,573.7,887.919,18.457],[80.636,573.405,888.115,27.847],[82.401,574.985,878.528,37.894],[84.167,575.516,872.872,48.49],[85.933,575.662,869.071,58.985],[87.699,574.792,870.405,69.068],[89.464,573.435,874.363,78.884],[91.23,571.774,879.82,88.631],[92.996,569.984,885.719,98.447],[94.762,567.83,892.798,108.535],[96.527,566.115,897.244,119.099],[98.293,564.832,899.171,130.149],[100.059,562.381,905.883,141.61],[101.825,560.339,910.57,153.254],[103.59,557.512,919.094,164.594],[105.356,553.48,933.627,175.395],[107.122,548.945,950.866,185.839],[108.888,545.572,963.028,196.187],[110.653,541.013,980.402,206.61],[112.419,537.244,993.913,217.282],[114.185,534.204,1003.814,228.244],[115.951,530.887,1014.662,239.464],[117.716,526.37,1030.438,251.108],[119.482,522.9,1041.036,263.241],[121.248,519.704,1050.381,275.404],[123.014,515.046,1066.596,287.238],[124.779,510.613,1081.775,299.101],[126.545,507.773,1089.336,311.461],[128.311,504.792,1097.133,324.251],[130.077,501.364,1106.929,337.041],[131.842,497.459,1119.26,349.406],[133.608,493.1,1134.038,361.336],[135.374,487.718,1153.056,373.626],[137.139,483.038,1167.383,387.665],[138.905,481.277,1166.5,404.418],[140.671,479.143,1165.72,423.314],[142.437,477.521,1162.143,442.917],[144.202,474.516,1164.753,462.523],[145.968,473.464,1158.558,482.216],[147.734,471.885,1154.878,501.687],[149.5,469.134,1156.961,520.444],[151.265,466.561,1158.702,538.573],[153.031,463.77,1161.732,556.272],[154.797,461.677,1162.092,573.359],[156.563,457.53,1172.135,589.799],[158.328,454.441,1177.468,606.201],[160.094,452.06,1179.308,623.03],[161.86,450.708,1176.571,639.817],[163.626,447.393,1183.14,655.926],[165.391,444.464,1188.589,671.247],[167.157,441.942,1192.956,685.642],[168.923,439.575,1197.591,698.892],[170.689,436.297,1206.982,711.395],[172.454,434.331,1210.621,723.758],[174.22,432.653,1213.161,735.926],[175.986,430.582,1217.945,747.603],[177.752,428.75,1221.955,758.994],[179.517,426.14,1229.344,770.486],[181.283,425.199,1229.254,781.979],[183.049,423.917,1231.339,792.89],[184.815,421.821,1237.999,803.082],[186.58,419.976,1244.125,812.911],[188.346,417.639,1252.666,822.628],[190.112,415.975,1258.381,832.252],[191.878,414.97,1261.606,841.692],[193.643,412.433,1272.358,850.96],[195.409,410.969,1278.92,860.176],[197.175,409.705,1285.193,869.444],[198.941,408.818,1290.447,878.884],[200.706,407.659,1297.375,888.507],[202.472,407.619,1299.456,898.208],[204.238,407.207,1303.255,907.937],[206.004,406.725,1307.531,917.753],[207.769,407.144,1308.253,927.859],[209.535,407.739,1308.988,938.553],[211.301,407.411,1314.762,950.045],[213.067,407.529,1319.34,962.343],[214.832,407.672,1324.286,975.161],[216.598,407.835,1329.299,988.16],[218.364,407.547,1336.367,1001.191],[220.129,407.547,1342.145,1014.224],[221.895,407.408,1348.538,1027.249],[223.661,407.886,1352.082,1040.18],[225.427,407.518,1358.94,1052.589],[227.192,407.056,1364.89,1063.69],[228.958,410.871,1349.912,1073.505],[230.724,414.302,1335.726,1082.914],[232.49,416.368,1327.69,1092.333],[234.255,419.151,1316.542,1101.786],[236.021,422.353,1303.608,1111.275],[237.787,425.296,1292.348,1120.988],[239.553,425.996,1291.615,1130.97],[241.318,427.793,1285.883,1140.902],[243.084,429.522,1280.032,1150.601],[244.85,432.603,1267.573,1160.064],[246.616,436.194,1252.348,1169.383],[248.381,439.761,1237.36,1178.734],[250.147,442.338,1227.579,1188.371],[251.913,444.281,1221.255,1198.34],[253.679,446.788,1212.404,1208.306],[255.444,450.558,1197.785,1218.21],[257.21,453.274,1188.215,1228.316],[258.976,454.723,1184.962,1238.883],[260.742,457.296,1177.258,1249.935],[262.507,460.718,1166.232,1261.427],[264.273,461.48,1167.498,1273.285],[266.039,463.503,1163.354,1285.389],[267.805,464.15,1165.589,1297.719],[269.57,465.064,1166.657,1310.079],[271.336,467.074,1162.76,1322.382],[273.102,467.782,1164.907,1334.91],[274.868,468.75,1166.159,1347.731],[276.633,470.27,1164.91,1360.521],[278.399,471.837,1163.022,1372.848],[280.165,473.15,1161.638,1384.527],[281.931,475.78,1153.93,1395.806],[283.696,478.554,1145.603,1407.11],[285.462,481.378,1137.637,1418.976],[287.228,482.755,1137.215,1431.975],[288.994,482.79,1143.746,1446.07],[290.759,482.491,1151.983,1460.423],[292.525,484.462,1149.888,1474.578],[294.291,485.498,1152.276,1489.093],[296.057,484.495,1164.306,1504.24],[297.822,485.461,1167.242,1519.046],[299.588,486.864,1167.124,1532.528],[301.354,487.685,1168.157,1544.417],[303.119,491.809,1152.922,1554.987],[304.885,494.888,1141.439,1564.912],[306.651,497.231,1132.928,1574.657],[308.417,499.846,1123.114,1584.36],[310.182,501.318,1118.287,1593.999],[311.948,503.404,1110.445,1603.522],[313.714,506.004,1100.27,1613.034],[315.48,508.142,1092.778,1622.832],[317.245,508.089,1095.874,1633.115],[319.011,508.239,1098.192,1643.493],[320.777,510.286,1091.554,1653.556],[322.543,511.45,1088.418,1663.351],[324.308,513.103,1082.756,1672.977],[326.074,514.507,1077.622,1682.376],[327.84,516.029,1071.18,1691.612],[329.606,519.259,1056.904,1700.834],[331.371,520.505,1052.181,1710.152],[333.137,521.203,1050.633,1719.705],[334.903,522.398,1047.116,1729.377],[336.669,522.61,1047.926,1739.01],[338.434,523.031,1047.483,1748.511],[340.2,524.886,1040.295,1757.899],[341.966,525.608,1038.052,1767.25],[343.732,526.826,1033.533,1776.587],[345.497,527.617,1030.825,1785.899],[347.263,528.812,1026.138,1795.177],[349.029,530.819,1017.95,1804.482],[350.795,531.161,1017.699,1813.923],[352.56,532.394,1013.753,1823.477],[354.326,533.638,1009.624,1832.976],[356.092,535.433,1002.867,1842.417],[357.858,536.654,998.867,1851.928],[359.623,536.763,1000.148,1861.566],[361.389,536.984,1001.054,1871.266],[363.155,538.276,997.189,1880.98],[364.921,539.358,994.269,1890.695],[366.686,539.429,995.874,1900.409],[368.452,539.0,999.725,1910.124],[370.218,539.61,998.916,1919.838],[371.984,540.07,998.751,1929.539],[373.749,540.232,999.79,1939.175],[375.515,539.637,1003.895,1948.673],[377.281,540.339,1001.819,1958.045],[379.046,540.468,1001.91,1967.323],[380.812,541.606,996.843,1976.54],[382.578,543.239,989.079,1985.784],[384.344,543.051,989.658,1995.01],[386.109,541.253,998.007,2004.238],[387.875,538.858,1009.349,2013.506],[389.641,536.751,1019.241,2022.75],[391.407,534.71,1028.54,2031.97],[393.172,533.794,1032.641,2041.186],[394.938,532.329,1039.02,2050.408],[396.704,531.036,1044.17,2059.681],[398.47,530.024,1047.422,2069.122],[400.235,529.126,1049.706,2078.745],[402.001,529.063,1048.094,2088.444],[403.767,529.063,1046.172,2098.158],[405.533,527.99,1049.054,2107.873],[407.298,526.77,1052.592,2117.589],[409.064,525.581,1055.961,2127.318],[410.83,524.019,1060.876,2137.116],[412.596,522.559,1065.037,2147.083],[414.361,521.308,1068.077,2157.167],[416.127,520.013,1071.5,2167.134],[417.893,518.765,1075.004,2176.932],[419.659,516.276,1084.201,2186.663],[421.424,514.618,1089.668,2196.394],[423.19,512.092,1098.873,2206.21],[424.956,509.041,1109.973,2216.296],[426.722,506.59,1117.743,2226.838],[428.487,505.116,1120.684,2237.749],[430.253,502.973,1126.464,2248.799],[432.019,500.971,1131.59,2259.871],[433.785,498.855,1137.246,2270.922],[435.55,495.806,1147.215,2281.86],[437.316,493.151,1155.71,2292.553],[439.082,490.059,1166.349,2303.099],[440.848,487.45,1174.609,2313.815],[442.613,484.075,1185.874,2324.894],[444.379,481.648,1192.438,2336.392],[446.145,480.032,1194.971,2348.281],[447.911,476.446,1205.932,2360.578],[449.676,474.817,1207.511,2373.546],[451.442,473.956,1205.275,2386.94],[453.208,471.252,1211.676,2399.905],[454.974,465.974,1230.245,2412.173],[456.739,463.386,1237.289,2423.905],[458.505,460.092,1248.163,2435.009],[460.271,455.668,1264.637,2445.661],[462.036,452.088,1277.379,2456.273],[463.802,448.762,1288.844,2466.996],[465.568,443.649,1307.897,2478.075],[467.334,441.709,1311.75,2490.097],[469.099,438.543,1320.053,2503.247],[470.865,435.616,1326.804,2516.955],[472.631,431.342,1339.699,2530.539],[474.397,428.199,1347.653,2543.973],[476.162,424.833,1356.282,2557.788],[477.928,422.115,1361.367,2572.379],[479.694,419.218,1366.672,2587.7],[481.46,419.135,1358.917,2603.607],[483.225,419.169,1350.393,2619.833],[484.991,417.479,1349.617,2636.022],[486.757,416.443,1345.783,2652.384],[488.523,415.592,1340.767,2669.213],[490.288,415.483,1332.429,2686.045],[492.054,414.347,1329.014,2702.44],[493.82,413.456,1324.537,2718.792],[495.586,415.249,1307.932,2735.286],[497.351,415.774,1297.801,2750.738],[499.117,414.106,1299.526,2763.737],[500.883,409.906,1314.754,2774.587],[502.649,407.681,1322.357,2784.546],[504.414,406.308,1326.548,2794.281],[506.18,404.332,1333.629,2803.919],[507.946,402.377,1340.945,2813.419],[509.712,399.831,1351.259,2822.799],[511.477,399.373,1352.473,2832.111],[513.243,397.714,1359.364,2841.368],[515.009,395.624,1368.218,2850.62],[516.775,394.558,1371.903,2860.0],[518.54,396.972,1359.348,2869.624],[520.306,398.11,1352.674,2879.177],[522.072,397.484,1354.517,2888.52],[523.838,397.168,1355.077,2897.837],[525.603,397.721,1351.313,2907.279],[527.369,398.787,1344.99,2916.82],[529.135,399.004,1342.766,2926.25],[530.901,399.014,1342.107,2935.518],[532.666,399.438,1340.18,2944.734],[534.432,399.752,1339.195,2953.975],[536.198,398.5,1345.472,2963.253],[537.964,399.344,1342.303,2972.52],[539.729,398.637,1346.083,2981.788],[541.495,397.726,1350.831,2991.066],[543.261,397.804,1350.939,3000.311],[545.026,399.252,1344.611,3009.531],[546.792,400.091,1340.877,3018.747],[548.558,400.471,1339.146,3027.964],[550.324,400.626,1338.262,3037.185],[552.089,400.783,1336.948,3046.453],[553.855,400.907,1335.298,3055.833],[555.621,400.921,1334.11,3065.222],[557.387,400.499,1335.199,3074.527],[559.152,399.811,1337.452,3083.838],[560.918,399.955,1335.49,3093.289],[562.684,399.682,1334.977,3102.914],[564.45,398.943,1336.392,3112.613],[566.215,397.844,1339.394,3122.327],[567.981,397.404,1339.438,3132.041],[569.747,396.998,1339.331,3141.756],[571.513,396.698,1338.745,3151.472],[573.278,396.337,1338.41,3161.202],[575.044,395.714,1339.113,3171.001],[576.81,394.579,1341.788,3180.987],[578.576,393.818,1342.44,3191.198],[580.341,392.447,1345.566,3201.597],[582.107,390.996,1348.724,3212.242],[583.873,389.383,1352.423,3223.043],[585.639,388.223,1354.247,3233.713],[587.404,385.79,1361.935,3244.258],[589.17,383.433,1369.067,3254.976],[590.936,381.181,1375.272,3266.08],[592.702,378.818,1381.391,3277.731],[594.467,376.706,1385.692,3290.088],[596.233,375.755,1384.208,3303.087],[597.999,374.761,1382.463,3316.602],[599.765,373.666,1380.979,3330.341],[601.53,372.077,1382.029,3343.709],[603.296,369.212,1389.381,3356.414],[605.062,366.243,1397.547,3368.744],[606.828,364.302,1401.109,3381.077],[608.593,361.239,1409.853,3393.239],[610.359,357.483,1422.214,3404.891],[612.125,353.501,1435.988,3416.162],[613.891,349.237,1451.044,3427.413],[615.656,345.105,1465.22,3438.937],[617.422,342.553,1471.973,3450.8],[619.188,339.56,1480.436,3462.933],[620.954,338.261,1480.96,3475.431],[622.719,335.986,1485.569,3488.249],[624.485,333.682,1490.332,3501.039],[626.251,331.343,1495.676,3513.369],[628.016,328.679,1503.09,3525.073],[629.782,326.458,1508.839,3536.466],[631.548,323.56,1517.519,3547.961],[633.314,322.528,1517.808,3559.481],[635.079,320.003,1525.298,3570.531],[636.845,317.091,1535.163,3581.051],[638.611,315.171,1540.984,3591.282],[640.377,312.311,1551.386,3601.269],[642.142,309.741,1560.808,3611.07],[643.908,306.529,1573.217,3620.814],[645.674,303.297,1585.613,3630.612],[647.44,301.11,1593.066,3640.559],[649.205,300.735,1592.402,3650.505],[650.971,299.718,1595.41,3660.045],[652.737,298.89,1598.96,3669.265],[654.503,297.253,1607.362,3678.637],[656.268,295.277,1617.917,3688.245],[658.034,294.062,1625.253,3697.943],[659.8,293.75,1628.575,3707.658],[661.566,294.056,1629.16,3717.388],[663.331,292.564,1637.958,3727.2],[665.097,291.716,1644.266,3737.247],[666.863,290.068,1654.476,3747.508],[668.629,287.943,1666.371,3757.473],[670.394,289.576,1660.312,3766.904],[672.16,290.624,1655.996,3776.14],[673.926,290.718,1655.633,3785.357],[675.692,290.719,1655.603,3794.574],[677.457,291.534,1651.764,3803.795],[679.223,292.328,1647.593,3813.063],[680.989,293.429,1641.567,3822.442],[682.755,294.441,1635.938,3831.822],[684.52,295.265,1631.634,3841.09],[686.286,295.662,1629.64,3850.313],[688.052,296.25,1626.811,3859.534],[689.818,297.385,1621.24,3868.783],[691.583,298.498,1615.426,3878.094],[693.349,298.585,1613.971,3887.465],[695.115,300.396,1604.607,3896.896],[696.881,301.526,1598.42,3906.284],[698.646,302.239,1594.583,3915.558],[700.412,302.609,1592.578,3924.791],[702.178,303.899,1586.316,3934.039],[703.943,305.386,1579.01,3943.312],[705.709,306.291,1574.5,3952.557],[707.475,307.569,1568.616,3961.777],[709.241,308.561,1564.142,3970.993],[711.006,309.867,1558.258,3980.209],[712.772,310.399,1555.685,3989.431],[714.538,311.916,1548.276,3998.698],[716.304,314.096,1537.448,4008.069],[718.069,317.28,1522.28,4017.397],[719.835,319.349,1513.043,4026.613],[721.601,321.207,1505.817,4035.994],[723.367,323.164,1498.781,4045.616],[725.132,324.022,1496.99,4055.397],[726.898,324.962,1495.151,4065.362],[728.664,325.157,1496.848,4075.448],[730.43,326.958,1491.19,4085.433],[732.195,328.859,1484.95,4095.339],[733.961,330.512,1480.143,4105.445],[735.727,332.227,1475.698,4116.011],[737.493,334.274,1470.351,4127.063],[739.258,335.962,1467.094,4138.556],[741.024,336.979,1467.218,4150.416],[742.79,339.28,1461.851,4162.546],[744.556,341.112,1458.908,4175.014],[746.321,341.939,1460.626,4187.657],[748.087,343.637,1458.128,4199.96],[749.853,346.025,1451.957,4211.666],[751.619,349.378,1441.193,4223.117],[753.384,351.891,1434.618,4234.98],[755.15,354.365,1429.093,4247.77],[756.916,355.39,1430.545,4261.106],[758.682,355.208,1436.979,4273.961],[760.447,358.319,1428.068,4286.181],[762.213,361.238,1420.319,4298.717],[763.979,362.068,1422.894,4312.343],[765.745,363.677,1422.559,4326.666],[767.51,367.036,1414.51,4341.147],[769.276,369.447,1410.963,4355.939],[771.042,371.54,1409.22,4371.21],[772.808,373.251,1409.769,4387.232],[774.573,375.259,1410.207,4404.878],[776.339,374.17,1425.937,4424.481],[778.105,372.599,1444.192,4444.61],[779.871,371.407,1459.743,4463.321],[781.636,372.498,1463.415,4479.794],[783.402,375.386,1457.923,4494.828],[785.168,377.171,1457.231,4509.685],[786.933,377.553,1462.976,4524.732],[788.699,377.683,1469.503,4539.343],[790.465,379.287,1468.12,4552.406],[792.231,384.015,1450.982,4563.656],[793.996,387.797,1437.174,4574.145],[795.762,390.861,1426.75,4584.76],[797.528,393.606,1418.119,4595.675],[799.294,395.56,1413.153,4606.698],[801.059,397.502,1408.114,4617.607],[802.825,399.546,1402.163,4628.149],[804.591,402.77,1390.289,4638.235],[806.357,405.931,1378.244,4648.05],[808.122,409.651,1363.532,4657.781],[809.888,412.41,1353.097,4667.496],[811.654,415.642,1340.51,4677.195],[813.42,419.182,1326.385,4686.818],[815.185,421.761,1316.116,4696.259],[816.951,425.225,1301.24,4705.533],[818.717,429.236,1283.49,4714.756],[820.483,432.986,1266.88,4723.977],[822.248,436.245,1252.732,4733.222],[824.014,438.191,1244.655,4742.494],[825.78,441.067,1232.221,4751.739],[827.546,445.395,1213.02,4760.961],[829.311,449.018,1197.006,4770.183],[831.077,453.727,1176.526,4779.452],[832.843,455.937,1167.746,4788.841],[834.609,458.497,1157.564,4798.283],[836.374,461.849,1143.829,4807.724],[838.14,464.24,1134.748,4817.3],[839.906,466.435,1127.129,4827.172],[841.672,467.348,1125.579,4837.24],[843.437,469.971,1116.234,4847.223],[845.203,471.878,1109.932,4857.11],[846.969,475.391,1096.597,4867.092],[848.735,476.937,1092.212,4877.159],[850.5,480.001,1080.673,4887.015],[852.266,483.259,1067.552,4896.528],[854.032,486.226,1055.15,4905.853],[855.798,489.796,1040.165,4915.209],[857.563,492.082,1031.867,4924.932],[859.329,493.495,1028.964,4935.649],[861.095,496.492,1021.167,4948.518],[862.861,496.251,1030.073,4964.034],[864.626,497.082,1034.709,4980.242],[866.392,499.366,1032.12,4995.525],[868.158,501.583,1029.353,5010.208],[869.923,503.193,1029.529,5025.168],[871.689,503.946,1033.961,5040.66],[873.455,503.53,1043.496,5055.978],[875.221,503.807,1049.096,5070.263],[876.986,505.465,1047.638,5083.513],[878.752,508.204,1040.745,5096.108],[880.518,510.664,1034.842,5108.417],[882.284,511.921,1034.376,5120.78],[884.049,511.906,1039.607,5133.139],[885.815,513.133,1039.183,5145.407],[887.581,513.102,1044.424,5157.702],[889.347,513.169,1048.911,5169.669],[891.112,512.748,1054.617,5180.718],[892.878,515.44,1045.282,5190.909],[894.644,517.482,1038.092,5200.64],[896.41,519.839,1028.88,5210.103],[898.175,521.771,1021.028,5219.408],[899.941,524.603,1008.981,5228.681],[901.707,526.356,1001.794,5237.959],[903.473,528.836,991.113,5247.201],[905.238,530.951,981.635,5256.417],[907.004,532.469,974.408,5265.658],[908.77,534.985,962.497,5274.93],[910.536,535.701,958.839,5284.175],[912.301,536.555,954.851,5293.395],[914.067,537.304,951.469,5302.611],[915.833,537.714,949.632,5311.827],[917.599,538.199,947.456,5321.044]];
+
+</script>
+<script>
+'use strict';
+const DEM_IMAGE='visuels/relief.webp';
+const $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)];
+const page=h=>'carte.html'+(en?'?lang=en':'')+'#'+h;
+const initialURL=new URL(location.href);
+let en=initialURL.searchParams.get('lang')==='en';
+const t=(a,b)=>en?b:a;
+const ico=id=>'<svg class="ico" aria-hidden="true"><use href="#'+id+'"/></svg>';
+const fmt=(n,d=0)=>n.toLocaleString(t('fr-FR','en-GB'),{minimumFractionDigits:d,maximumFractionDigits:d}).replace(/[\u202f\u00a0]/g,' ');
+const altitude=m=>Math.round(m).toString().replace(/\B(?=(\d{3})+(?!\d))/g,en?',':' ')+' m';
+const closeMenu=()=>{ $('#head').classList.remove('opened');$('#toggle').setAttribute('aria-expanded','false');$('#toggle').innerHTML=ico('menu')};
+$('#toggle').onclick=()=>{if($('#head').classList.contains('opened'))return closeMenu();$('#head').classList.add('opened');$('#toggle').setAttribute('aria-expanded','true');$('#toggle').innerHTML=ico('close');if(document.activeElement===$('#toggle'))$('#nav a').focus({preventScroll:true})};
+document.addEventListener('click',e=>{if(!e.composedPath().includes($('#toggle'))&&$('#head').classList.contains('opened'))closeMenu()});
+document.addEventListener('focusin',e=>{if($('#head').classList.contains('opened')&&!e.target.closest('#head'))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#head').classList.contains('opened')){closeMenu();$('#toggle').focus()}});
+const clip=(x,l,h)=>Math.max(l,Math.min(h,x));
+const end=TRACK.length-1,span=TRACK[end][3],high=Math.max(...TRACK.map(p=>p[2])),low=Math.min(...TRACK.map(p=>p[2]));
+const peakIndex=TRACK.findIndex(p=>p[2]===high);
+const pathXY=TRACK.map(p=>p[0]+','+p[1]).join(' ');
+const lineX=i=>TRACK[i][3]/span*1000;
+const lineY=i=>7+82*(1-(TRACK[i][2]-low)/(high-low));
+const profile=TRACK.map((p,i)=>lineX(i).toFixed(1)+','+lineY(i).toFixed(1)).join(' ');
+let lastCursor=peakIndex,serial=0;
+function terrain(target,main=false){
+ const id='ridge'+(++serial);
+ const name=t('Profil altimétrique','Elevation profile');
+ target.innerHTML='<div class="terrain">'+
+ '<div class="visual" aria-hidden="true"><img src="'+DEM_IMAGE+'" fetchpriority="high" draggable="false" alt="" width="2002" height="1456">'+
+ '<svg class="route" viewBox="0 0 1000 1000" preserveAspectRatio="none"><polyline class="pathLine shadow" points="'+pathXY+'"/><polyline class="pathLine" stroke="#ffd03e" points="'+pathXY+'"/></svg>'+
+ [0,end].map(i=>'<b class="node" style="--x:'+TRACK[i][0]/10+'%;--y:'+TRACK[i][1]/10+'%"></b>').join('')+
+ '<div class="pinDot"><span class="pinTag">'+ico('peak')+'<span></span></span></div></div>'+
+ '<div class="profileBox"><div class="plotHead"><button class="play" type="button"></button><div class="info"><strong>'+name+'</strong><span class="desc">'+t('Terrain simulé','Simulated terrain')+(main?'<span class="sep"> · </span><button type="button" class="openLidar" aria-haspopup="dialog">'+t('Mission IDEX','IDEX project')+'</button>':'')+'</span></div><div style="flex:1"></div><span class="stats"></span></div>'+
+ '<div class="chart"><svg aria-hidden="true" viewBox="0 0 1000 100" preserveAspectRatio="none">'+
+ '<defs><linearGradient id="'+id+'" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#6ce2d2" stop-opacity=".47"/><stop offset="1" stop-color="#60e1cd" stop-opacity=".035"/></linearGradient></defs>'+
+ '<path d="M0 10H1000M0 50H1000M0 98H1000" vector-effect="non-scaling-stroke" stroke="#8eb2ba3a" stroke-dasharray="3 5" fill="none"/>'+
+ '<polygon points="0,100 '+profile+' 1000,100" fill="url(#'+id+')"/><polyline points="'+profile+'" stroke="#83e9da" stroke-linejoin="round" fill="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>'+
+ '<line class="cursor" x1="0" x2="0" y1="0" y2="100" stroke="#ffd044" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><i class="chartDot"></i>'+
+ '<input type="range" min="0" max="'+end+'" step="1" aria-label="'+t('Relever l’altitude le long du tracé','Read the elevation along the route')+'"></div>'+
+ '<div class="terrainDetails"><span>0 km</span><span class="hint">'+t('Faites glisser le point','Drag the point')+'</span><span>'+fmt(span/1000,2)+' km</span></div></div></div>';
+ const find=q=>target.querySelector(q), dot=find('.pinDot'),tag=find('.pinTag span'),stat=find('.stats'),range=find('input'),stage=find('.visual'),line=find('.cursor'),cd=find('.chartDot'),chart=find('.chart'),b=find('.play');
+ if(main)find('.openLidar').onclick=()=>showCase(work.findIndex(p=>p.key==='lidar'));
+ let i=lastCursor,anim=0,start=null,initTimer=0;
+ const set=(pos)=>{
+  i=clip(Math.round(pos),0,end);if(main)lastCursor=i;
+  const [x,y,z,at]=TRACK[i];range.value=i;dot.style.setProperty('--x',x/10+'%');dot.style.setProperty('--y',y/10+'%');
+  dot.style.setProperty('--shift',Math.round(16*(Math.max(0,1-(x-75)/70)-Math.max(0,1-(918-x)/70)))+'px');
+  tag.textContent=altitude(z);stat.textContent=fmt(at/1000,2)+' km';
+  let x0=lineX(i);line.setAttribute('x1',x0);line.setAttribute('x2',x0);
+  cd.style.setProperty('--px',x0/10+'%');cd.style.setProperty('--py',lineY(i)+'%');
+  range.setAttribute('aria-valuetext',stat.textContent+', '+t('altitude ','elevation ')+altitude(z));
+ };
+ const state=playing=>{b.innerHTML=ico(playing?'pause':'play');b.title=playing?t('Mettre en pause','Pause'):t('Parcourir le profil','Play the profile');b.setAttribute('aria-label',b.title);};
+ function stop(){clearTimeout(initTimer);if(anim)cancelAnimationFrame(anim);anim=0;state(false);}
+ function play(a,z,duration){
+  stop();start=null;state(true);const go=now=>{
+   if(start===null)start=now;let f=clip((now-start)/duration,0,1);
+   const ratio=a+(z-a)*(1-Math.cos(f*Math.PI))*.5;set(ratio);
+   if(f<1)anim=requestAnimationFrame(go);else stop();
+  };anim=requestAnimationFrame(go);
+ }
+ const meter=(v)=>{
+  let min=0,max=end;while(max-min>1){let j=Math.round((min+max)/2);if(TRACK[j][3]<v)min=j;else max=j;}
+  return Math.abs(v-TRACK[min][3])<Math.abs(v-TRACK[max][3])?min:max;
+ };
+ let dragging=false,element;
+ function point(e,origin){
+  const r=origin.getBoundingClientRect(),u=clip((e.clientX-r.left)/r.width,0,1);
+  set(origin===stage?(u*1000-TRACK[0][0])/(TRACK[end][0]-TRACK[0][0])*end:meter(u*span));
+ }
+ [stage,chart].forEach(o=>{
+   o.addEventListener('pointerdown',e=>{if(e.button>0)return;stop();dragging=true;element=o;o.setPointerCapture(e.pointerId);if(o===chart)range.focus({preventScroll:true});point(e,o);e.preventDefault()});
+   o.addEventListener('pointermove',e=>{if(dragging&&element===o)point(e,o)});
+   o.addEventListener('lostpointercapture',()=>dragging=false);
+   o.addEventListener('pointercancel',()=>dragging=false);
+ });
+ range.oninput=()=>{stop();set(+range.value)};
+ range.onkeydown=()=>stop();
+ b.onclick=()=>{if(anim)stop();else play(i>=end-2||i===peakIndex?0:i,end,5800*(i===peakIndex||i>=end-2?1:1-i/end))};
+ const intro=main&&serial===1&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash;
+ set(intro?0:i);state(false);
+ if(intro){
+   initTimer=setTimeout(()=>{if(window.scrollY<60&&!document.hidden)play(0,peakIndex,2600);else set(peakIndex)},330);
+ }
+ return stop;
+}
+const work=[
+ {key:'foncier',title:['Observatoire foncier','Land observatory'],client:'Paris La Défense',note:['Comment réunir sur une seule carte les ventes, les lots et le bâti de quatre communes ?','How can one map show sales, units and buildings across four municipalities?'],solution:['J’ai relié les parcelles du cadastre aux bâtiments, aux lots et aux transactions immobilières, puis créé une carte web et une application ArcGIS Experience Builder.','I linked cadastral plots to buildings, units and property sales, then built a web map and an ArcGIS Experience Builder application.'],outcome:['Les géomètres passent de la vue du quartier à la fiche d’une parcelle et consultent son historique de ventes.','Surveyors can go from a neighbourhood map to a plot and review its sales history.'],tech:['Experience Builder','MAJIC','DV3F','BDNB'],link:'projet-observatoire-foncier',demo:true},
+ {key:'migration',title:['D’Oracle à PostGIS','From Oracle to PostGIS'],client:'Niort Agglo',note:['Comment transférer une géodatabase en conservant les relations, les droits et le versionnement ?','How do you move an enterprise geodatabase while preserving relationships, permissions and versioning?'],solution:['J’ai inventorié les dépendances, organisé la copie en trois vagues et comparé les objets source et cible à chaque étape.','I mapped dependencies, organised the migration in three waves and compared source and target objects at each stage.'],outcome:['J’ai remis les scripts, le rapport de contrôle et le dossier d’exploitation. La bascule des applications et le suivi des anomalies relèvent de la collectivité.','I delivered the scripts, validation report and operations guide. The local authority was responsible for application cutover and issue resolution.'],tech:['Oracle Spatial','PostgreSQL','PostGIS','ArcGIS Enterprise'],link:'projet-migration-geodatabase'},
+ {key:'energie',title:['Potentiel énergétique','Energy potential'],client:'IDEX',note:['Quelles communes méritent une étude plus approfondie de leurs besoins énergétiques ?','Which municipalities warrant a closer look at their energy needs?'],solution:['J’ai harmonisé les données de consommation, de bâti et de réseaux par commune. J’ai développé un tableau de bord et automatisé sa déclinaison par région dans ArcGIS Pro.','I standardised energy, building and utility data by municipality, built a dashboard and automated regional versions using ArcGIS Pro.'],outcome:['L’équipe de prospection peut comparer les communes, consulter les cartes de densité et exporter ses résultats en PDF depuis ArcGIS Enterprise.','The business development team can compare municipalities, view density maps and export results to PDF from ArcGIS Enterprise.'],tech:['FME','ArcPy','Leaflet','ArcGIS Enterprise'],link:'projet-potentiel-communes',demo:true},
+ {key:'lidar',title:['Profil altimétrique LiDAR','LiDAR elevation profile'],client:'IDEX · ZTN Réseaux',note:['Comment obtenir l’altitude du terrain sur tout un réseau sans relever les points un à un ?','How can a team find ground elevations across an entire network without sampling every point by hand?'],solution:['J’ai développé une extension ArcGIS Pro qui place des points à intervalles réguliers sur chaque tronçon, puis extrait leur altitude à partir d’un modèle numérique de terrain ou de données LiDAR.','I built an ArcGIS Pro extension that generates points along each segment and samples the ground elevation from a digital terrain model or LiDAR data.'],outcome:['Les équipes peuvent traiter plusieurs tronçons en une seule fois. Une même couche associe chaque point à son réseau et indique ses coordonnées et l’altitude du terrain.','Teams can process multiple segments in a single run. One layer links each point to its network and includes coordinates and ground elevation.'],tech:['ArcGIS Pro','Python','ArcPy','LiDAR HD'],link:'projet-ztn-reseaux',demo:true},
+ {key:'clone',title:['Smart Clone','Smart Clone'],client:'ArcGIS Enterprise',note:['Comment transférer des applications entre deux portails et retrouver les liens à mettre à jour ?','How can an application move between two portals without losing track of its dependencies?'],solution:['J’ai automatisé en Python la copie d’un dossier d’applications entre deux portails ArcGIS Enterprise et le contrôle de leurs références aux services.','I automated the transfer of an application folder between two ArcGIS Enterprise portals and checked each reference to an underlying service in Python.'],outcome:['Le rapport distingue les services dupliqués de ceux qui restent liés au portail source. L’administrateur sait lesquels vérifier.','A report distinguishes duplicated services from those still linked to the source portal, giving administrators a clear review list.'],tech:['Python','JSON','ArcGIS Enterprise'],link:'projet-clonage'},
+ {key:'solaire',title:['Du foncier public au solaire','Public land for solar power'],client:'AGILE',note:['Parmi les terrains vacants de l’État, lesquels méritent une étude pour une centrale solaire au sol ?','Which vacant state-owned plots deserve a closer look for a ground-mounted solar farm?'],solution:['J’ai restauré les fichiers fonciers du Cerema dans PostGIS et croisé les parcelles avec les contraintes d’urbanisme, l’environnement et les infrastructures. J’ai automatisé les traitements pour comparer les sites selon les mêmes critères.','I restored Cerema land records in PostGIS and overlaid planning, environmental and infrastructure constraints. I automated the workflow so every site could be assessed consistently.'],outcome:['Une sélection hiérarchisée des terrains et une plateforme cartographique pour les consulter. Les équipes disposent d’un premier tri avant les études de faisabilité.','A ranked shortlist and a web map for reviewing the selected sites, giving teams a first filter before feasibility studies.'],tech:['PostGIS','FME','Python','ArcGIS Pro','QGIS'],link:'projet-terrains-solaires'}
+];
+const pair=a=>a[en?1:0];
+const art=(vb,body)=>'<svg viewBox="'+vb+'" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">'+body+'</svg>';
+function building(x,y,w,d,h,sel){
+ const a=sel?['#ffe390','#eaaa2f','#bf7821']:['#a7d3d4','#397a85','#1c5361'];
+ return '<g transform="translate('+x+' '+y+')"><rect x="4" y="6" width="'+w+'" height="'+d+'" fill="#001422" opacity=".69"/><path d="M0 0h'+w+'v'+d+'H0z" fill="'+a[2]+'"/><path d="M0 '+d+'l-'+h+' -'+h+'v-'+d+'l'+h+' '+h+'Z" fill="'+a[1]+'"/><rect x="-'+h+'" y="-'+h+'" width="'+w+'" height="'+d+'" stroke="#bfe7e5" stroke-width=".8" fill="'+a[0]+'"/><rect x="'+(4-h)+'" y="'+(4-h)+'" width="'+(w-8)+'" height="'+(d-8)+'" fill="none" stroke="'+a[1]+'" stroke-width=".8"/></g>';
+}
+function parcels(sel=1){
+ let g='<g transform="matrix(.94 -.39 .77 .61 -55 194)">';
+ for(let j=-2;j<5;j++)for(let i=-2;i<7;i++){
+   let x=106*i,y=116*j-116;
+   if(j===1&&i>=1&&i<=3)continue;
+   g+='<g opacity=".56" transform="translate('+x+' '+y+')"><rect width="99" height="103" rx="3" fill="#184650" stroke="#679097"/>'+building(17,21,30,65,9,false)+building(63,23,26,34,14,false)+building(60,70,25,22,6,false)+'</g>';
+ }
+ for(let i=0;i<3;i++){let hot=i===sel;
+ g+='<g transform="translate('+(106*(i+1))+' 0)" data-parcel="'+i+'"><rect x="1" y="0" width="100" height="104" fill="'+(hot?'#987329':'#29606d')+'" stroke="'+(hot?'#ffdc60':'#bbdfd9')+'" stroke-width="'+(hot?3.5:1.6)+'"/>';
+ if(i===0)g+=building(20,24,62,30,13,hot)+building(26,69,30,24,9,hot);
+ if(i===1)g+=building(21,27,31,34,22,hot)+building(65,24,25,28,12,hot)+building(24,72,25,17,8,hot)+building(66,70,26,25,15,hot);
+ if(i===2)g+=building(19,24,65,55,14,hot);
+ g+='</g>';}
+ return art('0 0 480 242',g+'</g>');
+}
+function network(clone=false,step=clone?0:1){
+ let n='';
+ function plate(x,y,size,shade){
+ let k=shade?'#ffcd42':'#6dc8c2',color=shade?'#96701f':'#15616a';
+ return '<g transform="translate('+x+' '+y+') scale('+size+')"><path d="M-89 0v12L0 55l89-43V0Z" fill="'+color+'" stroke="'+k+'" stroke-width="1.5"/><path d="M-89 0 0 -43l89 43L0 43Z" fill="'+(shade?'#faca50':'#237886')+'" stroke="'+(shade?'#ffe9a7':'#86ddd2')+'" stroke-width="2"/><path d="M-49 -1l48 -22 49 23-48 24zM-25 -12l48 24M26 -11l-51 23" stroke="'+(shade?'#654719':'#a0e9d8')+'" fill="none" stroke-width="1.4"/></g>';
+ }
+ n+='<g fill="none" stroke="#7ee3da" opacity=".25">';
+ for(let j=-5;j<=6;j++)n+='<path d="M-10 '+(36*j)+'l500 245 M490 '+(36*j)+'l-500 245"/>'; n+='</g>';
+ if(clone){
+   for(let i=0;i<5;i++)n+='<path d="M117 '+(84+i*17)+' Q212 '+(12+i*37)+' 254 '+(75+i*20)+' T365 '+(84+i*17)+'" stroke="'+(i===2?'#ffd147':'#60adba')+'" stroke-width="'+(i===2?3:1.6)+'" fill="none" stroke-dasharray="'+(i===3?'4 5':'none')+'"/>';
+   for(let i=0;i<3;i++)n+=plate(109,158-i*33,1.04,false)+plate(370,158-i*33,1.04,i===2);
+   if(step){
+     n+='<path d="M367 97C342 223 139 223 108 97" fill="none" stroke="#ffcb52" stroke-width="3" stroke-dasharray="7 6"/><g transform="translate(239 188)"><circle r="17" fill="#ffd044" stroke="#051e2c" stroke-width="3"/><path d="M0 -8v9M0 7v.1" stroke="#122d3b" stroke-width="4" stroke-linecap="round"/></g>';
+   }else n+='<circle cx="244" cy="111" r="6" fill="#ffd044" stroke="#061d29" stroke-width="2"/>';
+ }else{
+   for(let i=0;i<3;i++){let x=96+i*144,y=142-i*27;
+    if(i<2)n+='<path d="M'+x+' '+(y+28)+'l77 36 67-35v-38" fill="none" stroke="#8eb7c0" stroke-dasharray="4 4" stroke-width="2"/>';
+    for(let k=0;k<3;k++) n+=plate(x,y+23-k*22,.82,i===step&&k===2);
+   }
+ }
+ return art('0 0 480 242',n);
+}
+function power(sel=1){
+ let body='<g transform="translate(230 119) scale(1.05 .94) rotate(-12)">';
+ let markers=[[0,0],[-100,52],[103,-47]];
+ for(let j=-6;j<=6;j++)for(let i=-7;i<=7;i++){
+  const x=i*37+(j%2)*18.5,y=j*32, r=(Math.sin(i*1.83+j*3)+1)/2;
+  const near=markers.some(([a,b])=>Math.hypot(a-x,b-y)<47);
+  const c=near?'#398d91':r>.67?'#286571':r>.23?'#144753':'#0a3846';
+  body+='<path d="M'+x+' '+(y-20)+'l17 10v20l-17 10-17-10v-20Z" stroke="#74a4a788" fill="'+c+'" stroke-width=".65"/>';
+ }
+ body+='<path d="M-280 70Q-170 10 -147 -19T-26 -45Q39 -89 83 -80T261 -23" fill="none" stroke="#5bd9e6" stroke-width="5"/>';
+ for(let k=0;k<3;k++){
+  const [x,y]=markers[k],z=[53,87,49][k],h=k===sel;
+  body+='<g transform="translate('+x+' '+y+')" data-sector="'+k+'"><path d="M-17 10l17 10 17-10v-'+z+'h-34Z" fill="'+(h?'#ca8420':'#3e9193')+'" stroke="'+(h?'#ffdd75':'#7dc5c6')+'"/><path d="M-17 10l17 10v-'+z+'l-17-10Z" fill="'+(h?'#f5ba31':'#61b3b0')+'"/><path d="M0 '+(-z)+'l17 10-17 10-17-10Z" fill="'+(h?'#ffe083':'#a7e6db')+'"/></g>';
+ }
+ return art('0 0 480 242',body+'</g>');
+}
+function solar(step=2){
+ const best={'1,0':1,'3,1':2,'2,-1':3},out=new Set(['0,0','2,0','4,0','1,1','4,-1','0,-1','2,2','5,1','3,-1','0,2','-1,1','5,-1']);
+ let g='<g transform="matrix(.84 -.35 .69 .55 -14 178)">';
+ for(let j=-3;j<4;j++)for(let i=-3;i<7;i++){
+  const k=i+','+j,n=best[k],hot=step===2&&n,off=step>0&&!n,x=i*96,y=j*92;
+  g+='<g transform="translate('+x+' '+y+')"'+(off?' opacity=".6"':'')+'><rect width="89" height="85" rx="3" fill="'+(hot?'#987329':off?'#113641':'#29606d')+'" stroke="'+(hot?'#ffdc60':off?'#4b7681':'#9fcfca')+'" stroke-width="'+(hot?3.2:1.3)+'"/>';
+  if(off&&out.has(k))g+='<path d="M12 73 77 12M12 42 44 12M45 73 77 43" stroke="#e8875a" stroke-width="2.2" opacity=".8"/>';
+  if(hot)for(let a=0;a<3;a++)g+='<g transform="translate(10 '+(10+a*23)+')"><path d="M4 7h69v14H4z" fill="#001422" opacity=".5"/><path d="M0 0h69v14H0z" fill="#1d4c7c" stroke="#bfe1f3" stroke-width="1.2"/><path d="M11.5 0v14M23 0v14M34.5 0v14M46 0v14M57.5 0v14M0 7h69" stroke="#8fc3e0" stroke-width=".8"/></g>';
+  g+='</g>';
+ }
+ g+='</g>';
+ if(step===2)for(const k in best){const [i,j]=k.split(',').map(Number),u=i*96+44,v=j*92+42,x=.84*u+.69*v-14,y=-.35*u+.55*v+178;
+  g+='<g transform="translate('+x.toFixed(1)+' '+(y-30).toFixed(1)+')"><path d="M0 14v16" stroke="#ffd044" stroke-width="2.5"/><circle r="15" fill="#ffd044" stroke="#051e2c" stroke-width="2.5"/><text y="6" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="17" font-weight="700" fill="#071d23">'+best[k]+'</text></g>'}
+ return art('0 0 480 242',g);
+}
+function figureFor(p){
+ return p.key==='foncier'?parcels():p.key==='migration'?network():p.key==='energie'?power():p.key==='solaire'?solar():p.key==='clone'?network(true):'<img alt="" width="2002" height="1456" loading="lazy" src="'+DEM_IMAGE+'">';
+}
+function renderWork(){
+ $('#projectGrid').innerHTML=work.map((p,i)=>'<button type="button" class="mission" data-id="'+i+'" aria-haspopup="dialog"><span class="poster">'+figureFor(p)+(p.demo?'<span class="demoLabel">'+ico('play')+t('Démo','Demo')+'</span>':'')+'</span><span class="meta">'+p.client+'</span><strong>'+pair(p.title)+'</strong><span class="query">'+pair(p.note)+'</span><span class="openCase">'+t('Voir la mission','View project')+'</span></button>').join('');
+}
+const box=$('#caseDialog');
+let current=0, stopDemo=()=>{},stopHero=()=>{},prevFocus=null;
+function example(p){
+ let el=$('#example');
+ if(p.key==='lidar'){stopDemo=terrain(el);return}
+ let title='',capt='',fig=figureFor(p),options=[],values=[],s=1;
+ if(p.key==='foncier'){
+  title=t('Sélectionnez une parcelle','Select a plot');options=['AB 12','AB 13','AB 14']; values=[t('840 m² · 2 bâtiments · Vente en 2019','840 m² · 2 buildings · Sale in 2019'),t('1 230 m² · 4 bâtiments · Vente en 2023','1,230 m² · 4 buildings · Sale in 2023'),t('610 m² · 1 bâtiment · Vente en 2017','610 m² · 1 building · Sale in 2017')];
+ }else if(p.key==='energie'){
+  title=t('Comparez trois communes','Compare three towns');options=[t('Centre','Centre'),t('Ouest','West'),t('Est','East')];values=[[28,14],[46,12],[26,18]].map(([v,h])=>t(v+' GWh/an sur '+h+' km² · '+fmt(v/h,2)+' GWh/km²/an',v+' GWh/year over '+h+' km² · '+fmt(v/h,2)+' GWh/km²/year'));
+ }else if(p.key==='migration'){
+  title=t('Les étapes de la migration','Migration workflow');options=[t('Inventaire','Inventory'),t('Transfert','Transfer'),t('Contrôle','Checks')];values=[t('Identifier les dépendances et les droits à conserver.','Identify the dependencies and permissions to preserve.'),t('Répartir la copie des données en trois vagues.','Copy the data in three waves.'),t('Comparer les deux bases et consigner les écarts.','Compare both databases and record any differences.')];
+ }else if(p.key==='clone'){
+  title=t('Du portail source au portail cible','From source to target');options=[t('Copie','Copy'),t('Vérification','Check')];values=[t('Le script transfère les applications sélectionnées.','The script transfers the selected applications.'),t('Le rapport signale les services encore liés à la source.','The report flags services still linked to the source.')];s=0;
+ }else{
+  title=t('Du fichier foncier à la sélection','From land records to a shortlist');options=[t('Foncier','Land'),t('Contraintes','Constraints'),t('Classement','Ranking')];values=[t('Repérer les terrains de l’État dans les fichiers fonciers.','Find state-owned plots in the land records.'),t('Croiser urbanisme, environnement et infrastructures.','Overlay planning, environment and infrastructure.'),t('Retenir et classer les terrains à étudier.','Shortlist and rank the plots to study.')];s=2;
+ }
+ capt=p.demo?t('Exemple interactif sur données fictives.','Interactive example with fictional data.'):t('Schéma de principe.','Schematic illustration.');
+ el.innerHTML='<div class="caseGraphic">'+fig+'</div><div class="controls"><h3>'+title+'</h3><div id="options"></div><p id="result" aria-live="polite"></p><small>'+capt+'</small></div>';
+ const opts=$('#options'),res=$('#result'),picture=el.querySelector('.caseGraphic');
+ opts.innerHTML=options.map((v,i)=>'<button data-opt="'+i+'">'+v+'</button>').join('');
+ const choose=(ind)=>{
+  s=ind;res.textContent=values[s];
+  opts.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===s?'true':'false'));
+  if(p.key==='foncier')picture.innerHTML=parcels(s);
+  if(p.key==='energie')picture.innerHTML=power(s);
+  if(p.key==='migration')picture.innerHTML=network(false,s);
+  if(p.key==='solaire')picture.innerHTML=solar(s);
+  if(p.key==='clone')picture.innerHTML=network(true,s);
+ };
+ opts.onclick=e=>{let b=e.target.closest('button');if(b)choose(+b.dataset.opt)};
+ picture.onclick=e=>{let b=e.target.closest('[data-parcel],[data-sector]');if(b)choose(+(b.dataset.parcel??b.dataset.sector))};
+ choose(s);
+}
+function showCase(i,push=true){
+ stopDemo();stopHero();current=(i+work.length)%work.length;
+ const p=work[current];$('#casePos').textContent=t('Mission ','Project ')+(current+1)+' / 6';
+ $('#caseBody').innerHTML='<div class="caseIntro"><span class="missionBrand">'+p.client+'</span><h2 id="caseTitle">'+pair(p.title)+'</h2><p>'+pair(p.note)+'</p></div><div class="caseGrid"><div id="example" class="'+p.key+'"></div><div class="role"><h3>'+t('Mon intervention','My contribution')+'</h3><p>'+pair(p.solution)+'</p><h3>'+t('Résultat','Outcome')+'</h3><p>'+pair(p.outcome)+'</p><ul>'+p.tech.map(v=>'<li>'+v+'</li>').join('')+'</ul><a href="'+page(p.link)+'" class="link">' +t('Fiche du portfolio','Full portfolio entry')+'</a></div></div>';
+ example(p);
+ if(!box.open){prevFocus=document.activeElement;box.showModal();document.documentElement.classList.add('panelOn');}
+ box.scrollTop=0;$('#closeCase').focus({preventScroll:true});
+ if(push)try{const u=new URL(location.href);u.hash='mission-'+p.key;if(history.state?.caseUI)history.replaceState({caseUI:true},'',u);else history.pushState({caseUI:true},'',u)}catch{}
+}
+function dismiss(go=true){
+ if(!box.open)return;
+ stopDemo();box.close();document.documentElement.classList.remove('panelOn');prevFocus?.focus?.({preventScroll:true});
+ if(go)try{if(history.state?.caseUI)history.back();else if(location.hash.startsWith('#mission-')){history.replaceState({},'','#missions');$('#missions').scrollIntoView()}}catch{}
+}
+box.oncancel=e=>{e.preventDefault();dismiss()};
+box.onclick=e=>{if(e.target===box){const r=box.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss()}};
+$('#closeCase').onclick=()=>dismiss();
+$('#prev').onclick=()=>showCase(current-1);
+$('#next').onclick=()=>showCase(current+1);
+$('#projectGrid').onclick=e=>{let x=e.target.closest('[data-id]');if(x)showCase(+x.dataset.id)};
+function sync(){let i=work.findIndex(p=>location.hash==='#mission-'+p.key);if(i>=0)showCase(i,false);else dismiss(false)}
+window.addEventListener('popstate',sync);
+let timer=0;
+$('#copyMail').onclick=async()=>{
+ const txt=$('.email').textContent;let success=false;
+ try{await navigator.clipboard.writeText(txt);success=true}catch{
+ const range=document.createRange();range.selectNodeContents($('.email'));const selection=getSelection();selection.removeAllRanges();selection.addRange(range);
+ try{success=document.execCommand('copy')}catch{}
+ }
+ $('#feedback').textContent=success?t('Adresse copiée','Email copied'):t('Sélectionnez et copiez l’adresse','Select and copy the address');
+ clearTimeout(timer);timer=setTimeout(()=>{$('#feedback').textContent=''},2600)
+};
+function film(){
+ const l=en?'en':'fr';
+ $('.fv').innerHTML='<video src="video/presentation-'+l+'.mp4" poster="video/presentation-'+l+'.webp" width="1920" height="1080" preload="none" muted playsinline aria-label="'+t('Vidéo de présentation d’Ibrahim SOUMAHORO','Video introduction to Ibrahim SOUMAHORO')+'"></video><button type="button" class="action yellow">'+ico('play')+'<span>'+t('Voir la vidéo','Watch the video')+'</span></button>';
+ const v=$('.fv video'),b=$('.fv button');v.onplay=()=>{b.hidden=true};b.onclick=()=>{v.controls=true;v.play();v.focus({preventScroll:true})};
+}
+function translate(){
+ document.documentElement.lang=en?'en':'fr';document.title='Ibrahim SOUMAHORO · '+t('Consultant SIG senior et ingénieur géomaticien','Senior GIS consultant and geomatics engineer');
+ document.querySelectorAll('[data-en]').forEach(x=>{x.dataset.fr??=x.textContent;x.textContent=en?x.dataset.en:x.dataset.fr});
+ $('.brand').ariaLabel=t('Ibrahim SOUMAHORO, accueil','Ibrahim SOUMAHORO, home');
+ $('#lang').ariaLabel=t('Switch to English','Passer en français');$('#copyMail').ariaLabel=t('Copier l’adresse e-mail','Copy email');$('#closeCase').ariaLabel=t('Fermer','Close');
+ all('[data-p]').forEach(a=>a.href=page(a.dataset.p));film();
+ all('.cv').forEach(a=>a.href='cv/Ibrahim-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf');
+ stopHero();stopHero=terrain($('#terrainBox'),true);renderWork();
+}
+$('#lang').onclick=()=>{en=!en;try{const u=new URL(location.href);if(en)u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(history.state,'',u.href)}catch{}translate()};
+translate();sync();
+
+</script>
+
+</body></html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carte et projets · Ibrahim SOUMAHORO</title>
+<meta name="description" content="Portfolio d'Ibrahim SOUMAHORO, consultant SIG senior, ingénieur géomaticien et topographe : un voyage sur la carte, de projet en projet.">
+<link rel="canonical" href="https://ibrahsoumahoro.com/carte.html">
+<style>
+@font-face{font-family:Manrope;font-display:swap;src:url(polices/manrope.woff) format("woff");font-weight:700}
+@font-face{font-family:Inter;font-display:swap;src:url(polices/inter.woff) format("woff");font-weight:400}
+@font-face{font-family:Inter;font-display:swap;src:url(polices/inter-gras.woff) format("woff");font-weight:700}
+@font-face{font-family:Mono;font-display:swap;src:url(polices/dm-mono.woff) format("woff");font-weight:400}
+:root{--ink:#071e2b;--sea:#0b4a5a;--land:#dcebe4;--sun:#ffd044;--red:#ff4b2b;--line:#d3dfe1;--mute:#4c666d}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3{font-family:Manrope,Inter,Arial,sans-serif}h1,h2{line-height:1.05;letter-spacing:-.05em}h2{font-size:clamp(34px,4.6vw,58px)}
+a{color:inherit}button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(18px,4vw)}
+nav{position:fixed;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;gap:12px;padding:10px max(14px,2.4vw);pointer-events:none}
+nav>*{pointer-events:auto;display:flex;gap:4px;background:#fff;border-radius:6px;padding:0 6px}
+nav a,#lang{min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center;padding:0 10px;text-decoration:none;font-weight:600;background:none;border:0;cursor:pointer}nav a:hover,#lang:hover{text-decoration:underline;text-underline-offset:4px}
+#v{position:relative;background:var(--sea)}
+#st{position:sticky;top:0;height:100svh;overflow:hidden}#cv{width:100%;height:100%;display:block}
+#pos{background:#06262fd9;border-radius:6px;padding:6px 12px 10px;position:absolute;right:max(14px,2.4vw);bottom:16px;color:#fff;font-variant-numeric:tabular-nums;font-size:15px;text-align:right}
+#pos i{display:block;height:7px;border:2px solid #fff;border-top:0;margin:2px 0 0 auto}
+#ra{background:#06262fd9;border-radius:6px;padding:8px 12px!important;position:absolute;right:max(14px,2.4vw);top:50%;transform:translateY(-50%);list-style:none;padding:0;display:grid;justify-items:end}
+#ra a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:34px;font-size:15px}#ra a::after{content:"";width:12px;height:12px;border:2px solid #fff;border-radius:50%}#ra a[aria-current]{font-weight:700}#ra a[aria-current]::after{background:var(--sun);border-color:var(--sun)}
+nav img{display:none;border-radius:50%;object-fit:cover}
+#qt{position:absolute;left:max(14px,2.4vw);bottom:16px;background:var(--ink);color:#fff;border-radius:6px;min-height:44px;display:flex;align-items:center;padding:0 16px;font-weight:700;text-decoration:none;visibility:hidden;z-index:1}#qt.on{visibility:visible}#qt::before{content:"×";font-size:22px;line-height:1;margin-right:9px;color:var(--sun)}
+.steps{position:relative;margin-top:-100svh;pointer-events:none}
+.step{min-height:112svh;display:flex;align-items:center;padding:80px max(14px,4vw)}
+.card h1{font-size:clamp(34px,4vw,52px);margin-bottom:14px}#depart .card{padding-bottom:26px}
+.card{pointer-events:auto;background:#fff;border-radius:8px;padding:26px 28px;width:min(440px,100%)}
+.card h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:8px}.card>p{margin-bottom:14px}.card small{font-size:15px;font-weight:600;color:var(--mute)}
+.pw{border-top:1px solid var(--line)}.dm{min-height:44px;padding:6px 16px;margin:0 0 14px;border:2px solid var(--ink);border-radius:6px;background:none;font-weight:700;cursor:pointer}.dm::before{content:"▶";font-size:.75em;margin-right:9px;color:var(--red)}.dm:hover{background:var(--ink);color:#fff}
+.pj{display:block;width:100%;text-align:left;background:none;border:0;padding:12px 34px 12px 0;cursor:pointer;position:relative}.pj b{display:block;font-size:19px;line-height:1.2}.pj span{display:block;font-size:15px;color:var(--mute)}.pj::after{content:"→";position:absolute;right:4px;top:12px;font-size:20px;color:var(--red)}.pj:hover b{text-decoration:underline;text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:6px;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none}.btn.o{background:var(--ink);color:#fff}
+section{padding-block:clamp(56px,7vw,100px)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin:26px 0 20px}
+#f,#ct{display:flex;flex-wrap:wrap;gap:8px}#f button,#ct button{min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--ink);background:#fff;cursor:pointer}#f button[aria-pressed=true],#ct button[aria-pressed=true]{background:var(--ink);color:#fff}
+#q{min-height:44px;width:min(100%,330px);padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:#fff}
+.ex{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:28px;align-items:start}#mb{position:relative;height:min(640px,76svh);border-radius:8px;overflow:hidden;background:var(--sea)}#mc{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}#mc.g{cursor:grabbing}.zz{position:absolute;right:12px;top:12px;display:grid;gap:6px}.zz button{width:46px;height:46px;border:0;border-radius:6px;background:#fff;font-size:24px;font-weight:600;cursor:pointer}#ml{max-height:min(640px,76svh);overflow:auto}.lp{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:52px;align-items:center;padding:8px 12px;border:0;border-top:1px solid var(--line);background:none;text-align:left;font-size:20px;font-weight:700;cursor:pointer}.lp:hover{background:#e9f0ee}.lp[aria-expanded=true]{background:var(--ink);color:#fff;border-radius:6px}.lm{padding:0 12px 10px}.lm .pw:first-child{border-top:0}
+#l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 36px}
+.yel{background:#edf3f1}.sk h3::before{content:"";display:block;width:34px;height:5px;border-radius:3px;background:var(--sun);margin-bottom:14px}.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px 36px;margin-top:34px}.sk h3{font-size:22px;line-height:1.15;margin-bottom:8px}
+.me{display:flex;gap:22px;align-items:center;margin:26px 0 34px}.me img{width:120px;height:120px;border-radius:8px}.me p{max-width:62ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:36px 56px}.cols h3{font-size:24px;margin-bottom:10px}.cols ul{list-style:none;padding:0}.cols li{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px}.cols li b{display:block}
+.end{background:var(--sea);color:#fff}.end h2{margin-bottom:26px;overflow-wrap:anywhere}
+footer{background:var(--ink);color:#c5d7db;font-size:15px;padding-block:20px}
+#sh{width:max(70vw,min(760px,94vw));max-width:none;height:min(90dvh,1000px);max-height:none;margin:auto;border:0;border-radius:12px;padding:0;background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 20px 80px #06262f80}
+dialog::backdrop{background:#06262fb8}#sh[open]{display:flex}#sw{display:flex;flex-direction:column;width:100%}#dc{position:relative;overflow:auto;overscroll-behavior:contain;padding:22px clamp(18px,4vw,56px) 36px;flex:1}#dc>p,#dc>ul{max-width:72ch}html.lk{overflow:hidden}
+#sh .kf{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:16px 44px;max-width:none}#sh .kf li{margin:0;font-size:16px;color:var(--mute)}.kf b{display:block;font-size:clamp(30px,3.4vw,44px);line-height:1.05;letter-spacing:-.03em;color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}.gal figure:first-child,.gal figure:last-child:nth-child(2){grid-column:1/-1}.gal button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:8px;background:#edf3f1;cursor:zoom-in;overflow:hidden;position:relative}.gal img{display:block;width:100%;height:auto;max-height:66dvh;object-fit:contain}.gal button::after{content:attr(data-t);position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;border-radius:6px;padding:6px 12px;font-size:15px;font-weight:600}
+#lb{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#06262f;color:#fff}#lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}#lb .ctl{border:0}#lb .ctl button{background:var(--ink);color:#fff;border-color:#ffffff80}#lb button:disabled{opacity:.35;cursor:default}#lz{overflow:auto;display:grid;place-items:center;overscroll-behavior:contain}#lz img{display:block;max-width:100%;max-height:100%;cursor:zoom-in;background:#fff}#lz.z{place-items:start}#lz.z img{max-width:none;max-height:none;cursor:zoom-out}#lc{padding:12px 18px 18px;text-align:center}
+#sh h2{font-size:clamp(30px,4vw,42px);margin:6px 0 12px}#sh .cl{background:var(--ink);color:#fff;border-radius:6px;padding:10px 14px;margin:0 0 14px;font-size:15px}.cl b{display:block;font-size:19px;line-height:1.3}#sh figure{margin:0}#sh figcaption{font-size:15px;color:var(--mute);margin-top:8px}#demo{background:#e9f0ee;border-radius:8px;padding:18px 20px;margin-top:20px}#demo h3{margin:0 0 10px!important;color:var(--ink)!important}#demo svg{display:block;width:100%;height:auto;margin:10px 0}#demo label{display:flex;align-items:center;gap:12px;min-height:44px}#demo input{accent-color:var(--red)}#demo input[type=range]{flex:1}#demo input[type=checkbox]{width:22px;height:22px}#demo output{display:block;font-weight:700;margin:6px 0}#demo .note{font-size:15px;color:var(--mute)}.lots{display:flex;gap:8px;flex-wrap:wrap}.lots button{min-height:44px;padding:6px 14px;border:1px solid var(--ink);border-radius:6px;background:#fff;cursor:pointer}.lots [aria-pressed=true]{background:var(--ink);color:#fff}.lot{fill:#fff;stroke:#06262f;stroke-width:1.5}.house{fill:#9db4ba}#demo [data-plot] text{text-anchor:middle;font-size:17px;font-weight:600}#demo [data-plot]{cursor:pointer}.chosen .lot{fill:#ffd02e}.chosen .house{fill:#06262f}
+#sh ul{padding-left:20px}#sh li{margin:4px 0}#sh h3{font-size:19px;color:#b92c12;margin:20px 0 2px}.tools{font-weight:600;border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
+.ctl{display:flex;gap:8px;align-items:center;padding:12px clamp(12px,4vw,56px);border-bottom:1px solid var(--line);flex:none}.ctl span{margin-right:auto;font-weight:600}.ctl button{width:46px;height:46px;border-radius:6px;border:1px solid var(--ink);background:#fff;font-size:21px;cursor:pointer}
+#nx{width:100%;border:0;border-radius:8px;background:var(--sun);text-align:left;padding:16px 20px;margin-top:24px;cursor:pointer}#nx b{display:block;font-size:22px;line-height:1.2}
+@media(max-width:800px){.ex{grid-template-columns:1fr;gap:14px}#mb{height:58svh}#ml{max-height:none}#ra{display:none}.step{align-items:flex-end;padding-bottom:calc(25svh + 14px)}.card .pw:nth-of-type(n+4){display:none}nav{padding-inline:10px}nav a.lg{display:none}nav a,#lang{padding:0 7px;font-size:15px;min-width:40px;white-space:nowrap}nav>*{padding:0 3px}.card{padding:20px 20px 8px;width:100%}nav img{display:block}.nm span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}#qt{bottom:auto;top:66px;left:10px;font-size:15px;padding:0 12px}#pos{bottom:auto;top:66px}#sh{width:100vw;height:100dvh;border-radius:0}.gal{grid-template-columns:1fr}.me{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#sh{transition:none}}
+@media(max-width:370px){nav{gap:6px;padding-inline:6px}nav a,#lang{font-size:13px;padding:0 5px}}
+</style></head><body>
+<nav aria-label="Principale"><div class="nm"><a href="./" data-h=""><img src="portrait.jpg" alt="" width="34" height="34"><span>Ibrahim SOUMAHORO</span></a></div><div><a href="./" data-h="" data-en="Home">Accueil</a><a href="#carte" data-en="Map">Carte</a><a href="#projets" data-en="Projects">Projets</a><a href="#parcours" class="lg" data-en="Background">Parcours</a><a href="#contact">Contact</a><button id="lang" type="button">EN</button></div></nav>
+<main><div id="v"><div id="st"><canvas id="cv" role="img" aria-label="Carte du voyage, d'Abidjan à Tunis, puis à la France"></canvas><ol id="ra"></ol><a id="qt" href="#carte" data-en="Leave the journey">Quitter le voyage</a><div id="pos"></div></div><div class="steps" id="sp"></div></div>
+<section id="carte"><div class="in"><h2 data-en="Explore my assignments">Explorer mes missions</h2><div class="bar"><div id="ct" role="group" aria-label="Pays"></div></div><div class="ex"><div id="mb"><canvas id="mc" tabindex="0"></canvas><div class="zz"><button type="button" id="zi">+</button><button type="button" id="zo">−</button></div></div><div id="ml"></div></div></div></section>
+<section id="projets" style="padding-top:0;scroll-margin-top:84px"><div class="in"><h2 data-en="All projects">Tous les projets</h2><div class="bar"><div id="f" role="group" aria-label="Thèmes"></div><input id="q" type="search"></div><div id="l"></div><p id="none" hidden data-en="No project matches this search.">Aucun projet ne correspond à cette recherche.</p></div></section>
+<section class="yel"><div class="in"><h2 data-en="Skills">Compétences</h2><div class="sk" id="s"></div></div></section>
+<section id="parcours"><div class="in"><h2 data-en="Background">Parcours</h2><div class="me"><img src="portrait.jpg" alt="Portrait d'Ibrahim SOUMAHORO" width="200" height="200"><p data-en="I started with land surveys in Abidjan. From Tunis to France, I then specialised in mapping applications and spatial databases. I now work as a senior GIS consultant in France.">J’ai commencé par les levés topographiques à Abidjan. De Tunis à la France, je me suis ensuite spécialisé dans les applications cartographiques et les bases de données spatiales. Aujourd’hui, je suis consultant SIG senior en France.</p></div><div class="cols"><div><h3 data-en="Experience">Expérience</h3><ul id="xp"></ul></div><div><h3 data-en="Education">Formation</h3><ul id="ed"></ul></div></div></div></section>
+<section class="end" id="contact"><div class="in"><h2><a href="mailto:iblosoum@gmail.com">iblosoum@gmail.com</a></h2><div class="cta"><a class="btn" href="https://www.linkedin.com/in/ibrahim-soumahoro-b91651182/">LinkedIn</a><a class="btn cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf" data-en="My CV (PDF)">Mon CV (PDF)</a></div></div></section></main>
+<footer><div class="in">© 2026 Ibrahim SOUMAHORO. <span data-en="Base map: Natural Earth. For projects located only by country or region, the position is indicative.">Fond de carte : Natural Earth. Pour les projets situés seulement par pays ou région, la position est indicative.</span></div></footer>
+<dialog id="sh" aria-labelledby="dt"><div id="sw"><div class="ctl"><span id="n"></span><button id="pv" type="button" aria-label="Projet précédent">←</button><button id="nt" type="button" aria-label="Projet suivant">→</button><button id="x" type="button" aria-label="Fermer">×</button></div><div id="dc" tabindex="-1"></div></div></dialog>
+<dialog id="lb"><div class="ctl"><span id="ln"></span><button id="lp" type="button">←</button><button id="lx" type="button">→</button><button id="lm" type="button">+</button><button id="lq" type="button">×</button></div><div id="lz"></div><p id="lc"></p></dialog>
+<script src="contenu.js"></script><script src="fond.js"></script><script src="demos.js"></script>
+<script>{
+// Étapes : lieu tel qu'il figure dans les fiches, position, largeur visible en degrés, pays mis en avant.
+const E=[
+{t:['Départ','Start'],c:[8,24],w:62},
+{k:'Abidjan, Côte d’Ivoire',t:['Abidjan','Abidjan'],c:[-4.02,5.34],w:9,n:"Côte d'Ivoire",x:['2015 – 2018. Mes premiers levés, au cabinet de géomètre expert SOLAM.','2015 – 2018. My first surveys, at SOLAM, a licensed land surveying firm.']},
+{k:'Bondoukou, Côte d’Ivoire',t:['Bondoukou','Bondoukou'],c:[-2.8,8.04],w:8,n:"Côte d'Ivoire",x:['2017. Donner un nom à chaque rue.','2017. Giving every street a name.']},
+{k:'Côte d’Ivoire',t:['Côte d’Ivoire','Côte d’Ivoire'],c:[-5.5,7.6],w:14,n:"Côte d'Ivoire",x:['2017. Une plateforme pour suivre les dossiers fonciers.','2017. A platform for tracking land files.']},
+{k:'Tunis, Tunisie',t:['Tunis','Tunis'],c:[10.18,36.8],w:9,n:'Tunisia',x:['2018 – 2021. Diplôme d’ingénieur en géomatique et topographie à l’ESAT.','2018 – 2021. Engineering degree in geomatics and surveying at ESAT.']},
+{k:'Caen la mer, France',t:['Caen','Caen'],c:[-.37,49.18],w:8,n:'France',x:['2021. Projet de fin d’études.','2021. Graduation project.']},
+{k:'Paris-Saclay',f:1,t:['Paris-Saclay','Paris-Saclay'],c:[2.17,48.71],w:7,n:'France',x:['2021 – 2022. Mastère spécialisé SILAT à AgroParisTech, en alternance au bureau d’études techniques Groupe NAT, aux Ulis, comme chargé d’études SIG.','2021 – 2022. Advanced Master’s degree in GIS (SILAT) at AgroParisTech, combined with work as a GIS analyst at Groupe NAT, a technical design office in Les Ulis.']},
+{k:'France',t:['France','France'],c:[2.5,46.6],w:18,n:'France',x:['Énergie, foncier, réseaux : des outils SIG pour des équipes métier.','Energy, land, utilities: GIS tools for operational teams.']},
+{k:'Niort Agglo, France',t:['Niort Agglo','Niort Agglo'],c:[-.46,46.32],w:8,n:'France',x:['2026. Migrer une géodatabase et étudier le réseau d’eau.','2026. Migrating a geodatabase and studying the water network.']},
+{k:'Fuveau, France',t:['Fuveau','Fuveau'],c:[5.54142,43.47722],w:8,n:'France',x:['Au siège de Tenergie : où implanter un projet d’énergie ?','Home of Tenergie: where can an energy project be built?']},
+{k:['Paris, France','Paris La Défense'],t:['Paris','Paris'],c:[2.35,48.86],w:6,n:'France',x:['Des terrains de l’État aux immeubles de La Défense.','From state-owned land to the buildings of La Défense.']},
+{k:'Boulogne-Billancourt, France',t:['Boulogne-Billancourt','Boulogne-Billancourt'],c:[2.24,48.835],w:6,n:'France',x:['Pour Idex Énergies : réseaux, énergie et prospection foncière.','For Idex Énergies: utilities, energy and land prospecting.']},
+{k:'Valenciennes, France',t:['Valenciennes','Valenciennes'],c:[3.52,50.36],w:6,n:'France',x:['De l’adresse au bon bureau de vote.','From an address to the right polling station.']}];
+E.forEach(e=>e.p=P.filter(p=>[].concat(e.k).includes(p.fr[1])));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('cv'),g=cv.getContext('2d'),R=Math.PI/180;
+const my=l=>-Math.log(Math.tan(Math.PI/4+l*R/2))/R,ly=y=>(2*Math.atan(Math.exp(-y*R))-Math.PI/2)/R;
+const land=LAND.features.map(f=>{const d=new Path2D();for(const p of f.geometry.coordinates)for(const r of p){r.forEach((c,i)=>i?d.lineTo(c[0],my(c[1])):d.moveTo(c[0],my(c[1])));d.closePath()}return[f.properties.n,d]});
+const grid=new Path2D();for(let x=-180;x<=180;x+=5){grid.moveTo(x,my(-70));grid.lineTo(x,my(75))}for(let y=-70;y<=75;y+=5){grid.moveTo(-180,my(y));grid.lineTo(180,my(y))}
+let W=1,H=1,th='',cur=null,cam=null,raf=0,go=null,mid=0,last=0;
+// Ibrahim voyage sur la carte : son portrait, cadré sur le visage, suit l'itinéraire.
+const face=new Image;face.onload=()=>{ask();};face.src='portrait.jpg';
+const pin=(g,x,y,f)=>{const cy=y-f-16;g.fillStyle='#ff4b2b';g.beginPath();g.moveTo(x-13,cy+f-3);g.lineTo(x,y-1);g.lineTo(x+13,cy+f-3);g.fill();g.beginPath();g.arc(x,cy,f+3,0,7);g.fill();g.beginPath();g.arc(x,cy,f,0,7);g.fillStyle='#fff';g.fill();if(face.naturalWidth){g.save();g.beginPath();g.arc(x,cy,f-2,0,7);g.clip();g.drawImage(face,40,22,106,106,x-f+2,cy-f+2,2*f-4,2*f-4);g.restore()}};
+const mob=()=>W<800,view=e=>[e.c[0],my(e.c[1]),Math.log((mob()?W:W*.62)/e.w)];
+function prog(){const y=scrollY,s=[...$('sp').children].map(d=>d.offsetTop+$('v').offsetTop+d.offsetHeight/2-innerHeight/2);s[0]=Math.max(0,$('depart').offsetHeight-innerHeight*1.1);let i=0;while(i<s.length-1&&y>=s[i+1])i++;if(i===s.length-1)return i;const t=(y-s[i])/(s[i+1]-s[i]);return i+Math.max(0,Math.min(1,mob()?(t-.36)/.6:(t-.14)/.72))}
+const ease=t=>{t=Math.max(0,Math.min(1,t));return t*t*t*(t*(6*t-15)+10)};
+function mix(q){const i=Math.min(E.length-2,Math.floor(q)),t=ease(q-i),a=view(E[i]),b=view(E[i+1]),m=(a[2]+b[2])/2,d=Math.hypot(a[0]-b[0],a[1]-b[1])||1,z=Math.min(m,Math.log(W*(mob()?.7:.5)/d));
+return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t+4*t*(1-t)*(z-m)]}
+// Deux lissages successifs, réglés sur le temps écoulé : le mouvement reste continu quel que soit le défilement ou l'écran.
+function draw(now){raf=0;const aim=prog(),dt=Math.min(.05,Math.max(.004,(now-last)/1000||.016));last=now;
+if(go===null||still)go=mid=aim;else{const s=1-Math.exp(-dt/.12),v=Math.max(2.5,Math.abs(aim-go)*2.2)*dt,lim=d=>Math.max(-v,Math.min(v,d));mid+=lim((aim-mid)*s);go+=lim((mid-go)*s);if(Math.abs(aim-go)+Math.abs(aim-mid)<.0006)go=mid=aim}
+const q=go,far=go!==aim;cam=mix(q);
+const k=Math.exp(cam[2]),r=Math.min(devicePixelRatio||1,2),ox=(mob()?.5:.62)*W,oy=(mob()?.22+.1*ease(q):.5)*H,X=x=>ox+(x-cam[0])*k,Y=y=>oy+(y-cam[1])*k;
+g.setTransform(r,0,0,r,0,0);g.fillStyle='#0b4a5a';g.fillRect(0,0,W,H);
+g.setTransform(k*r,0,0,k*r,(ox-cam[0]*k)*r,(oy-cam[1]*k)*r);g.lineWidth=1/k;g.strokeStyle='#ffffff1c';g.stroke(grid);
+const A=Math.round(q);g.lineJoin='round';
+for(const[n,d]of land){g.fillStyle='#2a6f74';g.fill(d);g.strokeStyle='#0b4a5a';g.lineWidth=1.1/k;g.stroke(d);let o=0;E.forEach((e,i)=>{if(e.n===n)o+=Math.max(0,1-Math.abs(q-i))});if(o>.01){g.globalAlpha=ease(o);g.fillStyle='#a5d0c3';g.fill(d);g.strokeStyle='#ffd02e';g.lineWidth=2/k;g.stroke(d);g.globalAlpha=1}}
+g.setTransform(r,0,0,r,0,0);
+const pt=e=>[X(e.c[0]),Y(my(e.c[1]))];
+// itinéraire : tracé au fil du défilement
+const arc=(a,b,t)=>{const mx=(a[0]+b[0])/2-(b[1]-a[1])*.16,m2=(a[1]+b[1])/2+(b[0]-a[0])*.16,u=1-t;return[u*u*a[0]+2*u*t*mx+t*t*b[0],u*u*a[1]+2*u*t*m2+t*t*b[1]]};
+g.lineWidth=4;g.strokeStyle='#ff4b2b';g.lineCap='round';let tip=pt(E[1]);
+for(let i=1;i<E.length-1;i++){const f=ease(q-i);if(f<=0)break;const a=pt(E[i]),b=pt(E[i+1]);g.beginPath();g.moveTo(...a);for(let j=1;j<=40;j++){tip=arc(a,b,f*j/40);g.lineTo(...tip)}g.stroke()}
+g.font='600 16px "Familjen Grotesk",sans-serif';g.textBaseline='middle';const used=[-30,-58].map(d=>[tip[0]-34,tip[1]+d,68]);
+E.map((e,i)=>[e,i]).slice(1).sort((a,b)=>(b[1]===A)-(a[1]===A)).forEach(([e,i])=>{const[x,y]=pt(e);if(x<-80||x>W+80||y<-40||y>H+40)return;const c=i===A,o=pt(E[A]);if(!c&&A&&Math.hypot(x-o[0],y-o[1])<34)return;
+g.beginPath();g.arc(x,y,c?10:6,0,7);g.fillStyle=c?'#ff4b2b':'#06262f';g.fill();g.lineWidth=3;g.strokeStyle='#fff';g.stroke();
+const s=e.t[+en],w=g.measureText(s).width+16,bx=x+16;if(used.some(u=>bx<u[0]+u[2]&&bx+w>u[0]&&Math.abs(y-u[1])<28))return;used.push([bx,y,w]);g.fillStyle=c?'#06262f':'#ffffffe6';g.fillRect(bx,y-14,w,28);g.fillStyle=c?'#fff':'#06262f';g.fillText(s,bx+8,y+1)});
+pin(g,...tip,mob()?27:32);
+const la=ly(cam[1]),kmpx=111.32*Math.cos(la*R)/k,n=[1000,500,200,100,50,20,10].find(v=>v/kmpx<170)||10,fm=v=>Math.abs(v).toLocaleString(en?'en':'fr',{minimumFractionDigits:2,maximumFractionDigits:2});
+$('pos').innerHTML=`${fm(la)}° ${la<0?'S':'N'}, ${fm(cam[0])}° ${cam[0]<0?(en?'W':'O'):'E'}<br>${n} km<i style="width:${n/kmpx}px"></i>`;
+$('qt').classList.toggle('on',A>0&&!cur);$('ra').querySelectorAll('a').forEach((a,i)=>i===A?a.setAttribute('aria-current','step'):a.removeAttribute('aria-current'));
+if(far)ask()}
+function ask(){if(!raf)raf=requestAnimationFrame(draw)}
+function size(){const b=$('st').getBoundingClientRect(),r=Math.min(devicePixelRatio||1,2);W=b.width;H=b.height;cv.width=W*r;cv.height=H*r;go=null;ask()}
+const dem=p=>DEMOS.includes(p.id)?`<button type="button" class="dm" data-id="${p.id}" data-demo>${en?'Try the demo':'Voir la démo'}</button>`:'';
+const btn=p=>`<div class="pw"><button type="button" class="pj" data-id="${p.id}"><b>${tx(p)[0]}</b><span>${tx(p)[1]}${p.year?', '+yr(p):''}. ${tx(p)[2]}</span>${p.client?`<span>Client${en?'':' '}: ${p.client[+en]}</span>`:''}</button>${dem(p)}</div>`;
+function list(){const A=P.filter(p=>found(p,th,$('q').value));for(const b of $('f').children)b.setAttribute('aria-pressed',b.dataset.v===th);$('none').hidden=A.length>0;$('l').innerHTML=A.map(btn).join('')}
+const jr=[...E.flatMap(e=>e.p),...P.filter(p=>!E.some(e=>e.p.includes(p)))];
+const nxt=k=>jr[(jr.indexOf(cur)+k+jr.length)%jr.length];
+const pics=p=>[p.img,p.img2,p.img3].filter(Boolean);
+function show(p){cur=p;$('x').setAttribute('aria-label',en?'Close':'Fermer');$('pv').setAttribute('aria-label',en?'Previous project':'Projet précédent');$('nt').setAttribute('aria-label',en?'Next project':'Projet suivant');const a=tx(p);$('n').textContent=(jr.indexOf(p)+1)+' / '+jr.length;$('dc').innerHTML=`<p>${a[1]}${p.year?', '+yr(p):''}. ${a[2]}</p><h2 id="dt">${a[0]}</h2>${p.client?`<p class="cl">Client<b>${p.client[+en]}</b></p>`:''}<p>${a[3]}</p>${p.kf?`<ul class="kf">${p.kf.map(k=>`<li><b>${k[+en]}</b>${k[2+en]}</li>`).join('')}</ul>`:''}${pics(p).length?`<div class="gal">${pics(p).map((m,i)=>`<figure><button type="button" data-pic="${i}" data-t="${en?'Enlarge':'Agrandir'}"><img src="visuels/${m[+en]}.webp" width="${m[4]}" height="${m[5]}" alt="${m[2+en]}"></button><figcaption>${m[2+en]}</figcaption></figure>`).join('')}</div>`:''}${DEMOS.includes(p.id)?'<div id="demo"></div>':''}${parts(p)}<button id="nx" type="button">${en?'Next stop':'Prochaine étape'}<b>${tx(nxt(1))[0]}</b></button>`;demo(p.id);$('nx').onclick=()=>show(nxt(1));if(!$('sh').open)$('sh').showModal();document.documentElement.classList.add('lk');$('dc').scrollTop=0;history.replaceState(null,'','#projet-'+p.id);ask()}
+let back=null;
+function hide(){$('sh').close()}
+$('sh').addEventListener('close',()=>{cur=null;document.documentElement.classList.remove('lk');history.replaceState(null,'',location.pathname+location.search);if(back?.isConnected)back.focus({preventScroll:true})});
+// Carte libre : on déplace, on zoome, on ouvre les missions d'un lieu.
+const CT=[['','Toutes','All',[3,30],62],['France','France','France',[2.4,46.7],16.5],['Tunisia','Tunisie','Tunisia',[9.6,34.2],13],["Côte d'Ivoire",'Côte d’Ivoire','Côte d’Ivoire',[-5.5,7.5],9]];
+const mg=$('mc').getContext('2d'),LO=E.slice(1).filter(e=>e.p.length||e.f);let ce='',lo=null,fm=0,mw=1,mh=1,mv=null,mt=null,mf=0;
+const fit=(c,h)=>[c[0],my(c[1]),Math.log(Math.min(mh/h,mw/h/.8))],mask=()=>{if(!mf)mf=requestAnimationFrame(md)};
+const mp=e=>[mw/2+(e.c[0]-mv[0])*Math.exp(mv[2]),mh/2+(my(e.c[1])-mv[1])*Math.exp(mv[2])];
+function md(){mf=0;if(!mv)return;let far=0;if(mt){mv=mv.map((c,i)=>{const d=mt[i]-c;far=Math.max(far,Math.abs(d)*(i<2?Math.exp(mv[2]):200));return c+d*(still?1:.16)});if(far<.4)mt=null}
+const k=Math.exp(mv[2]),r=Math.min(devicePixelRatio||1,2);mg.setTransform(r,0,0,r,0,0);mg.fillStyle='#0b4a5a';mg.fillRect(0,0,mw,mh);mg.setTransform(k*r,0,0,k*r,(mw/2-mv[0]*k)*r,(mh/2-mv[1]*k)*r);
+for(const[n,d]of land){const m=CT.some(c=>c[0]===n);mg.fillStyle=m&&(!ce||ce===n)?'#a5d0c3':'#2a6f74';mg.fill(d);mg.strokeStyle='#0b4a5a';mg.lineWidth=1.1/k;mg.stroke(d)}
+for(const[n,d]of land)if(CT.some(c=>c[0]===n)&&(!ce||ce===n)){mg.strokeStyle='#ffd02e';mg.lineWidth=2/k;mg.stroke(d)}
+mg.setTransform(r,0,0,r,0,0);mg.textBaseline='middle';const used=[];
+[...LO].sort((a,b)=>(b===lo)-(a===lo)||(a.f||0)-(b.f||0)).forEach(e=>{const[x,y]=mp(e),on=e===lo,R=on?17:14;if(x<-40||x>mw+40||y<-40||y>mh+40)return;if(used.some(u=>Math.hypot(u[0]-x,u[1]-y)<20)&&!on)return;
+mg.beginPath();mg.arc(x,y,R,0,7);mg.fillStyle=on?'#ff4b2b':'#06262f';mg.fill();mg.lineWidth=3;mg.strokeStyle='#fff';mg.stroke();mg.fillStyle='#fff';mg.font='700 15px "Familjen Grotesk",sans-serif';mg.textAlign='center';e.f?(mg.beginPath(),mg.arc(x,y,5,0,7),mg.fill()):mg.fillText(e.p.length,x,y+1);mg.textAlign='left';
+const s=e.t[+en],w=mg.measureText(s).width+14,bx=x+R+5;const hit=!on&&LO.some(o=>{if(o===e)return;const q=mp(o);return q[0]>bx-15&&q[0]<bx+w+15&&Math.abs(q[1]-y)<28})||used.some(u=>u[2]&&bx<u[2]+u[3]&&bx+w>u[2]&&Math.abs(y-u[1])<26);used.push(hit?[x,y]:[x,y,bx,w]);if(hit)return;mg.fillStyle=on?'#06262f':'#ffffffee';mg.fillRect(bx,y-13,w,26);mg.fillStyle=on?'#fff':'#06262f';mg.fillText(s,bx+7,y+1)});if(mt)mask()}
+function ms(){const b=$('mb').getBoundingClientRect(),r=Math.min(devicePixelRatio||1,2);mw=b.width;mh=b.height;$('mc').width=mw*r;$('mc').height=mh*r;const c=CT.find(c=>c[0]===ce);mv=lo?[lo.c[0],my(lo.c[1]),mv?mv[2]:5]:fit(c[3],c[4]);mt=null;mask()}
+function mlist(){$('mc').setAttribute('aria-label',en?'Interactive map of assignments. The list beside it gives the same places.':'Carte interactive des missions. La liste à côté donne les mêmes lieux.');$('zi').setAttribute('aria-label',en?'Zoom in':'Zoomer');$('zo').setAttribute('aria-label',en?'Zoom out':'Dézoomer');
+$('ct').innerHTML=CT.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]===ce}">${c[1+en]}</button>`).join('');
+$('ml').innerHTML=LO.filter(e=>!ce||e.n===ce).sort((a,b)=>fm&&mob()?(b===lo)-(a===lo):0).map(e=>{const i=LO.indexOf(e);return`<button type="button" class="lp" data-l="${i}" aria-expanded="${e===lo}"><span>${e.k==='France'?(en?'Across France':'France entière'):e.k==='Côte d’Ivoire'?(en?'Across Côte d’Ivoire':'Côte d’Ivoire entière'):e.t[+en]}</span><span>${e.f?(en?'Training':'Formation'):e.p.length}</span></button>${e===lo?`<div class="lm">${e.f?`<p style="margin:0;padding:12px 10px">${e.x[+en]}</p>`:e.p.map(btn).join('')}</div>`:''}`}).join('')}
+function place(e,z){lo=e;mlist();if(e&&z)mt=[e.c[0],my(e.c[1]),Math.max(mv[2],Math.log(mh/9))];mask();const b=$('ml').querySelector('[aria-expanded=true]');if(b)$('ml').scrollTop=b.offsetTop-$('ml').offsetTop}
+$('ct').onclick=e=>{const b=e.target.closest('button');if(!b)return;ce=b.dataset.c;lo=null;const c=CT.find(c=>c[0]===ce);mt=fit(c[3],c[4]);mlist();mask();$('ct').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+$('ml').onclick=e=>{const b=e.target.closest('.lp');if(b){const l=LO[b.dataset.l];place(l===lo?null:l,1);$('ml').querySelector(`[data-l="${b.dataset.l}"]`)?.focus({preventScroll:true})}};
+const zoom=(f,x=mw/2,y=mh/2)=>{const s=mt||mv,k=Math.exp(mv[2]),z=Math.max(Math.log(mh/90),Math.min(Math.log(mh/1.2),s[2]+f)),q=Math.exp(z);mt=null;const gx=mv[0]+(x-mw/2)/k,gy=mv[1]+(y-mh/2)/k;return[gx-(x-mw/2)/q,gy-(y-mh/2)/q,z]};
+$('zi').onclick=()=>{mt=zoom(.7);mask()};$('zo').onclick=()=>{mt=zoom(-.7);mask()};
+$('mc').addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();mv=zoom(-e.deltaY*.01,e.offsetX,e.offsetY);mask()},{passive:false});
+$('mc').ondblclick=e=>{mt=zoom(.8,e.offsetX,e.offsetY);mask()};
+const pp=new Map;let mo=0;$('mc').onpointerdown=e=>{pp.set(e.pointerId,[e.offsetX,e.offsetY]);if(pp.size===1)mo=0;$('mc').setPointerCapture(e.pointerId);$('mc').classList.add('g')};
+$('mc').onpointermove=e=>{const a=pp.get(e.pointerId);if(!a)return;const n=[e.offsetX,e.offsetY],k=Math.exp(mv[2]),d=pp.size;mo+=Math.hypot(n[0]-a[0],n[1]-a[1]);mt=null;
+if(d===2){const o=[...pp].find(x=>x[0]!==e.pointerId)[1],D=(p)=>Math.hypot(p[0]-o[0],p[1]-o[1])||1;mv=zoom(Math.log(D(n)/D(a)),(n[0]+o[0])/2,(n[1]+o[1])/2)}mv=[mv[0]-(n[0]-a[0])/k/d,mv[1]-(n[1]-a[1])/k/d,mv[2]];pp.set(e.pointerId,n);mask()};
+const up=e=>{if(!pp.delete(e.pointerId))return;if(!pp.size)$('mc').classList.remove('g');if(e.type==='pointerup'&&mo<8){let b=null,m=30;for(const l of LO){const[x,y]=mp(l),d=Math.hypot(x-e.offsetX,y-e.offsetY);if(d<m){m=d;b=l}}if(b){if(ce&&b.n!==ce)ce='';fm=1;place(b,1);fm=0}}};$('mc').onpointerup=up;$('mc').onpointercancel=up;
+$('mc').onkeydown=e=>{const s={ArrowLeft:[-60,0],ArrowRight:[60,0],ArrowUp:[0,-60],ArrowDown:[0,60]}[e.key],k=Math.exp(mv[2]);if(s){const b=mt||mv;mt=[b[0]+s[0]/k,b[1]+s[1]/k,b[2]]}else if(e.key==='+'||e.key==='=')mt=zoom(.7);else if(e.key==='-')mt=zoom(-.7);else return;e.preventDefault();e.stopPropagation();mask()};
+function render(){words();document.querySelectorAll('[data-h]').forEach(a=>a.href='./'+(en?'?lang=en':'')+a.dataset.h);mlist();$('f').innerHTML=TH.map(x=>`<button type="button" data-v="${x[0]}">${x[1+en]}</button>`).join('');list();
+$('sp').innerHTML=E.map((e,i)=>i?`<div class="step" id="etape-${i}"><article class="card"><h2>${e.t[+en]}</h2><p>${e.x[+en]}</p>${e.p.slice(0,5).map(btn).join('')}${e.p.length>5?`<a class="btn o" style="margin:10px 0 12px" href="#projets">${en?`See all projects`:`Voir tous les projets`}</a>`:''}</article></div>`:`<div class="step" id="depart"><article class="card"><h1>${en?'My journey on the map':'Mon parcours sur la carte'}</h1><p>${en?`Scroll to travel from Abidjan to Tunis, then across France, through ${P.length} projects.`:`Faites défiler pour voyager d’Abidjan à Tunis, puis à travers la France, au fil de ${P.length} projets.`}</p><div class="cta"><a class="btn" href="#etape-1">${en?'Start the journey':'Commencer le voyage'}</a><a class="btn o" href="#projets">${en?'See all projects':'Voir tous les projets'}</a></div></article></div>`).join('');
+$('ra').innerHTML=E.map((e,i)=>`<li><a href="#${i?'etape-'+i:'depart'}">${e.t[+en]}</a></li>`).join('');if(cur)show(cur);ask()}
+document.addEventListener('click',e=>{
+const b=e.target.closest('[data-id]');if(b){back=b;show(P.find(p=>p.id===b.dataset.id));$('x').focus({preventScroll:true});if('demo'in b.dataset)$('dc').scrollTop=$('demo').offsetTop-16}
+const a=e.target.closest('a[href^="#etape-"]');if(a){e.preventDefault();hide();etape(a.hash)}});
+function etape(h,o={}){const d=$(h.slice(1));if(d)scrollTo({top:d.offsetTop+$('sp').offsetTop+d.offsetHeight/2-innerHeight/2,...o})}
+$('f').onclick=e=>{const b=e.target.closest('button');if(b){th=b.dataset.v;list()}};$('q').oninput=list;$('lang').onclick=()=>{en=!en;render()};
+$('x').onclick=hide;$('sh').onclick=e=>{if(e.target===$('sh'))hide()};$('nt').onclick=()=>show(nxt(1));$('pv').onclick=()=>show(nxt(-1));
+// Images en grand : précédente, suivante, zoom au clic autour du point visé.
+let pi=0;
+function pic(i){const A=pics(cur);if(i<0||i>=A.length)return;pi=i;const m=A[i];$('lz').className='';$('lz').innerHTML=`<img src="visuels/${m[+en]}.webp" alt="${m[2+en]}">`;$('lc').textContent=m[2+en];$('ln').textContent=(i+1)+' / '+A.length;$('lp').disabled=!i;$('lx').disabled=i===A.length-1;$('lm').textContent='+';
+[['lp','Image précédente','Previous image'],['lx','Image suivante','Next image'],['lm','Zoomer','Zoom'],['lq','Fermer l’image','Close image']].forEach(x=>$(x[0]).setAttribute('aria-label',x[1+en]))}
+function zi(x=.5,y=.5){const z=$('lz'),m=z.firstChild,on=z.classList.toggle('z');$('lm').textContent=on?'−':'+';m.style.width=on?Math.max(m.naturalWidth,z.clientWidth*1.6)+'px':'';if(on){z.scrollLeft=m.offsetWidth*x-z.clientWidth/2;z.scrollTop=m.offsetHeight*y-z.clientHeight/2}}
+$('dc').addEventListener('click',e=>{const b=e.target.closest('[data-pic]');if(b){pic(+b.dataset.pic);$('lb').showModal()}});
+$('lz').onclick=e=>{if(e.target.matches('img')){const b=e.target.getBoundingClientRect();zi((e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height)}else $('lb').close()};
+$('lm').onclick=()=>zi();$('lp').onclick=()=>pic(pi-1);$('lx').onclick=()=>pic(pi+1);$('lq').onclick=()=>$('lb').close();
+addEventListener('keydown',e=>{if($('lb').open){if(e.key==='ArrowRight')pic(pi+1);if(e.key==='ArrowLeft')pic(pi-1);return}if(!cur||e.target.matches('input'))return;if(e.key==='ArrowRight')show(nxt(1));if(e.key==='ArrowLeft')show(nxt(-1))});
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',()=>{size();ms()});document.fonts?.ready.then(()=>{ask();mask()});
+render();size();ms();const p0=P.find(p=>'#projet-'+p.id===location.hash);if(p0)show(p0);if(/^#etape-\d+$/.test(location.hash))addEventListener('load',()=>setTimeout(etape,60,location.hash,{behavior:'instant'}));
+}</script></body></html>
