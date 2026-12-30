@@ -6,4 +6,5 @@ Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.co
 - `contenu.js` : projets, parcours et textes, en français et en anglais.
 - `fond.js` : contours des pays, simplifiés depuis Natural Earth (domaine public).
 - `cv/` : CV en français et en anglais.
+- `visuels/` : captures anonymisées et schéma.
 - `portrait.jpg` : portrait.

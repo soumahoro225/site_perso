@@ -139,6 +139,7 @@ const P=[
 },
 {
 "id": "migration-geodatabase",
+"img": ["migration-fr", "migration-en", "Schéma de la migration.", "Migration diagram.", 1920, 856],
 "client": ["Niort Agglo", "Niort Agglo"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
@@ -173,6 +174,7 @@ const P=[
 },
 {
 "id": "potentiel-communes",
+"img": ["etude-communale", "etude-communale", "Étude communale. Capture de l’application, éléments confidentiels masqués.", "Municipal study. Application screenshot, confidential items masked.", 1910, 865],
 "client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
@@ -311,6 +313,7 @@ const P=[
 },
 {
 "id": "valenciennes",
+"img": ["bureaux-de-vote", "bureaux-de-vote", "Recherche d’une adresse. Capture de l’application, adresses masquées.", "Address search. Application screenshot, addresses masked.", 880, 1660],
 "client": ["Ville de Valenciennes", "City of Valenciennes"],
 "categories": [
 "web",
