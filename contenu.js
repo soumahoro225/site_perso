@@ -67,6 +67,7 @@ const P=[
 },
 {
 "id": "ztn-reseaux",
+"client": ["Idex Énergies", "Idex Énergies"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "data",
@@ -82,7 +83,7 @@ const P=[
 "RGE ALTI"
 ],
 "fr": [
-"ZTN Réseaux · Altimétrie LiDAR",
+"Calcul topographique d’altitude ZTN Réseaux · Altimétrie LiDAR",
 "France",
 "Extension SIG",
 "Calculer automatiquement l’altitude du terrain le long des réseaux enterrés.",
@@ -91,7 +92,7 @@ const P=[
 "Une couche unique réunit l’identifiant du réseau, les coordonnées de chaque point et l’altitude du terrain. La profondeur de la conduite reste une mesure distincte."
 ],
 "en": [
-"ZTN Réseaux · LiDAR elevations",
+"Topographic elevation calculation ZTN Réseaux · LiDAR altimetry",
 "France",
 "GIS extension",
 "Sample ground elevations automatically along underground utility routes.",
