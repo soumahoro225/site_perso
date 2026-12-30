@@ -67,6 +67,7 @@ const E=[
 {k:'Niort Agglo, France',t:['Niort Agglo','Niort Agglo'],c:[-.46,46.32],w:8,n:'France',x:['2026. Migrer une géodatabase et étudier le réseau d’eau.','2026. Migrating a geodatabase and studying the water network.']},
 {k:'Fuveau, France',t:['Fuveau','Fuveau'],c:[5.54142,43.47722],w:8,n:'France',x:['Au siège de Tenergie : où implanter un projet d’énergie ?','Home of Tenergie: where can an energy project be built?']},
 {k:['Paris, France','Paris La Défense'],t:['Paris','Paris'],c:[2.35,48.86],w:6,n:'France',x:['Des terrains de l’État aux immeubles de La Défense.','From state-owned land to the buildings of La Défense.']},
+{k:'Boulogne-Billancourt, France',t:['Boulogne-Billancourt','Boulogne-Billancourt'],c:[2.24,48.835],w:6,n:'France',x:['Pour Idex Énergies : réseaux et énergie, à l’échelle de la France.','For Idex Énergies: utilities and energy across France.']},
 {k:'Valenciennes, France',t:['Valenciennes','Valenciennes'],c:[3.52,50.36],w:6,n:'France',x:['De l’adresse au bon bureau de vote.','From an address to the right polling station.']},
 {k:'Côte d’Ivoire',t:['Côte d’Ivoire','Côte d’Ivoire'],c:[-5.5,7.6],w:14,n:"Côte d'Ivoire",x:['Retour en Côte d’Ivoire : cadastre et dossiers fonciers.','Back in Côte d’Ivoire: cadastre and land files.']}];
 E.forEach(e=>e.p=P.filter(p=>[].concat(e.k).includes(p.fr[1])));
@@ -95,7 +96,7 @@ const arc=(a,b,t)=>{const mx=(a[0]+b[0])/2-(b[1]-a[1])*.16,m2=(a[1]+b[1])/2+(b[0
 g.lineWidth=4;g.strokeStyle='#ff4b2b';g.lineCap='round';let tip=pt(E[1]);
 for(let i=1;i<E.length-1;i++){const f=Math.min(1,q-i);if(f<=0)break;const a=pt(E[i]),b=pt(E[i+1]);g.beginPath();g.moveTo(...a);for(let j=1;j<=40;j++){tip=arc(a,b,f*j/40);g.lineTo(...tip)}g.stroke()}
 g.font='600 16px "Familjen Grotesk",sans-serif';g.textBaseline='middle';const used=[-30,-58].map(d=>[tip[0]-34,tip[1]+d,68]);
-E.map((e,i)=>[e,i]).slice(1).sort((a,b)=>(b[1]===A)-(a[1]===A)).forEach(([e,i])=>{const[x,y]=pt(e);if(x<-80||x>W+80||y<-40||y>H+40)return;const c=i===A;
+E.map((e,i)=>[e,i]).slice(1).sort((a,b)=>(b[1]===A)-(a[1]===A)).forEach(([e,i])=>{const[x,y]=pt(e);if(x<-80||x>W+80||y<-40||y>H+40)return;const c=i===A,o=pt(E[A]);if(!c&&A&&Math.hypot(x-o[0],y-o[1])<34)return;
 g.beginPath();g.arc(x,y,c?10:6,0,7);g.fillStyle=c?'#ff4b2b':'#06262f';g.fill();g.lineWidth=3;g.strokeStyle='#fff';g.stroke();
 const s=e.t[+en],w=g.measureText(s).width+16,bx=x+16;if(used.some(u=>bx<u[0]+u[2]&&bx+w>u[0]&&Math.abs(y-u[1])<28))return;used.push([bx,y,w]);g.fillStyle=c?'#06262f':'#ffffffe6';g.fillRect(bx,y-14,w,28);g.fillStyle=c?'#fff':'#06262f';g.fillText(s,bx+8,y+1)});
 {const[x,y]=tip,f=mob()?27:32,cy=y-f-16;g.fillStyle='#ff4b2b';g.beginPath();g.moveTo(x-13,cy+f-3);g.lineTo(x,y-1);g.lineTo(x+13,cy+f-3);g.fill();g.beginPath();g.arc(x,cy,f+3,0,7);g.fill();

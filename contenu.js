@@ -67,14 +67,14 @@ const P=[
 },
 {
 "id": "ztn-reseaux",
-"client": ["Idex Énergies", "Idex Énergies"],
+"client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "data",
 "net",
 "topo"
 ],
-"year": "",
+"year": "2025",
 "tools": [
 "ArcGIS Pro",
 "Python",
@@ -84,8 +84,8 @@ const P=[
 ],
 "fr": [
 "Calcul topographique d’altitude ZTN Réseaux · Altimétrie LiDAR",
-"France",
-"Extension SIG",
+"Boulogne-Billancourt, France",
+"Extension SIG, à l’échelle de la France",
 "Calculer automatiquement l’altitude du terrain le long des réseaux enterrés.",
 "Pour établir un profil, il faut connaître l’altitude du terrain naturel à intervalles réguliers. Relever chaque valeur à la main devient fastidieux sur un linéaire important.",
 "J’ai développé une extension ArcGIS Pro qui génère des points le long des tronçons et leur attribue une altitude à partir d’un modèle numérique de terrain ou de données LiDAR. Le traitement peut s’exécuter par lots.",
@@ -93,8 +93,8 @@ const P=[
 ],
 "en": [
 "Topographic elevation calculation ZTN Réseaux · LiDAR altimetry",
-"France",
-"GIS extension",
+"Boulogne-Billancourt, France",
+"GIS extension, covering all of France",
 "Sample ground elevations automatically along underground utility routes.",
 "Elevation profiles need regular ground measurements. Manually reading each value becomes impractical on long routes.",
 "I built an ArcGIS Pro extension to generate points along line segments and sample heights from a digital terrain model or LiDAR dataset. The tool supports batch processing.",
@@ -173,7 +173,7 @@ const P=[
 },
 {
 "id": "potentiel-communes",
-"client": ["Idex Énergies", "Idex Énergies"],
+"client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "energy",
@@ -191,7 +191,7 @@ const P=[
 ],
 "fr": [
 "Potentiel énergétique des communes",
-"France",
+"Boulogne-Billancourt, France",
 "Application déployée",
 "Comparer les communes d’une région selon leurs consommations, leurs bâtiments et leurs réseaux.",
 "Les équipes de prospection avaient besoin d’examiner l’énergie, le bâti, la population et les activités industrielles à la même échelle.",
@@ -200,7 +200,7 @@ const P=[
 ],
 "en": [
 "Municipal energy potential",
-"France",
+"Boulogne-Billancourt, France",
 "Deployed application",
 "Compare local energy use, building stock and utility networks within each region.",
 "The prospecting team needed a common scale for energy, buildings, population and industrial activity.",
