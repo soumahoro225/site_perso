@@ -12,3 +12,7 @@ Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.co
 - `cv/` : CV en français et en anglais.
 - `visuels/` : captures anonymisées et schéma.
 - `portrait.jpg` : portrait.
+
+## Mettre à jour les CV
+
+Après chaque remplacement des PDF dans `cv/`, changer la date `?v=AAAAMMJJ` des liens dans `index.html`, `carte.html` et `contenu.js`. Les navigateurs chargent ainsi la nouvelle version.

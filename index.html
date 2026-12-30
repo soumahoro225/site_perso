@@ -434,7 +434,7 @@ button.openLidar:focus-visible{outline-offset:3px}
    <p class="lead" data-en="I’m a geomatics engineer and land surveyor. I use ArcGIS, AutoCAD, Covadis, Python and PostGIS to automate land studies and utility network analysis.">Ingénieur géomaticien et topographe, je combine ArcGIS, AutoCAD, Covadis, Python et PostGIS pour automatiser les études foncières et l’analyse des réseaux.</p>
    <div class="ctas">
     <a class="action yellow" href="#missions"><svg class="ico"><use href="#layers"/></svg><span data-en="Explore 6 projects">Voir mes 6 missions</span></a>
-    <a class="action ghost cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf" target="_blank" rel="noopener"><svg class="ico"><use href="#file"/></svg><span data-en="View CV">Mon CV</span><small>PDF</small></a>
+    <a class="action ghost cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf?v=20261230" target="_blank" rel="noopener"><svg class="ico"><use href="#file"/></svg><span data-en="View CV">Mon CV</span><small>PDF</small></a>
    </div>
   </div>
   <div class="demoOuter">
@@ -496,7 +496,7 @@ button.openLidar:focus-visible{outline-offset:3px}
   <button type="button" id="copyMail" aria-label="Copier l’adresse e-mail"><svg class="ico"><use href="#copy"/></svg></button><span id="feedback" role="status"></span>
   <div class="ctas">
    <a class="action ghost" href="https://www.linkedin.com/in/ibrahim-soumahoro-b91651182/" target="_blank" rel="noopener">LinkedIn</a>
-   <a class="action yellow cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf" target="_blank" rel="noopener"><svg class="ico"><use href="#file"/></svg><span data-en="View CV">Mon CV</span><small>PDF</small></a>
+   <a class="action yellow cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf?v=20261230" target="_blank" rel="noopener"><svg class="ico"><use href="#file"/></svg><span data-en="View CV">Mon CV</span><small>PDF</small></a>
   </div>
  </div>
  <div class="end"><span>© Ibrahim SOUMAHORO</span><a href="#accueil" data-en="Back to top">Retour en haut</a></div>
@@ -762,7 +762,7 @@ function translate(){
  $('.brand').ariaLabel=t('Ibrahim SOUMAHORO, accueil','Ibrahim SOUMAHORO, home');
  $('#lang').ariaLabel=t('Switch to English','Passer en français');$('#copyMail').ariaLabel=t('Copier l’adresse e-mail','Copy email');$('#closeCase').ariaLabel=t('Fermer','Close');
  all('[data-p]').forEach(a=>a.href=page(a.dataset.p));film();
- all('.cv').forEach(a=>a.href='cv/Ibrahim-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf');
+ all('.cv').forEach(a=>a.href='cv/Ibrahim-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf?v=20261230');
  stopHero();stopHero=terrain($('#terrainBox'),true);renderWork();
 }
 $('#lang').onclick=()=>{en=!en;try{const u=new URL(location.href);if(en)u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(history.state,'',u.href)}catch{}translate()};
