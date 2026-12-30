@@ -489,7 +489,7 @@ const P=[
 "web",
 "data"
 ],
-"year": "",
+"year": "2024",
 "tools": [
 "Analyse spatiale / Spatial analysis",
 "Cartographie / Mapping"
