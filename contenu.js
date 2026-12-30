@@ -247,20 +247,20 @@ const P=[
 "fr": [
 "Adressage communal de Bondoukou",
 "Bondoukou, Côte d’Ivoire",
-"Prototype",
+"Adressage, CGE SOLAM",
 "Regrouper les tronçons d’une même rue avant de lui attribuer un nom et un identifiant.",
-"Une rue peut apparaître comme plusieurs segments dans OpenStreetMap. Les traiter comme des voies indépendantes rendrait la numérotation incohérente.",
-"J’ai préparé une extraction des voies, bâtiments, adresses et équipements avec Overpass. J’ai défini les règles de regroupement des tronçons et d’attribution des noms à partir d’une liste contrôlée dans QGIS.",
-"Le prototype comprend le script d’extraction et les spécifications de l’extension. La validation des limites communales et la numérotation des entrées relèvent des étapes suivantes."
+"Une rue peut apparaître comme plusieurs segments dans OpenStreetMap. Les traiter comme des voies indépendantes aurait rendu la numérotation incohérente.",
+"Pour CGE SOLAM, j’ai préparé une extraction des voies, bâtiments, adresses et équipements avec Overpass. J’ai défini les règles de regroupement des tronçons et d’attribution des noms à partir d’une liste contrôlée dans QGIS.",
+"Un script d’extraction des données et des règles d’adressage qui donnent un seul nom et un seul identifiant à chaque rue."
 ],
 "en": [
 "Street addressing in Bondoukou",
 "Bondoukou, Côte d’Ivoire",
-"Prototype",
+"Street addressing, CGE SOLAM",
 "Group road segments into streets before assigning names and stable identifiers.",
-"A street may consist of several OpenStreetMap segments. Treating every segment as a separate street would disrupt numbering.",
-"I prepared an Overpass extraction of roads, buildings, addresses and facilities. I specified how to group segments and assign names from a controlled list in QGIS.",
-"The prototype includes an extraction script and a QGIS extension specification. Confirming municipal boundaries and numbering entrances are later steps."
+"A street may consist of several OpenStreetMap segments. Treating every segment as a separate street would have disrupted numbering.",
+"For CGE SOLAM, I prepared an Overpass extraction of roads, buildings, addresses and facilities. I specified how to group segments and assign names from a controlled list in QGIS.",
+"A data extraction script and addressing rules that give each street a single name and a single identifier."
 ]
 },
 {
@@ -421,6 +421,37 @@ const P=[
 "Site assessments began with the same manual selection and classification steps.",
 "I developed two ArcGIS Pro tools. One extracts parcels for a chosen area and the other classifies public and private land based on available ownership information.",
 "A reusable toolbox and a walkthrough video help the team apply the workflow to new areas."
+]
+},
+{
+"id": "zones-implantation",
+"categories": [
+"energy",
+"data"
+],
+"year": "2026",
+"tools": [
+"FME",
+"PostGIS",
+"SQL"
+],
+"fr": [
+"Données foncières pour les zones d’implantation",
+"Fuveau, France",
+"Traitement automatisé",
+"Traiter les données foncières pour repérer les zones où un projet d’énergie peut s’implanter.",
+"Quels terrains respectent le cahier des charges : pente, enjeux environnementaux, surface minimale et distance au réseau électrique ?",
+"Pour Tenergie, producteur d’énergies renouvelables installé à Fuveau, j’ai construit quatre traitements enchaînés par un lanceur, du calcul des pentes au format de livraison attendu.",
+"Une chaîne de traitement que l’équipe peut relancer, accompagnée d’un mode d’emploi."
+],
+"en": [
+"Land data for energy site selection",
+"Fuveau, France",
+"Automated processing",
+"Process land data to find areas where an energy project can be built.",
+"Which plots meet the specification: slope, environmental constraints, minimum area and distance to the power grid?",
+"For Tenergie, a renewable energy producer based in Fuveau, I built four processing steps chained by a launcher, from slope calculation to the required delivery format.",
+"A processing chain the team can run again, with a user guide."
 ]
 },
 {
@@ -596,7 +627,7 @@ const P=[
 "Intégration de données",
 "Traitement des données DAO : du contrôle des plans à leur intégration dans la base géographique.",
 "Des plans produits au fil des années doivent pouvoir être consultés ensemble dans un SIG.",
-["Audit du dessin et de la conformité des plans AutoCAD du patrimoine RCF", "Intégration des plans AutoCAD, au format SIG, dans la base de données géographiques", "Production de cartes SIG à usage interne et externe"],
+["Audit du dessin et de la conformité des plans AutoCAD du patrimoine des réseaux de chaleur et de froid", "Intégration des plans AutoCAD, au format SIG, dans la base de données géographiques", "Production de cartes SIG à usage interne et externe"],
 "Une base cartographique commune et des cartes adaptées à la consultation interne et à la diffusion externe."
 ],
 "en": [
@@ -605,7 +636,7 @@ const P=[
 "Data integration",
 "CAD data processing: from checking the plans to loading them into the geodatabase.",
 "Plans drawn over many years needed to be consulted together in a GIS.",
-["Audit of the drawing quality and compliance of AutoCAD plans for the RCF assets", "Integration of the AutoCAD plans, in GIS format, into the geodatabase", "Production of GIS maps for internal and external use"],
+["Audit of the drawing quality and compliance of AutoCAD plans for district heating and cooling networks", "Integration of the AutoCAD plans, in GIS format, into the geodatabase", "Production of GIS maps for internal and external use"],
 "A shared mapping database and maps for internal and external audiences."
 ]
 },
