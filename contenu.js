@@ -236,7 +236,7 @@ const P=[
 "data",
 "topo"
 ],
-"year": "2019",
+"year": "2017",
 "tools": [
 "QGIS",
 "PyQGIS",
@@ -261,36 +261,6 @@ const P=[
 "A street may consist of several OpenStreetMap segments. Treating every segment as a separate street would have disrupted numbering.",
 "For CGE SOLAM, I prepared an Overpass extraction of roads, buildings, addresses and facilities. I specified how to group segments and assign names from a controlled list in QGIS.",
 "A data extraction script and addressing rules that give each street a single name and a single identifier."
-]
-},
-{
-"id": "ooa",
-"categories": [
-"data"
-],
-"year": "2026",
-"tools": [
-"Banque mondiale / World Bank",
-"PNUD / UNDP",
-"FMI / IMF"
-],
-"fr": [
-"Observatoire Ouest Africain",
-"Afrique de l’Ouest",
-"Projet personnel",
-"Rendre les indicateurs économiques et sociaux comparables d’un pays à l’autre.",
-"Le taux de pauvreté, l’accès à l’électricité ou l’espérance de vie se lisent mal si les années et les définitions changent selon les pays.",
-"Je sélectionne des sources institutionnelles, vérifie les valeurs, les unités et les millésimes par pays, puis je compose les publications de l’Observatoire. Je laisse les données manquantes visibles au lieu de les extrapoler.",
-"Une série d’infographies thématiques avec des sources identifiées et des années de référence, conçues pour permettre au lecteur de vérifier les comparaisons."
-],
-"en": [
-"West African Observatory",
-"West Africa",
-"Personal project",
-"Make social and economic indicators easier to compare across countries.",
-"Poverty rates, access to electricity and life expectancy can mislead readers if reference years and definitions vary.",
-"I select institutional sources, check indicators, units and reference years for each country and design publications for the Observatory. Missing values are identified explicitly.",
-"A series of themed infographics with source information and reference years so readers can verify the comparisons."
 ]
 },
 {
