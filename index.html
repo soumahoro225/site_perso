@@ -66,6 +66,7 @@ const E=[
 {t:['Départ','Start'],c:[8,24],w:62},
 {k:'Abidjan, Côte d’Ivoire',t:['Abidjan','Abidjan'],c:[-4.02,5.34],w:9,n:"Côte d'Ivoire",x:['2015 – 2018. Mes premiers levés, au cabinet SOLAM.','2015 – 2018. My first surveys, at the SOLAM practice.']},
 {k:'Bondoukou, Côte d’Ivoire',t:['Bondoukou','Bondoukou'],c:[-2.8,8.04],w:8,n:"Côte d'Ivoire",x:['2017. Donner un nom à chaque rue.','2017. Giving every street a name.']},
+{k:'Côte d’Ivoire',t:['Côte d’Ivoire','Côte d’Ivoire'],c:[-5.5,7.6],w:14,n:"Côte d'Ivoire",x:['2017. Du cadastre aux dossiers fonciers.','2017. From cadastre to land files.']},
 {k:'Tunis, Tunisie',t:['Tunis','Tunis'],c:[10.18,36.8],w:9,n:'Tunisia',x:['2018 – 2021. Diplôme d’ingénieur en géomatique et topographie à l’ESAT.','2018 – 2021. Engineering degree in geomatics and surveying at ESAT.']},
 {k:'Caen la mer, France',t:['Caen','Caen'],c:[-.37,49.18],w:8,n:'France',x:['2021. Projet de fin d’études.','2021. Graduation project.']},
 {k:'France',t:['France','France'],c:[2.5,46.6],w:18,n:'France',x:['Énergie, foncier, réseaux : des outils SIG pour des équipes métier.','Energy, land, utilities: GIS tools for operational teams.']},
@@ -73,8 +74,7 @@ const E=[
 {k:'Fuveau, France',t:['Fuveau','Fuveau'],c:[5.54142,43.47722],w:8,n:'France',x:['Au siège de Tenergie : où implanter un projet d’énergie ?','Home of Tenergie: where can an energy project be built?']},
 {k:['Paris, France','Paris La Défense'],t:['Paris','Paris'],c:[2.35,48.86],w:6,n:'France',x:['Des terrains de l’État aux immeubles de La Défense.','From state-owned land to the buildings of La Défense.']},
 {k:'Boulogne-Billancourt, France',t:['Boulogne-Billancourt','Boulogne-Billancourt'],c:[2.24,48.835],w:6,n:'France',x:['Pour Idex Énergies : réseaux et énergie, à l’échelle de la France.','For Idex Énergies: utilities and energy across France.']},
-{k:'Valenciennes, France',t:['Valenciennes','Valenciennes'],c:[3.52,50.36],w:6,n:'France',x:['De l’adresse au bon bureau de vote.','From an address to the right polling station.']},
-{k:'Côte d’Ivoire',t:['Côte d’Ivoire','Côte d’Ivoire'],c:[-5.5,7.6],w:14,n:"Côte d'Ivoire",x:['Retour en Côte d’Ivoire : cadastre et dossiers fonciers.','Back in Côte d’Ivoire: cadastre and land files.']}];
+{k:'Valenciennes, France',t:['Valenciennes','Valenciennes'],c:[3.52,50.36],w:6,n:'France',x:['De l’adresse au bon bureau de vote.','From an address to the right polling station.']}];
 E.forEach(e=>e.p=P.filter(p=>[].concat(e.k).includes(p.fr[1])));
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('cv'),g=cv.getContext('2d'),R=Math.PI/180;
 const my=l=>-Math.log(Math.tan(Math.PI/4+l*R/2))/R,ly=y=>(2*Math.atan(Math.exp(-y*R))-Math.PI/2)/R;
