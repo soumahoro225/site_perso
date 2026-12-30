@@ -2,8 +2,7 @@
 const P=[
 {
 "id": "observatoire-foncier",
-"img": ["observatoire-app","observatoire-app","Carte et indicateurs par commune. Capture de l’application, logo retiré.","Map and indicators by municipality. Application screenshot, logo removed.",1434,945],
-"img2": ["observatoire-fr","observatoire-en","Des sources foncières à l’application SIG.","From property data sources to the GIS application.",1520,2260],
+"img": ["observatoire-fr","observatoire-en","Des sources foncières à l’application SIG.","From property data sources to the GIS application.",1520,2260],
 "client": ["Paris La Défense", "Paris La Défense"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
