@@ -2,6 +2,8 @@
 
 Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.com
 
-- `index.html` : tout le site, en français et en anglais. Les projets sont dans le tableau `P` du script.
+- `index.html` : la page, le voyage sur la carte et la mise en forme.
+- `contenu.js` : projets, parcours et textes, en français et en anglais.
+- `fond.js` : contours des pays, simplifiés depuis Natural Earth (domaine public).
 - `cv/` : CV en français et en anglais.
 - `portrait.jpg` : portrait.
