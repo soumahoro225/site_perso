@@ -1,4 +1,4 @@
-# Site personnel d'Ibrah Soumahoro
+# Site personnel d'Ibrahim SOUMAHORO
 
 Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.com
 

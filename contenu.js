@@ -871,9 +871,9 @@ const tx=p=>p[en?'en':'fr'];
 const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,...(p.role||[]),...(p.client||[]),p.year].join(' ')).includes(w));
 const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le besoin','Mon intervention','Le résultat'];return(p.role?`<h3>${en?'My role':'Mon poste'}</h3><p>${p.role[+en]}</p>`:'')+L.map((l,i)=>`<h3>${l}</h3>`+(Array.isArray(a[4+i])?`<ul>${a[4+i].map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${a[4+i]}</p>`)).join('')+`<p class="tools">${p.tools.map(tool).join(', ')}</p>`};
 const rows=A=>A.map(x=>`<li><span>${x[+en]}</span><div><b>${x[2+en]}</b>${x[4+en]}</div></li>`).join('');
-function words(){document.documentElement.lang=en?'en':'fr';document.title=en?'Ibrah Soumahoro, senior GIS consultant and land surveyor':'Ibrah Soumahoro, consultant SIG senior et topographe';
+function words(){document.documentElement.lang=en?'en':'fr';document.title=en?'Ibrahim SOUMAHORO, senior GIS consultant and land surveyor':'Ibrahim SOUMAHORO, consultant SIG senior et topographe';
 for(const n of document.querySelectorAll('[data-en]')){n.dataset.fr??=n.textContent;n.textContent=en?n.dataset.en:n.dataset.fr}
-for(const a of document.querySelectorAll('.cv'))a.href='cv/Ibrah-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf';
+for(const a of document.querySelectorAll('.cv'))a.href='cv/Ibrahim-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf';
 $('lang').textContent=en?'FR':'EN';$('lang').setAttribute('aria-label',en?'Passer en français':'Switch to English');
 $('q').placeholder=en?'Search a project, place or tool':'Rechercher un projet, un lieu, un outil';$('q').setAttribute('aria-label',$('q').placeholder);
 $('s').innerHTML=S.map(s=>`<div><h3>${s[+en]}</h3><p>${s[2+en]}</p></div>`).join('');$('xp').innerHTML=rows(X);$('ed').innerHTML=rows(D)}

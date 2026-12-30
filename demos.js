@@ -1,4 +1,4 @@
-// Démonstrations interactives reprises du portfolio d'Ibrah. Toutes les données sont fictives.
+// Démonstrations interactives reprises du portfolio d'Ibrahim SOUMAHORO. Toutes les données sont fictives.
 const DEMOS=['observatoire-foncier','ztn-reseaux','e-cadastre'];
 function demo(id){
 const n=$('demo');if(!n)return;const t=(f,e)=>en?e:f,l=en?'en':'fr',note=`<p class="note">${t('Démonstration sur données fictives, indépendante de l’application du client.','Demonstration with fictional data, independent of the client’s application.')}</p>`;
