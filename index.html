@@ -730,7 +730,7 @@ $('#copyMail').onclick=async()=>{
 };
 function film(){
  const l=en?'en':'fr';
- $('.fv').innerHTML='<video src="video/presentation-'+(en?'en':'fr-voix-musique')+'.mp4" poster="video/presentation-'+l+'.webp" width="1920" height="1080" preload="none" '+(en?'muted ':'')+'playsinline aria-label="'+t('Vidéo de présentation d’Ibrahim SOUMAHORO','Video introduction to Ibrahim SOUMAHORO')+'"></video><button type="button" class="action yellow">'+ico('play')+'<span>'+t('Voir la vidéo','Watch the video')+'</span></button>';
+ $('.fv').innerHTML='<video src="video/presentation-'+(en?'en':'fr-v2')+'.mp4" poster="video/presentation-'+l+'.webp" width="1920" height="1080" preload="none" '+(en?'muted ':'')+'playsinline aria-label="'+t('Vidéo de présentation d’Ibrahim SOUMAHORO','Video introduction to Ibrahim SOUMAHORO')+'"></video><button type="button" class="action yellow">'+ico('play')+'<span>'+t('Voir la vidéo','Watch the video')+'</span></button>';
  const v=$('.fv video'),b=$('.fv button');v.onplay=()=>{b.hidden=true};b.onclick=()=>{v.controls=true;v.muted=en;v.volume=1;v.play();v.focus({preventScroll:true})};
 }
 function translate(){
