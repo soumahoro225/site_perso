@@ -369,12 +369,14 @@ button.openLidar:focus-visible{outline-offset:3px}
 .clients{display:grid;grid-template-columns:repeat(4,auto);gap:10px clamp(24px,2.3vw,44px)}
 .clients span{grid-column:1/-1;font:400 .81rem var(--mono);color:#9bb7c1;text-transform:uppercase;letter-spacing:.11em}
 .clients strong{font:700 clamp(1rem,1.1vw,1.15rem)/1.3 var(--head);letter-spacing:-.035em;color:#e4edef;white-space:nowrap}
+.clients .last{grid-column:3}
 @media(max-width:1380px){
 .proof{flex-direction:column;align-items:flex-start;gap:20px}
 }
 @media(max-width:1060px){
 .clients{grid-template-columns:repeat(2,auto)}
 .clients .long{order:1}
+.clients .last{grid-column:auto}
 }
 @media(max-width:800px){
 .clients{display:flex;flex-wrap:wrap;gap:8px 24px}
@@ -431,7 +433,7 @@ button.openLidar:focus-visible{outline-offset:3px}
  </div>
  <div class="frame proof">
   <div class="byline"><img src="visuels/portrait-accueil.webp" alt="Ibrahim SOUMAHORO" width="52" height="52"><div><strong data-en="Over 8 years of experience">Plus de 8 ans d’expérience</strong><span data-en="France, Tunisia and Côte d’Ivoire">France, Tunisie et Côte d’Ivoire</span></div></div>
-  <div class="clients"><span data-en="Clients and employers">Références</span><strong>Paris La Défense</strong><strong>IDEX</strong><strong data-en="Greater Valenciennes authority" class="long">Agglomération de Valenciennes</strong><strong data-en="French State property management agency" class="long">Agence de gestion de l’immobilier de l’État</strong><strong>Niort Agglo</strong><strong>Tenergie</strong><strong data-en="Groupe NAT, technical design office" class="long">Bureau d’études techniques Groupe NAT</strong><strong data-en="OMÉA, engineering and consulting firm" class="long">Cabinet d’ingénierie et de conseils OMÉA</strong></div>
+  <div class="clients"><span data-en="Clients and employers">Références</span><strong>Paris La Défense</strong><strong>IDEX</strong><strong data-en="Greater Valenciennes authority" class="long">Agglomération de Valenciennes</strong><strong data-en="French State property management agency" class="long">Agence de gestion de l’immobilier de l’État</strong><strong>Niort Agglo</strong><strong>Tenergie</strong><strong data-en="Groupe NAT, technical design office" class="long">Bureau d’études techniques Groupe NAT</strong><strong data-en="OMÉA, engineering and consulting firm" class="long">Cabinet d’ingénierie et de conseils OMÉA</strong><strong data-en="SOLAM, licensed land surveying firm" class="long last">Cabinet de géomètre expert SOLAM</strong></div>
  </div>
  </section>
  <section class="film" id="video"><div class="frame">
