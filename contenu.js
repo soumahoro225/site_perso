@@ -438,20 +438,20 @@ const P=[
 ],
 "fr": [
 "ArcGIS Utility Network : réseau d’eau potable",
-"France",
+"Niort Agglo, France",
 "Étude pilote",
 "Évaluer la migration des données d’un réseau d’eau dans ArcGIS Utility Network.",
 "Une migration de base de données doit préserver les relations entre équipements et tronçons d’un réseau d’eau.",
-"J’ai étudié le modèle du réseau, ses dépendances et ses contraintes de versionnement. J’ai participé aux essais de migration sur un périmètre pilote.",
+"Pour Niort Agglo, j’ai étudié le modèle du réseau, ses dépendances et ses contraintes de versionnement. J’ai participé aux essais de migration sur un périmètre pilote.",
 "Des points de contrôle pour la reprise du réseau et la vérification des relations. Cette étude pilote s’inscrit dans le chantier de migration de la géodatabase."
 ],
 "en": [
 "ArcGIS Utility Network: drinking water network",
-"France",
+"Niort Agglo, France",
 "Pilot study",
 "Assess an ArcGIS Utility Network migration for drinking water assets.",
 "A database migration must preserve relationships between network segments and equipment.",
-"I reviewed the model, dependencies and versioning requirements and took part in a pilot migration.",
+"For Niort Agglo, I reviewed the model, dependencies and versioning requirements and took part in a pilot migration.",
 "The pilot identified checks for migrating assets and validating relationships within the wider geodatabase migration."
 ]
 },
