@@ -392,6 +392,8 @@ const P=[
 "id": "zones-implantation",
 "kf": [["338", "338", "zones de départ", "initial zones"], ["2", "2", "zones retenues", "zones selected"], ["4", "4", "traitements enchaînés", "chained workflows"]],
 "img": ["zones-implantation-fr", "zones-implantation-en", "Déroulé du traitement, de 338 zones de départ à 2 zones retenues.", "Processing steps, from 338 initial zones to 2 selected.", 1920, 1146],
+"img2": ["exemple-zone-fr", "exemple-zone-en", "Fiche d’une zone : surface et distances au réseau électrique. Localité et identifiant retirés.", "Record for one site: area and distances to the power grid. Location and identifier removed.", 1600, 1070],
+"img3": ["sources-fr", "sources-en", "Les 20 sources croisées, critère par critère.", "The 20 sources overlaid, criterion by criterion.", 1600, 1000],
 "client": ["Tenergie", "Tenergie"],
 "categories": [
 "energy",
