@@ -73,13 +73,15 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('cv'),g=c
 const my=l=>-Math.log(Math.tan(Math.PI/4+l*R/2))/R,ly=y=>(2*Math.atan(Math.exp(-y*R))-Math.PI/2)/R;
 const land=LAND.features.map(f=>{const d=new Path2D();for(const p of f.geometry.coordinates)for(const r of p){r.forEach((c,i)=>i?d.lineTo(c[0],my(c[1])):d.moveTo(c[0],my(c[1])));d.closePath()}return[f.properties.n,d]});
 const grid=new Path2D();for(let x=-180;x<=180;x+=5){grid.moveTo(x,my(-70));grid.lineTo(x,my(75))}for(let y=-70;y<=75;y+=5){grid.moveTo(-180,my(y));grid.lineTo(180,my(y))}
-let W=1,H=1,th='',cur=null,cam=null,raf=0;
+let W=1,H=1,th='',cur=null,cam=null,raf=0,go=null;
+// Ibrah voyage sur la carte : son portrait, cadré sur le visage, suit l'itinéraire.
+const face=new Image;face.onload=()=>ask();face.src='portrait.jpg';
 const mob=()=>W<800,view=e=>[e.c[0],my(e.c[1]),Math.log((mob()?W:W*.62)/e.w)];
-function prog(){const y=scrollY,s=[...$('sp').children].map(d=>d.offsetTop+$('v').offsetTop+d.offsetHeight/2-innerHeight/2);s[0]=0;let i=0;while(i<s.length-1&&y>=s[i+1])i++;if(i===s.length-1)return i;const t=(y-s[i])/(s[i+1]-s[i]);return i+Math.max(0,Math.min(1,(t-.22)/.56))}
+function prog(){const y=scrollY,s=[...$('sp').children].map(d=>d.offsetTop+$('v').offsetTop+d.offsetHeight/2-innerHeight/2);s[0]=0;let i=0;while(i<s.length-1&&y>=s[i+1])i++;if(i===s.length-1)return i;const t=(y-s[i])/(s[i+1]-s[i]);return i+Math.max(0,Math.min(1,mob()?(t-.48)/.46:(t-.22)/.56))}
 function mix(q){const i=Math.min(E.length-2,Math.floor(q)),t0=q-i,t=t0*t0*(3-2*t0),a=view(E[i]),b=view(E[i+1]),m=(a[2]+b[2])/2,d=Math.hypot(a[0]-b[0],a[1]-b[1])||1,z=Math.min(m,Math.log(W*(mob()?.7:.5)/d));
 return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t+4*t*(1-t)*(z-m)]}
-function draw(){raf=0;const q=prog(),on=cur&&E.findIndex(e=>e.p.includes(cur)),T=on>0?view(E[on]):mix(q);
-if(!cam||still)cam=T;let far=0;const sp=on>0?.09:.2;cam=cam.map((c,i)=>{const d=T[i]-c;far=Math.max(far,Math.abs(d)*(i<2?Math.exp(cam[2]):200));return c+d*(still?1:sp)});
+function draw(){raf=0;const on=cur&&E.findIndex(e=>e.p.includes(cur)),aim=on>0?on:prog();go=go===null||still||Math.abs(aim-go)<.002?aim:go+(aim-go)*(on>0?.09:.25);const q=go,T=on>0?view(E[on]):mix(q);
+if(!cam||still)cam=T;let far=Math.abs(aim-go)*400;const sp=on>0?.09:.2;cam=cam.map((c,i)=>{const d=T[i]-c;far=Math.max(far,Math.abs(d)*(i<2?Math.exp(cam[2]):200));return c+d*(still?1:sp)});
 const k=Math.exp(cam[2]),r=Math.min(devicePixelRatio||1,2),ox=cur?(mob()?.5:.32)*W:(mob()?.5:.62)*W,oy=(mob()?.32:.5)*H,X=x=>ox+(x-cam[0])*k,Y=y=>oy+(y-cam[1])*k;
 g.setTransform(r,0,0,r,0,0);g.fillStyle='#0b4a5a';g.fillRect(0,0,W,H);
 g.setTransform(k*r,0,0,k*r,(ox-cam[0]*k)*r,(oy-cam[1]*k)*r);g.lineWidth=1/k;g.strokeStyle='#ffffff1c';g.stroke(grid);
@@ -89,13 +91,14 @@ g.setTransform(r,0,0,r,0,0);
 const pt=e=>[X(e.c[0]),Y(my(e.c[1]))];
 // itinéraire : tracé au fil du défilement
 const arc=(a,b,t)=>{const mx=(a[0]+b[0])/2-(b[1]-a[1])*.16,m2=(a[1]+b[1])/2+(b[0]-a[0])*.16,u=1-t;return[u*u*a[0]+2*u*t*mx+t*t*b[0],u*u*a[1]+2*u*t*m2+t*t*b[1]]};
-g.lineWidth=4;g.strokeStyle='#ff4b2b';g.lineCap='round';let tip=null;
+g.lineWidth=4;g.strokeStyle='#ff4b2b';g.lineCap='round';let tip=pt(E[1]);
 for(let i=1;i<E.length-1;i++){const f=Math.min(1,q-i);if(f<=0)break;const a=pt(E[i]),b=pt(E[i+1]);g.beginPath();g.moveTo(...a);for(let j=1;j<=40;j++){tip=arc(a,b,f*j/40);g.lineTo(...tip)}g.stroke()}
-g.font='600 16px "Familjen Grotesk",sans-serif';g.textBaseline='middle';const used=[];
+g.font='600 16px "Familjen Grotesk",sans-serif';g.textBaseline='middle';const used=[-30,-58].map(d=>[tip[0]-34,tip[1]+d,68]);
 E.map((e,i)=>[e,i]).slice(1).sort((a,b)=>(b[1]===A)-(a[1]===A)).forEach(([e,i])=>{const[x,y]=pt(e);if(x<-80||x>W+80||y<-40||y>H+40)return;const c=i===A;
 g.beginPath();g.arc(x,y,c?10:6,0,7);g.fillStyle=c?'#ff4b2b':'#06262f';g.fill();g.lineWidth=3;g.strokeStyle='#fff';g.stroke();
 const s=e.t[+en],w=g.measureText(s).width+16,bx=x+16;if(used.some(u=>bx<u[0]+u[2]&&bx+w>u[0]&&Math.abs(y-u[1])<28))return;used.push([bx,y,w]);g.fillStyle=c?'#06262f':'#ffffffe6';g.fillRect(bx,y-14,w,28);g.fillStyle=c?'#fff':'#06262f';g.fillText(s,bx+8,y+1)});
-if(tip&&q%1>.02&&!cur){g.beginPath();g.arc(tip[0],tip[1],8,0,7);g.fillStyle='#fff';g.fill();g.lineWidth=4;g.strokeStyle='#ff4b2b';g.stroke()}
+{const[x,y]=tip,f=mob()?27:32,cy=y-f-16;g.fillStyle='#ff4b2b';g.beginPath();g.moveTo(x-13,cy+f-3);g.lineTo(x,y-1);g.lineTo(x+13,cy+f-3);g.fill();g.beginPath();g.arc(x,cy,f+3,0,7);g.fill();
+g.beginPath();g.arc(x,cy,f,0,7);g.fillStyle='#fff';g.fill();if(face.naturalWidth){g.save();g.beginPath();g.arc(x,cy,f-2,0,7);g.clip();g.drawImage(face,40,22,106,106,x-f+2,cy-f+2,2*f-4,2*f-4);g.restore()}}
 const la=ly(cam[1]),kmpx=111.32*Math.cos(la*R)/k,n=[1000,500,200,100,50,20,10].find(v=>v/kmpx<170)||10,fm=v=>Math.abs(v).toLocaleString(en?'en':'fr',{minimumFractionDigits:2,maximumFractionDigits:2});
 $('pos').innerHTML=`${fm(la)}° ${la<0?'S':'N'}, ${fm(cam[0])}° ${cam[0]<0?(en?'W':'O'):'E'}<br>${n} km<i style="width:${n/kmpx}px"></i>`;
 $('ra').querySelectorAll('a').forEach((a,i)=>i===A?a.setAttribute('aria-current','step'):a.removeAttribute('aria-current'));
