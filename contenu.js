@@ -2,6 +2,7 @@
 const P=[
 {
 "id": "observatoire-foncier",
+"kf": [["4", "4", "communes couvertes", "municipalities covered"], ["3", "3", "bases foncières croisées", "property databases combined"], ["15", "15", "années de mutations", "years of transactions"]],
 "img": ["observatoire-1","observatoire-1","Mutations par type de bien. Capture de l’application, noms des communes masqués.","Transactions by property type. Application screenshot, municipality names masked.",1434,945],
 "img2": ["observatoire-2","observatoire-2","Évolution des valeurs foncières depuis 2010. Capture de l’application, noms des communes masqués.","Property values since 2010. Application screenshot, municipality names masked.",1431,941],
 "img3": ["observatoire-fr","observatoire-en","Des sources foncières à l’application SIG.","From property data sources to the GIS application.",1520,2260],
@@ -40,11 +41,11 @@ const P=[
 },
 {
 "id": "e-cadastre",
-"role": ["Géomaticien et topographe", "GIS and surveying technician"],
+"kf": [["9", "9", "localités", "towns"]],
 "categories": [
 "topo"
 ],
-"year": "2017",
+"year": ["2026 – en cours", "2026 – ongoing"],
 "tools": [
 "Google Sheets",
 "GNSS",
@@ -55,18 +56,18 @@ const P=[
 "Côte d’Ivoire",
 "Cabinet de géomètre-expert",
 "Suivre la matérialisation des bornes et préparer les enquêtes cadastrales dans neuf localités.",
-"Les équipes réparties entre neuf localités devaient partager l’avancement des travaux et pouvoir identifier chaque borne sans ambiguïté.",
-"En cabinet de géomètre-expert, j’ai créé un tableau commun de suivi des bornes et précisé les consignes de terrain. Avant implantation, les équipes vérifiaient que deux bornes à viser étaient bien visibles l’une depuis l’autre. Une vue rapprochée et une vue d’ensemble documentaient chaque point.",
-"Le tableau centralisait les observations au fur et à mesure des saisies. Il servait à préparer le rapport d’avancement et à repérer les informations à compléter pendant la campagne."
+"Les équipes réparties entre neuf localités doivent partager l’avancement des travaux et pouvoir identifier chaque borne sans ambiguïté.",
+"En cabinet de géomètre-expert, j’ai créé un tableau commun de suivi des bornes et précisé les consignes de terrain. Avant implantation, les équipes vérifient que deux bornes à viser sont bien visibles l’une depuis l’autre. Une vue rapprochée et une vue d’ensemble documentent chaque point.",
+"Le tableau centralise les observations au fur et à mesure des saisies. Il sert à préparer le rapport d’avancement et à repérer les informations à compléter pendant la campagne."
 ],
 "en": [
 "Digital cadastre in Côte d’Ivoire",
 "Côte d’Ivoire",
 "Licensed land surveying practice",
 "Track survey markers and prepare cadastral fieldwork across nine towns.",
-"Teams in nine towns needed to share their progress and identify each survey marker unambiguously.",
-"Working for a licensed land surveying practice, I built a shared register and documented field procedures. Teams checked the line of sight between markers before setting them out. A close-up and a wider photograph documented each position.",
-"The register consolidated field observations as teams submitted them. It supported progress reporting and highlighted missing information during the survey."
+"Teams in nine towns need to share their progress and identify each survey marker unambiguously.",
+"Working for a licensed land surveying practice, I built a shared register and documented field procedures. Teams check the line of sight between markers before setting them out. A close-up and a wider photograph document each position.",
+"The register consolidates field observations as teams submit them. It supports progress reporting and highlights missing information during the survey."
 ]
 },
 {
@@ -143,6 +144,7 @@ const P=[
 },
 {
 "id": "migration-geodatabase",
+"kf": [["3 104", "3,104", "objets de données", "data objects"], ["44", "44", "schémas", "schemas"], ["9 551", "9,551", "droits effectifs", "effective privileges"]],
 "img": ["migration-fr", "migration-en", "Schéma de la migration.", "Migration diagram.", 1920, 856],
 "client": ["Niort Agglo", "Niort Agglo"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
@@ -178,6 +180,7 @@ const P=[
 },
 {
 "id": "potentiel-communes",
+"kf": [["3 755", "3,755", "communes comparées", "municipalities compared"], ["6 402", "6,402", "friches recensées", "brownfield sites listed"], ["17 282", "17,282", "parkings de plus de 500 m²", "car parks over 500 m²"]],
 "img": ["etude-communale", "etude-communale", "Étude communale. Capture de l’application, éléments confidentiels masqués.", "Municipal study. Application screenshot, confidential items masked.", 1910, 865],
 "client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
@@ -317,6 +320,7 @@ const P=[
 },
 {
 "id": "valenciennes",
+"kf": [["27", "27", "bureaux de vote contrôlés", "polling stations checked"]],
 "img": ["bureaux-de-vote", "bureaux-de-vote", "Recherche d’une adresse. Capture de l’application, adresses masquées.", "Address search. Application screenshot, addresses masked.", 880, 1660],
 "client": ["Ville de Valenciennes", "City of Valenciennes"],
 "categories": [
@@ -417,6 +421,7 @@ const P=[
 },
 {
 "id": "zones-implantation",
+"kf": [["338", "338", "zones de départ", "initial zones"], ["2", "2", "zones retenues", "zones selected"], ["4", "4", "traitements enchaînés", "chained workflows"]],
 "img": ["zones-implantation-fr", "zones-implantation-en", "Déroulé du traitement, de 338 zones de départ à 2 zones retenues.", "Processing steps, from 338 initial zones to 2 selected.", 1920, 1146],
 "client": ["Tenergie", "Tenergie"],
 "categories": [
@@ -866,9 +871,10 @@ const TH=[["","Tous","All"],["web","Web SIG","Web GIS"],["topo","Topographie","S
 const $=i=>document.getElementById(i);
 let en=new URLSearchParams(location.search).get('lang')==='en';
 const tool=s=>s.includes(' / ')?s.split(' / ')[+en]:s;
+const yr=p=>Array.isArray(p.year)?p.year[+en]:p.year;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const tx=p=>p[en?'en':'fr'];
-const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,...(p.role||[]),...(p.client||[]),p.year].join(' ')).includes(w));
+const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,...(p.role||[]),...(p.client||[]),yr(p)].join(' ')).includes(w));
 const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le besoin','Mon intervention','Le résultat'];return(p.role?`<h3>${en?'My role':'Mon poste'}</h3><p>${p.role[+en]}</p>`:'')+L.map((l,i)=>`<h3>${l}</h3>`+(Array.isArray(a[4+i])?`<ul>${a[4+i].map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${a[4+i]}</p>`)).join('')+`<p class="tools">${p.tools.map(tool).join(', ')}</p>`};
 const rows=A=>A.map(x=>`<li><span>${x[+en]}</span><div><b>${x[2+en]}</b>${x[4+en]}</div></li>`).join('');
 function words(){document.documentElement.lang=en?'en':'fr';document.title=en?'Ibrahim SOUMAHORO, senior GIS consultant and land surveyor':'Ibrahim SOUMAHORO, consultant SIG senior et topographe';
