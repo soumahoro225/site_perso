@@ -102,6 +102,7 @@ const P=[
 },
 {
 "id": "terrains-solaires",
+"client": ["Agence de gestion de l’immobilier de l’État français (AGILE)", "French State property management agency (AGILE)"],
 "role": ["Ingénieur géomaticien et topographe, AGILE", "Geomatics and surveying engineer, AGILE"],
 "categories": [
 "energy",
@@ -122,7 +123,7 @@ const P=[
 "Étude et application",
 "Repérer les terrains vacants de l’État qui se prêtent à une centrale photovoltaïque au sol.",
 "Parmi les terrains publics disponibles, lesquels justifient une étude photovoltaïque plus détaillée ?",
-"Pour l’Agence de gestion de l’immobilier de l’État (AGILE), j’ai restauré les fichiers fonciers du Cerema dans PostGIS et croisé les parcelles avec les contraintes d’urbanisme, l’environnement et les infrastructures. J’ai automatisé les traitements pour comparer les sites selon les mêmes critères.",
+"J’ai restauré les fichiers fonciers du Cerema dans PostGIS et croisé les parcelles avec les contraintes d’urbanisme, l’environnement et les infrastructures. J’ai automatisé les traitements pour comparer les sites selon les mêmes critères.",
 "Une sélection hiérarchisée des terrains et une plateforme cartographique pour les consulter. Les équipes disposent d’un premier tri avant de lancer les études de faisabilité."
 ],
 "en": [
@@ -131,12 +132,13 @@ const P=[
 "Study and application",
 "Identify vacant state-owned land for ground-mounted solar farms.",
 "Which public plots should be shortlisted for a more detailed photovoltaic assessment?",
-"For AGILE, the French State’s property management agency, I restored Cerema land records in PostGIS, overlaid planning, environmental and infrastructure constraints and automated the workflow so every site could be assessed consistently.",
+"I restored Cerema land records in PostGIS, overlaid planning, environmental and infrastructure constraints and automated the workflow so every site could be assessed consistently.",
 "A ranked shortlist and a web map for reviewing the selected sites before commissioning feasibility studies."
 ]
 },
 {
 "id": "migration-geodatabase",
+"client": ["Niort Agglo", "Niort Agglo"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "data"
@@ -238,6 +240,7 @@ const P=[
 },
 {
 "id": "bondoukou",
+"client": ["CGE SOLAM", "CGE SOLAM"],
 "role": ["Géomaticien et topographe, CGE SOLAM", "GIS and surveying technician, CGE SOLAM"],
 "categories": [
 "web",
@@ -255,7 +258,7 @@ const P=[
 "fr": [
 "Adressage communal de Bondoukou",
 "Bondoukou, Côte d’Ivoire",
-"Adressage, CGE SOLAM",
+"Adressage",
 "Regrouper les tronçons d’une même rue avant de lui attribuer un nom et un identifiant.",
 "Une rue peut apparaître comme plusieurs segments dans OpenStreetMap. Les traiter comme des voies indépendantes aurait rendu la numérotation incohérente.",
 "Pour CGE SOLAM, j’ai préparé une extraction des voies, bâtiments, adresses et équipements avec Overpass. J’ai défini les règles de regroupement des tronçons et d’attribution des noms à partir d’une liste contrôlée dans QGIS.",
@@ -264,7 +267,7 @@ const P=[
 "en": [
 "Street addressing in Bondoukou",
 "Bondoukou, Côte d’Ivoire",
-"Street addressing, CGE SOLAM",
+"Street addressing",
 "Group road segments into streets before assigning names and stable identifiers.",
 "A street may consist of several OpenStreetMap segments. Treating every segment as a separate street would have disrupted numbering.",
 "For CGE SOLAM, I prepared an Overpass extraction of roads, buildings, addresses and facilities. I specified how to group segments and assign names from a controlled list in QGIS.",
@@ -306,6 +309,7 @@ const P=[
 },
 {
 "id": "valenciennes",
+"client": ["Ville de Valenciennes", "City of Valenciennes"],
 "categories": [
 "web",
 "data"
@@ -404,6 +408,7 @@ const P=[
 },
 {
 "id": "zones-implantation",
+"client": ["Tenergie", "Tenergie"],
 "categories": [
 "energy",
 "data"
@@ -435,6 +440,7 @@ const P=[
 },
 {
 "id": "eau",
+"client": ["Niort Agglo", "Niort Agglo"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "net",
@@ -878,7 +884,7 @@ let en=new URLSearchParams(location.search).get('lang')==='en';
 const tool=s=>s.includes(' / ')?s.split(' / ')[+en]:s;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const tx=p=>p[en?'en':'fr'];
-const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,...(p.role||[]),p.year].join(' ')).includes(w));
+const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,...(p.role||[]),...(p.client||[]),p.year].join(' ')).includes(w));
 const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le besoin','Mon intervention','Le résultat'];return(p.role?`<h3>${en?'My role':'Mon poste'}</h3><p>${p.role[+en]}</p>`:'')+L.map((l,i)=>`<h3>${l}</h3>`+(Array.isArray(a[4+i])?`<ul>${a[4+i].map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${a[4+i]}</p>`)).join('')+`<p class="tools">${p.tools.map(tool).join(', ')}</p>`};
 const rows=A=>A.map(x=>`<li><span>${x[+en]}</span><div><b>${x[2+en]}</b>${x[4+en]}</div></li>`).join('');
 function words(){document.documentElement.lang=en?'en':'fr';document.title=en?'Ibrah Soumahoro, geomatics engineer':'Ibrah Soumahoro, géomaticien topographe';
