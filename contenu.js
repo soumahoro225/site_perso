@@ -2,7 +2,9 @@
 const P=[
 {
 "id": "observatoire-foncier",
-"img": ["observatoire-fr","observatoire-en","Des sources foncières à l’application SIG.","From property data sources to the GIS application.",1520,2260],
+"img": ["observatoire-1","observatoire-1","Mutations par type de bien. Capture de l’application, noms des communes masqués.","Transactions by property type. Application screenshot, municipality names masked.",1434,945],
+"img2": ["observatoire-2","observatoire-2","Évolution des valeurs foncières depuis 2010. Capture de l’application, noms des communes masqués.","Property values since 2010. Application screenshot, municipality names masked.",1431,941],
+"img3": ["observatoire-fr","observatoire-en","Des sources foncières à l’application SIG.","From property data sources to the GIS application.",1520,2260],
 "client": ["Paris La Défense", "Paris La Défense"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
