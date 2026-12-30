@@ -392,37 +392,6 @@ const P=[
 ]
 },
 {
-"id": "geoexplorer",
-"categories": [
-"web"
-],
-"year": "2026",
-"tools": [
-"Next.js",
-"Leaflet",
-"Supabase",
-"PostGIS"
-],
-"fr": [
-"CAN 2027 · GeoExplorer",
-"Afrique de l’Est",
-"Prototype personnel",
-"Explorer les stades candidats et les services à proximité sur une carte interactive.",
-"Comment comparer les environs de plusieurs stades et retrouver les services proches du lieu sélectionné ?",
-"J’ai conçu un prototype avec un mode de démonstration local et un schéma PostGIS. Le visiteur choisit un stade et un rayon pour explorer les points d’intérêt.",
-"Le prototype teste la recherche par distance à vol d’oiseau avec des données d’exemple. Ce projet indépendant ne constitue pas un guide officiel de la compétition."
-],
-"en": [
-"AFCON 2027 · GeoExplorer",
-"East Africa",
-"Personal prototype",
-"Explore candidate stadiums and nearby services on an interactive map.",
-"How can a visitor compare stadium surroundings and find services near a selected venue?",
-"I designed a prototype with a local demo mode and a PostGIS schema. Visitors select a stadium and search radius to explore nearby points of interest.",
-"The prototype tests straight-line distance searches on sample data. This independent project is not an official tournament guide."
-]
-},
-{
 "id": "extraction-parcelles",
 "categories": [
 "data",

@@ -67,8 +67,7 @@ const E=[
 {k:'Valenciennes, France',t:['Valenciennes','Valenciennes'],c:[3.52,50.36],w:6,n:'France',x:['De l’adresse au bon bureau de vote.','From an address to the right polling station.']},
 {k:'Bondoukou, Côte d’Ivoire',t:['Bondoukou','Bondoukou'],c:[-2.8,8.04],w:8,n:"Côte d'Ivoire",x:['Retour en Côte d’Ivoire, pour nommer les rues.','Back in Côte d’Ivoire, to name the streets.']},
 {k:'Côte d’Ivoire',t:['Côte d’Ivoire','Côte d’Ivoire'],c:[-5.5,7.6],w:14,n:"Côte d'Ivoire",x:['Cadastre et dossiers fonciers, à l’échelle du pays.','Cadastre and land files across the country.']},
-{k:'Afrique de l’Ouest',t:['Afrique de l’Ouest','West Africa'],c:[-2,13],w:36,x:['Comparer les pays, avec des sources vérifiables.','Comparing countries, with sources anyone can check.']},
-{k:'Afrique de l’Est',t:['Afrique de l’Est','East Africa'],c:[35,-1],w:26,x:['Dernière étape : un prototype pour la CAN 2027.','Last stop: a prototype for AFCON 2027.']}];
+{k:'Afrique de l’Ouest',t:['Afrique de l’Ouest','West Africa'],c:[-2,13],w:36,x:['Comparer les pays, avec des sources vérifiables.','Comparing countries, with sources anyone can check.']}];
 E.forEach(e=>e.p=P.filter(p=>p.fr[1]===e.k));
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('cv'),g=cv.getContext('2d'),R=Math.PI/180;
 const my=l=>-Math.log(Math.tan(Math.PI/4+l*R/2))/R,ly=y=>(2*Math.atan(Math.exp(-y*R))-Math.PI/2)/R;
