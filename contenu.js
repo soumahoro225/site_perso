@@ -2,6 +2,7 @@
 const P=[
 {
 "id": "observatoire-foncier",
+"role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "web",
 "data"
@@ -35,6 +36,7 @@ const P=[
 },
 {
 "id": "e-cadastre",
+"role": ["Géomaticien et topographe", "GIS and surveying technician"],
 "categories": [
 "topo"
 ],
@@ -65,6 +67,7 @@ const P=[
 },
 {
 "id": "ztn-reseaux",
+"role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "data",
 "net",
@@ -99,6 +102,7 @@ const P=[
 },
 {
 "id": "terrains-solaires",
+"role": ["Ingénieur géomaticien et topographe, AGILE", "Geomatics and surveying engineer, AGILE"],
 "categories": [
 "energy",
 "web"
@@ -133,6 +137,7 @@ const P=[
 },
 {
 "id": "migration-geodatabase",
+"role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "data"
 ],
@@ -165,6 +170,7 @@ const P=[
 },
 {
 "id": "potentiel-communes",
+"role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "energy",
 "web",
@@ -200,6 +206,7 @@ const P=[
 },
 {
 "id": "toitures",
+"role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "data",
 "energy"
@@ -231,6 +238,7 @@ const P=[
 },
 {
 "id": "bondoukou",
+"role": ["Géomaticien et topographe, CGE SOLAM", "GIS and surveying technician, CGE SOLAM"],
 "categories": [
 "web",
 "data",
@@ -363,6 +371,7 @@ const P=[
 },
 {
 "id": "extraction-parcelles",
+"role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "data",
 "topo",
@@ -426,6 +435,7 @@ const P=[
 },
 {
 "id": "eau",
+"role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "net",
 "data"
@@ -517,6 +527,7 @@ const P=[
 },
 {
 "id": "reseaux-enterres",
+"role": ["Ingénieur stagiaire puis chargé d’études SIG, Groupe NAT", "Engineering intern, then GIS analyst, Groupe NAT"],
 "categories": [
 "net",
 "topo"
@@ -549,6 +560,7 @@ const P=[
 },
 {
 "id": "feux-tricolores",
+"role": ["Ingénieur stagiaire, Groupe NAT", "Engineering intern, Groupe NAT"],
 "categories": [
 "net",
 "topo",
@@ -612,6 +624,7 @@ const P=[
 },
 {
 "id": "foncier-abidjan",
+"role": ["Géomaticien et topographe, cabinet SOLAM", "GIS and surveying technician, SOLAM"],
 "categories": [
 "topo"
 ],
@@ -642,6 +655,7 @@ const P=[
 },
 {
 "id": "leves-tunis",
+"role": ["Stagiaire en topographie, CET", "Surveying intern, CET"],
 "categories": [
 "topo"
 ],
@@ -864,8 +878,8 @@ let en=new URLSearchParams(location.search).get('lang')==='en';
 const tool=s=>s.includes(' / ')?s.split(' / ')[+en]:s;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const tx=p=>p[en?'en':'fr'];
-const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,p.year].join(' ')).includes(w));
-const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le besoin','Mon intervention','Le résultat'];return L.map((l,i)=>`<h3>${l}</h3>`+(Array.isArray(a[4+i])?`<ul>${a[4+i].map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${a[4+i]}</p>`)).join('')+`<p class="tools">${p.tools.map(tool).join(', ')}</p>`};
+const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,...(p.role||[]),p.year].join(' ')).includes(w));
+const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le besoin','Mon intervention','Le résultat'];return(p.role?`<h3>${en?'My role':'Mon poste'}</h3><p>${p.role[+en]}</p>`:'')+L.map((l,i)=>`<h3>${l}</h3>`+(Array.isArray(a[4+i])?`<ul>${a[4+i].map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${a[4+i]}</p>`)).join('')+`<p class="tools">${p.tools.map(tool).join(', ')}</p>`};
 const rows=A=>A.map(x=>`<li><span>${x[+en]}</span><div><b>${x[2+en]}</b>${x[4+en]}</div></li>`).join('');
 function words(){document.documentElement.lang=en?'en':'fr';document.title=en?'Ibrah Soumahoro, geomatics engineer':'Ibrah Soumahoro, géomaticien topographe';
 for(const n of document.querySelectorAll('[data-en]')){n.dataset.fr??=n.textContent;n.textContent=en?n.dataset.en:n.dataset.fr}
