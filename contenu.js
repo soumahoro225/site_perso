@@ -173,6 +173,7 @@ const P=[
 },
 {
 "id": "potentiel-communes",
+"client": ["Idex Énergies", "Idex Énergies"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
 "categories": [
 "energy",
