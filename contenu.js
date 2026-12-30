@@ -40,37 +40,6 @@ const P=[
 ]
 },
 {
-"id": "e-cadastre",
-"kf": [["9", "9", "localités", "towns"]],
-"categories": [
-"topo"
-],
-"year": ["2026 – en cours", "2026 – ongoing"],
-"tools": [
-"Google Sheets",
-"GNSS",
-"Suivi terrain / Fieldwork"
-],
-"fr": [
-"e-Cadastre en Côte d’Ivoire",
-"Côte d’Ivoire",
-"Cabinet de géomètre-expert",
-"Suivre la matérialisation des bornes et préparer les enquêtes cadastrales dans neuf localités.",
-"Les équipes réparties entre neuf localités doivent partager l’avancement des travaux et pouvoir identifier chaque borne sans ambiguïté.",
-"En cabinet de géomètre-expert, j’ai créé un tableau commun de suivi des bornes et précisé les consignes de terrain. Avant implantation, les équipes vérifient que deux bornes à viser sont bien visibles l’une depuis l’autre. Une vue rapprochée et une vue d’ensemble documentent chaque point.",
-"Le tableau centralise les observations au fur et à mesure des saisies. Il sert à préparer le rapport d’avancement et à repérer les informations à compléter pendant la campagne."
-],
-"en": [
-"Digital cadastre in Côte d’Ivoire",
-"Côte d’Ivoire",
-"Licensed land surveying practice",
-"Track survey markers and prepare cadastral fieldwork across nine towns.",
-"Teams in nine towns need to share their progress and identify each survey marker unambiguously.",
-"Working for a licensed land surveying practice, I built a shared register and documented field procedures. Teams check the line of sight between markers before setting them out. A close-up and a wider photograph document each position.",
-"The register consolidates field observations as teams submit them. It supports progress reporting and highlights missing information during the survey."
-]
-},
-{
 "id": "ztn-reseaux",
 "client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
 "role": ["Consultant SIG senior et référent technique, OMÉA", "Senior GIS consultant and technical lead, OMÉA"],
@@ -863,7 +832,7 @@ const P=[
 }
 ];
 // Les six réalisations mises en avant après l'accueil : fiche, nom, accroche, résultat (français, anglais).
-const M=[["observatoire-foncier", "Paris La Défense", "Paris La Défense", "Mise en place de l’observatoire foncier", "Setting up the land and property observatory", "Une carte web et une application ArcGIS Experience Builder pour passer du quartier à la fiche d’une parcelle.", "A web map and an ArcGIS Experience Builder application, from neighbourhood view to individual plot record."], ["migration-geodatabase", "Niort", "Niort", "Migration Oracle vers PostgreSQL/PostGIS", "Oracle to PostgreSQL/PostGIS migration", "Pour Niort Agglo, une copie en trois vagues, avec comparaison des objets après chaque transfert.", "For Niort Agglo, three migration waves, with objects compared after every transfer."], ["potentiel-communes", "IDEX", "IDEX", "Application d’analyse du potentiel énergétique", "Energy potential analysis application", "Une application déployée dans ArcGIS Enterprise, avec cartes, tableaux, graphiques et export PDF.", "An application deployed in ArcGIS Enterprise, with maps, tables, charts and PDF export."], ["ztn-reseaux", "ZTN Réseaux", "ZTN Réseaux", "Automatisation des traitements LiDAR", "Automated LiDAR processing", "Pour Idex Énergies, une extension ArcGIS Pro qui calcule l’altitude du terrain le long des réseaux enterrés.", "For Idex Énergies, an ArcGIS Pro extension that computes ground elevation along underground utilities."], ["clonage", "Smart Clone", "Smart Clone", "Automatisation ArcGIS Enterprise", "ArcGIS Enterprise automation", "Un script qui transfère un dossier d’applications entre deux portails et signale ce qui reste à relier.", "A script that transfers a folder of applications between two portals and reports what is still only referenced."], ["e-cadastre", "e-Cadastre", "e-Cadastre", "Projet cadastral dans neuf localités ivoiriennes", "Cadastral project in nine Ivorian towns", "Un registre commun des bornes pour toutes les équipes de terrain.", "A shared register of survey markers for all field teams."]];
+const M=[["observatoire-foncier", "Paris La Défense", "Paris La Défense", "Mise en place de l’observatoire foncier", "Setting up the land and property observatory", "Une carte web et une application ArcGIS Experience Builder pour passer du quartier à la fiche d’une parcelle.", "A web map and an ArcGIS Experience Builder application, from neighbourhood view to individual plot record."], ["migration-geodatabase", "Niort", "Niort", "Migration Oracle vers PostgreSQL/PostGIS", "Oracle to PostgreSQL/PostGIS migration", "Pour Niort Agglo, une copie en trois vagues, avec comparaison des objets après chaque transfert.", "For Niort Agglo, three migration waves, with objects compared after every transfer."], ["potentiel-communes", "IDEX", "IDEX", "Application d’analyse du potentiel énergétique", "Energy potential analysis application", "Une application déployée dans ArcGIS Enterprise, avec cartes, tableaux, graphiques et export PDF.", "An application deployed in ArcGIS Enterprise, with maps, tables, charts and PDF export."], ["ztn-reseaux", "ZTN Réseaux", "ZTN Réseaux", "Automatisation des traitements LiDAR", "Automated LiDAR processing", "Pour Idex Énergies, une extension ArcGIS Pro qui calcule l’altitude du terrain le long des réseaux enterrés.", "For Idex Énergies, an ArcGIS Pro extension that computes ground elevation along underground utilities."], ["clonage", "Smart Clone", "Smart Clone", "Automatisation ArcGIS Enterprise", "ArcGIS Enterprise automation", "Un script qui transfère un dossier d’applications entre deux portails et signale ce qui reste à relier.", "A script that transfers a folder of applications between two portals and reports what is still only referenced."], ["terrains-solaires", "AGILE", "AGILE", "Du foncier public au solaire", "Public land for solar power", "Une sélection hiérarchisée de terrains publics et une plateforme cartographique pour les consulter.", "A ranked shortlist of public land and a web map to review it."]];
 const S=[["Topographie et cadastre", "Surveying and cadastre", "Levés, calculs de coordonnées, plans et pièces foncières, contrôles de terrain et règles de saisie. GNSS, station totale, AutoCAD, Covadis.", "Surveys, coordinate calculations, plans and property records, field checks and data entry rules. GNSS, total station, AutoCAD, Covadis."], ["SIG et cartographie web", "GIS and web mapping", "Applications qui relient les objets d’une carte aux dossiers qui les décrivent. ArcGIS Enterprise, Experience Builder, QGIS, Leaflet.", "Applications that link map features to their records. ArcGIS Enterprise, Experience Builder, QGIS, Leaflet."], ["Bases de données spatiales", "Spatial databases", "Migration de géodatabases, de l’inventaire des dépendances aux contrôles après transfert. PostgreSQL, PostGIS, Oracle Spatial, SQL.", "Geodatabase migration, from dependency inventory to post-transfer checks. PostgreSQL, PostGIS, Oracle Spatial, SQL."], ["Automatisation et imagerie", "Automation and imagery", "Scripts et extensions pour les opérations répétitives, apprentissage profond sur images aériennes. Python, ArcPy, FME, PyTorch, LiDAR.", "Scripts and extensions for repetitive work, deep learning on aerial imagery. Python, ArcPy, FME, PyTorch, LiDAR."]];
 const X=[["Depuis 2024", "Since 2024", "Consultant SIG senior et référent technique", "Senior GIS consultant and technical lead", "OMÉA, Boulogne-Billancourt, France", "OMÉA, Boulogne-Billancourt, France"], ["2023", "2023", "Ingénieur géomaticien et topographe", "Geomatics and surveying engineer", "AGILE, Paris, France", "AGILE, Paris, France"], ["2021 – 2022", "2021 – 2022", "Ingénieur stagiaire puis chargé d’études SIG en alternance", "Engineering intern, then work-study GIS analyst", "Groupe NAT, Les Ulis, France", "Groupe NAT, Les Ulis, France"], ["2020", "2020", "Stage en topographie", "Surveying internship", "CET, Tunis, Tunisie", "CET, Tunis, Tunisia"], ["2015 – 2018", "2015 – 2018", "Géomaticien et topographe", "GIS and surveying technician", "Cabinet SOLAM, Abidjan, Côte d’Ivoire", "SOLAM, Abidjan, Côte d’Ivoire"]];
 const D=[["2021 – 2022", "2021 – 2022", "Mastère spécialisé SILAT, en alternance au Groupe NAT", "Advanced Master’s degree in GIS (SILAT), work-study at Groupe NAT", "AgroParisTech, Paris-Saclay, France", "AgroParisTech, Paris-Saclay, France"], ["2018 – 2021", "2018 – 2021", "Diplôme d’ingénieur en géomatique et topographie", "Engineering degree in geomatics and surveying", "ESAT, Tunis, Tunisie", "ESAT, Tunis, Tunisia"], ["2013 – 2014", "2013 – 2014", "Licence de géographie", "Bachelor’s degree in geography", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire"]];
