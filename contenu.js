@@ -114,20 +114,20 @@ const P=[
 ],
 "fr": [
 "Du foncier public au solaire",
-"France",
+"Paris, France",
 "Étude et application",
 "Repérer les terrains vacants de l’État qui se prêtent à une centrale photovoltaïque au sol.",
 "Parmi les terrains publics disponibles, lesquels justifient une étude photovoltaïque plus détaillée ?",
-"J’ai restauré les fichiers fonciers du Cerema dans PostGIS et croisé les parcelles avec les contraintes d’urbanisme, l’environnement et les infrastructures. J’ai automatisé les traitements pour comparer les sites selon les mêmes critères.",
+"Pour l’Agence de gestion de l’immobilier de l’État (AGILE), j’ai restauré les fichiers fonciers du Cerema dans PostGIS et croisé les parcelles avec les contraintes d’urbanisme, l’environnement et les infrastructures. J’ai automatisé les traitements pour comparer les sites selon les mêmes critères.",
 "Une sélection hiérarchisée des terrains et une plateforme cartographique pour les consulter. Les équipes disposent d’un premier tri avant de lancer les études de faisabilité."
 ],
 "en": [
 "Public land for solar power",
-"France",
+"Paris, France",
 "Study and application",
 "Identify vacant state-owned land for ground-mounted solar farms.",
 "Which public plots should be shortlisted for a more detailed photovoltaic assessment?",
-"I restored Cerema land records in PostGIS, overlaid planning, environmental and infrastructure constraints and automated the workflow so every site could be assessed consistently.",
+"For AGILE, the French State’s property management agency, I restored Cerema land records in PostGIS, overlaid planning, environmental and infrastructure constraints and automated the workflow so every site could be assessed consistently.",
 "A ranked shortlist and a web map for reviewing the selected sites before commissioning feasibility studies."
 ]
 },
