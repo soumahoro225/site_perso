@@ -437,7 +437,7 @@ const P=[
 "PostGIS"
 ],
 "fr": [
-"Réseau d’eau potable",
+"ArcGIS Utility Network : réseau d’eau potable",
 "France",
 "Étude pilote",
 "Évaluer la migration des données d’un réseau d’eau dans ArcGIS Utility Network.",
@@ -446,7 +446,7 @@ const P=[
 "Des points de contrôle pour la reprise du réseau et la vérification des relations. Cette étude pilote s’inscrit dans le chantier de migration de la géodatabase."
 ],
 "en": [
-"Drinking water network",
+"ArcGIS Utility Network: drinking water network",
 "France",
 "Pilot study",
 "Assess an ArcGIS Utility Network migration for drinking water assets.",
