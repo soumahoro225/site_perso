@@ -119,6 +119,7 @@ h1 span{color:var(--accent)}
 .fv video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:13px;background:#071d27}
 .fv .action{position:absolute;left:5.8%;bottom:7%}
 .fv .action[hidden]{display:none}
+.clients .long{font-size:clamp(.95rem,1.12vw,1.15rem);line-height:1.25;max-width:12.6em;letter-spacing:-.03em}
 .section,footer{padding:clamp(68px,7vw,118px) 0}
 .light{color:var(--ink);background:#f7faf9}
 .section .kicker{color:var(--green)}
@@ -227,6 +228,8 @@ h1{font-size:6.2vw;margin:20px 0}
 .action{min-height:49px;gap:8px;padding:0 14px}
 .copy .ctas{margin-top:24px}
 .clients{gap:15px}
+.clients strong{font-size:1rem}
+.clients .long{font-size:.9rem}
 .clients span{display:none}
 .copy .action small{display:none}
 .profileBox{padding:12px 14px}
@@ -251,6 +254,7 @@ h1{font-size:clamp(4rem,12.5vw,6.1rem);margin:14px 0 18px;line-height:1}
 .proof{max-width:630px}
 .clients{flex-direction:column;align-items:flex-end;gap:4px}
 .clients strong{font-size:.95rem}
+.clients .long{max-width:none;font-size:.95rem}
 .history,.caseGrid,.film .frame{grid-template-columns:1fr;gap:34px}
 .film .frame{gap:24px}
 .history{gap:42px}
@@ -294,7 +298,8 @@ h1{font-size:14.25vw;margin:12px 0 16px;line-height:1.01}
 .pinDot,.node{width:9px;height:9px}
 .pinDot{width:12px;height:12px;border-width:2px}
 .proof{flex-wrap:wrap;gap:22px}
-.clients{flex-direction:row;justify-content:space-between;align-items:center;gap:10px;width:100%}
+.clients{flex-flow:row wrap;justify-content:space-between;align-items:center;gap:10px;width:100%}
+.clients .long{flex-basis:100%;font-size:1rem}
 .clients strong{font-size:1rem}
 .section,footer{padding-top:55px}
 .section{padding-bottom:58px}
@@ -329,6 +334,13 @@ dialog{width:96vw;max-height:95svh}
 .caseBar>div{gap:4px}
 #casePos{font-size:.725rem}
 }
+.clients strong:not(.long),.clients span,.byline strong{white-space:nowrap}
+@media(min-width:801px) and (max-width:1300px){
+.proof{flex-wrap:wrap;gap:18px}
+.clients{width:100%;justify-content:space-between;gap:16px}
+.clients .long{max-width:none;white-space:nowrap}
+}
+@media(max-width:365px){.clients .long{font-size:.84rem;letter-spacing:-.04em}}
 @media(prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}
 }
@@ -429,7 +441,7 @@ button.openLidar:focus-visible{outline-offset:3px}
  </div>
  <div class="frame proof">
   <div class="byline"><img src="visuels/portrait-accueil.webp" alt="Ibrahim SOUMAHORO" width="52" height="52"><div><strong data-en="Over 8 years of experience">Plus de 8 ans d’expérience</strong><span data-en="France, Tunisia and Côte d’Ivoire">France, Tunisie et Côte d’Ivoire</span></div></div>
-  <div class="clients"><span data-en="Selected clients">Références</span><strong>Paris La Défense</strong><strong>IDEX</strong><strong>Niort Agglo</strong></div>
+  <div class="clients"><span data-en="Selected clients">Références</span><strong>Paris La Défense</strong><strong>IDEX</strong><strong>Niort Agglo</strong><strong class="long" data-en="French State property management agency">Agence de gestion de l’immobilier de l’État</strong></div>
  </div>
  </section>
  <section class="film" id="video"><div class="frame">
