@@ -1,6 +1,6 @@
-# Site personnel
+# Site personnel d'Ibrah Soumahoro
 
-Portfolio d'un ingénieur géomaticien topographe.
+Portfolio d'un ingénieur géomaticien topographe, prévu à l'adresse https://ibrahsoumahoro.com.
 
 Tout le site tient dans `index.html`, sans installation ni compilation : ouvrez le fichier dans un navigateur pour le voir.
 
