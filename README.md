@@ -8,7 +8,7 @@ Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.co
 - `demos.js` : démonstrations interactives, sur données fictives.
 - `fond.js` : contours des pays, simplifiés depuis Natural Earth (domaine public).
 - `polices/` : Manrope, Inter et DM Mono, avec leurs licences.
-- `video/` : présentation, avec voix en français et muette en anglais.
+- `video/` : présentation, avec voix et musique en français et muette en anglais.
 - `cv/` : CV en français et en anglais.
 - `visuels/` : captures anonymisées et schéma.
 - `portrait.jpg` : portrait.
