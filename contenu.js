@@ -38,7 +38,7 @@ const P=[
 "categories": [
 "topo"
 ],
-"year": "2026",
+"year": "2017",
 "tools": [
 "Google Sheets",
 "GNSS",
@@ -47,20 +47,20 @@ const P=[
 "fr": [
 "e-Cadastre en Côte d’Ivoire",
 "Côte d’Ivoire",
-"En cours",
+"Cabinet de géomètre-expert",
 "Suivre la matérialisation des bornes et préparer les enquêtes cadastrales dans neuf localités.",
-"Les équipes réparties entre neuf localités doivent partager l’avancement des travaux et pouvoir identifier chaque borne sans ambiguïté.",
-"J’ai créé un tableau commun de suivi des bornes et précisé les consignes de terrain. Avant implantation, les équipes vérifient que deux bornes à viser sont bien visibles l’une depuis l’autre. Une vue rapprochée et une vue d’ensemble documentent chaque point.",
-"Le tableau centralise les observations au fur et à mesure des saisies. Il sert à préparer le rapport d’avancement et à repérer les informations à compléter pendant la campagne."
+"Les équipes réparties entre neuf localités devaient partager l’avancement des travaux et pouvoir identifier chaque borne sans ambiguïté.",
+"En cabinet de géomètre-expert, j’ai créé un tableau commun de suivi des bornes et précisé les consignes de terrain. Avant implantation, les équipes vérifiaient que deux bornes à viser étaient bien visibles l’une depuis l’autre. Une vue rapprochée et une vue d’ensemble documentaient chaque point.",
+"Le tableau centralisait les observations au fur et à mesure des saisies. Il servait à préparer le rapport d’avancement et à repérer les informations à compléter pendant la campagne."
 ],
 "en": [
 "Digital cadastre in Côte d’Ivoire",
 "Côte d’Ivoire",
-"In progress",
+"Licensed land surveying practice",
 "Track survey markers and prepare cadastral fieldwork across nine towns.",
-"Teams in nine towns need to share their progress and identify each survey marker unambiguously.",
-"I built a shared register and documented field procedures. Teams check the line of sight between markers before setting them out. A close-up and a wider photograph document each position.",
-"The register consolidates field observations as teams submit them. It supports progress reporting and highlights missing information during the survey."
+"Teams in nine towns needed to share their progress and identify each survey marker unambiguously.",
+"Working for a licensed land surveying practice, I built a shared register and documented field procedures. Teams checked the line of sight between markers before setting them out. A close-up and a wider photograph documented each position.",
+"The register consolidated field observations as teams submitted them. It supported progress reporting and highlighted missing information during the survey."
 ]
 },
 {
