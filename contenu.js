@@ -146,21 +146,21 @@ const P=[
 ],
 "fr": [
 "Migration d’une géodatabase SIG",
-"France",
+"Niort Agglo, France",
 "Migration et audit",
 "Passer d’Oracle à PostgreSQL/PostGIS en préservant les relations, les droits et le versionnement.",
-"Une collectivité souhaitait transférer sa géodatabase d’entreprise tout en conservant les règles de gestion utilisées par les équipes SIG.",
+"Niort Agglo souhaitait transférer sa géodatabase d’entreprise tout en conservant les règles de gestion utilisées par les équipes SIG.",
 "J’ai recensé les dépendances, organisé la copie en trois vagues et comparé les objets source et cible après chaque transfert. Les contrôles portaient notamment sur les domaines, les relations, le versionnement et les droits.",
-"Un rapport de migration, des scripts et un dossier d’exploitation documentent les vérifications et les écarts. L’équipe de la collectivité a piloté la bascule des applications et assure le suivi des anomalies."
+"Un rapport de migration, des scripts et un dossier d’exploitation documentent les vérifications et les écarts. L’équipe de Niort Agglo a piloté la bascule des applications et assure le suivi des anomalies."
 ],
 "en": [
 "Enterprise geodatabase migration",
-"France",
+"Niort Agglo, France",
 "Migration and audit",
 "Migrate from Oracle to PostgreSQL/PostGIS while preserving relationships, permissions and versioning.",
-"A local authority needed to move its enterprise geodatabase and retain the data rules used by its GIS teams.",
+"Niort Agglo needed to move its enterprise geodatabase and retain the data rules used by its GIS teams.",
 "I inventoried dependencies, organised three migration waves and compared source and target objects after every transfer. I checked domains, relationships, versioning and privileges.",
-"The migration report, scripts and operations guide document checks and discrepancies. The client team managed the application cutover and handles remaining issues."
+"The migration report, scripts and operations guide document checks and discrepancies. The Niort Agglo team managed the application cutover and handles remaining issues."
 ]
 },
 {
