@@ -594,18 +594,18 @@ const P=[
 "Des plans AutoCAD au SIG",
 "France",
 "Intégration de données",
-"Contrôler des plans de patrimoine et convertir leurs dessins en objets géographiques.",
+"Traitement des données DAO : du contrôle des plans à leur intégration dans la base géographique.",
 "Des plans produits au fil des années doivent pouvoir être consultés ensemble dans un SIG.",
-"J’ai contrôlé la conformité des dessins AutoCAD, préparé leurs géométries pour l’intégration et chargé les objets dans la base géographique du patrimoine.",
+["Audit du dessin et de la conformité des plans AutoCAD du patrimoine RCF", "Intégration des plans AutoCAD, au format SIG, dans la base de données géographiques", "Production de cartes SIG à usage interne et externe"],
 "Une base cartographique commune et des cartes adaptées à la consultation interne et à la diffusion externe."
 ],
 "en": [
 "From AutoCAD plans to GIS",
 "France",
 "Data integration",
-"Check asset drawings and turn them into geographic features.",
+"CAD data processing: from checking the plans to loading them into the geodatabase.",
 "Plans drawn over many years needed to be consulted together in a GIS.",
-"I reviewed AutoCAD drawings for compliance, prepared the geometry and loaded the features into the asset database.",
+["Audit of the drawing quality and compliance of AutoCAD plans for the RCF assets", "Integration of the AutoCAD plans, in GIS format, into the geodatabase", "Production of GIS maps for internal and external use"],
 "A shared mapping database and maps for internal and external audiences."
 ]
 },
@@ -864,7 +864,7 @@ const tool=s=>s.includes(' / ')?s.split(' / ')[+en]:s;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const tx=p=>p[en?'en':'fr'];
 const found=(p,th,q)=>(!th||p.categories.includes(th))&&norm(q).split(/\s+/).filter(Boolean).every(w=>norm([...p.fr,...p.en,...p.tools,p.year].join(' ')).includes(w));
-const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le besoin','Mon intervention','Le résultat'];return L.map((l,i)=>`<h3>${l}</h3><p>${a[4+i]}</p>`).join('')+`<p class="tools">${p.tools.map(tool).join(', ')}</p>`};
+const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le besoin','Mon intervention','Le résultat'];return L.map((l,i)=>`<h3>${l}</h3>`+(Array.isArray(a[4+i])?`<ul>${a[4+i].map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${a[4+i]}</p>`)).join('')+`<p class="tools">${p.tools.map(tool).join(', ')}</p>`};
 const rows=A=>A.map(x=>`<li><span>${x[+en]}</span><div><b>${x[2+en]}</b>${x[4+en]}</div></li>`).join('');
 function words(){document.documentElement.lang=en?'en':'fr';document.title=en?'Ibrah Soumahoro, geomatics engineer':'Ibrah Soumahoro, géomaticien topographe';
 for(const n of document.querySelectorAll('[data-en]')){n.dataset.fr??=n.textContent;n.textContent=en?n.dataset.en:n.dataset.fr}
