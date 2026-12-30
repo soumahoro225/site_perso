@@ -291,7 +291,7 @@ const P=[
 "id": "valenciennes",
 "kf": [["27", "27", "bureaux de vote contrôlés", "polling stations checked"]],
 "img": ["bureaux-de-vote", "bureaux-de-vote", "Recherche d’une adresse. Capture de l’application, adresses masquées.", "Address search. Application screenshot, addresses masked.", 880, 1660],
-"client": ["Ville de Valenciennes", "City of Valenciennes"],
+"client": ["Agglomération de Valenciennes", "Greater Valenciennes authority"],
 "categories": [
 "web",
 "data"
@@ -310,7 +310,7 @@ const P=[
 "Application cartographique",
 "Relier une adresse au bon bureau de vote, puis afficher la destination sur la carte.",
 "Un habitant saisit son adresse pour connaître le lieu où il doit se rendre. La carte doit donc afficher le bureau attribué à cette adresse.",
-"Pour la ville de Valenciennes, j’ai géocodé les adresses et contrôlé les correspondances rue par rue sur 27 bureaux. J’ai signalé les voies absentes, les variantes de noms et les affectations ambiguës.",
+"Pour l’agglomération de Valenciennes, j’ai géocodé les adresses et contrôlé les correspondances rue par rue sur 27 bureaux. J’ai signalé les voies absentes, les variantes de noms et les affectations ambiguës.",
 "Une application de recherche cartographique et un relevé des incohérences à vérifier avec la ville avant la mise à jour des adresses."
 ],
 "en": [
@@ -319,7 +319,7 @@ const P=[
 "Mapping application",
 "Match a home address to the correct polling station and map the destination.",
 "Residents enter their home address to find where to vote. The map needs to show their assigned polling station.",
-"For the city of Valenciennes, I geocoded addresses and checked street assignments across 27 polling stations. I flagged missing roads, alternative street names and ambiguous assignments.",
+"For the Greater Valenciennes authority, I geocoded addresses and checked street assignments across 27 polling stations. I flagged missing roads, alternative street names and ambiguous assignments.",
 "A map search application and a record of discrepancies for the city to review before updating the address register."
 ]
 },
