@@ -77,8 +77,8 @@ const P=[
 },
 {
 "id": "terrains-solaires",
-"client": ["Agence de gestion de l’immobilier de l’État français (AGILE)", "French State property management agency (AGILE)"],
-"role": ["Ingénieur géomaticien et topographe, AGILE", "Geomatics and surveying engineer, AGILE"],
+"client": ["AGILE, Agence de gestion de l’immobilier de l’État français", "AGILE, the French State’s property management agency"],
+"role": ["Ingénieur géomaticien et topographe, AGILE, Agence de gestion de l’immobilier de l’État français", "Geomatics and surveying engineer, AGILE, the French State’s property management agency"],
 "categories": [
 "energy",
 "web"
@@ -489,7 +489,7 @@ const P=[
 },
 {
 "id": "reseaux-enterres",
-"role": ["Ingénieur stagiaire puis chargé d’études SIG, Groupe NAT", "Engineering intern, then GIS analyst, Groupe NAT"],
+"role": ["Ingénieur stagiaire puis chargé d’études SIG, Bureau d’études techniques Groupe NAT", "Engineering intern, then GIS analyst, Groupe NAT, technical design office"],
 "categories": [
 "net",
 "topo"
@@ -522,7 +522,7 @@ const P=[
 },
 {
 "id": "feux-tricolores",
-"role": ["Ingénieur stagiaire, Groupe NAT", "Engineering intern, Groupe NAT"],
+"role": ["Ingénieur stagiaire, Bureau d’études techniques Groupe NAT", "Engineering intern, Groupe NAT, technical design office"],
 "categories": [
 "net",
 "topo",
@@ -617,7 +617,7 @@ const P=[
 },
 {
 "id": "leves-tunis",
-"role": ["Stagiaire en topographie, CET", "Surveying intern, CET"],
+"role": ["Stagiaire en topographie, CET, Cabinet d’études topographiques", "Surveying intern, CET, topographic survey firm"],
 "categories": [
 "topo"
 ],
@@ -834,8 +834,8 @@ const P=[
 // Les six réalisations mises en avant après l'accueil : fiche, nom, accroche, résultat (français, anglais).
 const M=[["observatoire-foncier", "Paris La Défense", "Paris La Défense", "Mise en place de l’observatoire foncier", "Setting up the land and property observatory", "Une carte web et une application ArcGIS Experience Builder pour passer du quartier à la fiche d’une parcelle.", "A web map and an ArcGIS Experience Builder application, from neighbourhood view to individual plot record."], ["migration-geodatabase", "Niort", "Niort", "Migration Oracle vers PostgreSQL/PostGIS", "Oracle to PostgreSQL/PostGIS migration", "Pour Niort Agglo, une copie en trois vagues, avec comparaison des objets après chaque transfert.", "For Niort Agglo, three migration waves, with objects compared after every transfer."], ["potentiel-communes", "IDEX", "IDEX", "Application d’analyse du potentiel énergétique", "Energy potential analysis application", "Une application déployée dans ArcGIS Enterprise, avec cartes, tableaux, graphiques et export PDF.", "An application deployed in ArcGIS Enterprise, with maps, tables, charts and PDF export."], ["ztn-reseaux", "ZTN Réseaux", "ZTN Réseaux", "Automatisation des traitements LiDAR", "Automated LiDAR processing", "Pour Idex Énergies, une extension ArcGIS Pro qui calcule l’altitude du terrain le long des réseaux enterrés.", "For Idex Énergies, an ArcGIS Pro extension that computes ground elevation along underground utilities."], ["clonage", "Smart Clone", "Smart Clone", "Automatisation ArcGIS Enterprise", "ArcGIS Enterprise automation", "Un script qui transfère un dossier d’applications entre deux portails et signale ce qui reste à relier.", "A script that transfers a folder of applications between two portals and reports what is still only referenced."], ["terrains-solaires", "AGILE", "AGILE", "Du foncier public au solaire", "Public land for solar power", "Une sélection hiérarchisée de terrains publics et une plateforme cartographique pour les consulter.", "A ranked shortlist of public land and a web map to review it."]];
 const S=[["Topographie et cadastre", "Surveying and cadastre", "Levés, calculs de coordonnées, plans et pièces foncières, contrôles de terrain et règles de saisie. GNSS, station totale, AutoCAD, Covadis.", "Surveys, coordinate calculations, plans and property records, field checks and data entry rules. GNSS, total station, AutoCAD, Covadis."], ["SIG et cartographie web", "GIS and web mapping", "Applications qui relient les objets d’une carte aux dossiers qui les décrivent. ArcGIS Enterprise, Experience Builder, QGIS, Leaflet.", "Applications that link map features to their records. ArcGIS Enterprise, Experience Builder, QGIS, Leaflet."], ["Bases de données spatiales", "Spatial databases", "Migration de géodatabases, de l’inventaire des dépendances aux contrôles après transfert. PostgreSQL, PostGIS, Oracle Spatial, SQL.", "Geodatabase migration, from dependency inventory to post-transfer checks. PostgreSQL, PostGIS, Oracle Spatial, SQL."], ["Automatisation et imagerie", "Automation and imagery", "Scripts et extensions pour les opérations répétitives, apprentissage profond sur images aériennes. Python, ArcPy, FME, PyTorch, LiDAR.", "Scripts and extensions for repetitive work, deep learning on aerial imagery. Python, ArcPy, FME, PyTorch, LiDAR."]];
-const X=[["Depuis 2024", "Since 2024", "Consultant SIG senior et référent technique", "Senior GIS consultant and technical lead", "Cabinet de conseil et d’ingénierie OMÉA, Boulogne-Billancourt, France", "OMÉA, consulting and engineering firm, Boulogne-Billancourt, France"], ["2023", "2023", "Ingénieur géomaticien et topographe", "Geomatics and surveying engineer", "AGILE, Paris, France", "AGILE, Paris, France"], ["2021 – 2022", "2021 – 2022", "Ingénieur stagiaire puis chargé d’études SIG en alternance", "Engineering intern, then work-study GIS analyst", "Groupe NAT, Les Ulis, France", "Groupe NAT, Les Ulis, France"], ["2020", "2020", "Stage en topographie", "Surveying internship", "CET, Tunis, Tunisie", "CET, Tunis, Tunisia"], ["2015 – 2018", "2015 – 2018", "Géomaticien et topographe", "GIS and surveying technician", "Cabinet SOLAM, Abidjan, Côte d’Ivoire", "SOLAM, Abidjan, Côte d’Ivoire"]];
-const D=[["2021 – 2022", "2021 – 2022", "Mastère spécialisé SILAT, en alternance au Groupe NAT", "Advanced Master’s degree in GIS (SILAT), work-study at Groupe NAT", "AgroParisTech, Paris-Saclay, France", "AgroParisTech, Paris-Saclay, France"], ["2018 – 2021", "2018 – 2021", "Diplôme d’ingénieur en géomatique et topographie", "Engineering degree in geomatics and surveying", "ESAT, Tunis, Tunisie", "ESAT, Tunis, Tunisia"], ["2013 – 2014", "2013 – 2014", "Licence de géographie", "Bachelor’s degree in geography", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire"]];
+const X=[["Depuis 2024", "Since 2024", "Consultant SIG senior et référent technique", "Senior GIS consultant and technical lead", "Cabinet de conseil et d’ingénierie OMÉA, Boulogne-Billancourt, France", "OMÉA, consulting and engineering firm, Boulogne-Billancourt, France"], ["2023", "2023", "Ingénieur géomaticien et topographe", "Geomatics and surveying engineer", "AGILE, Agence de gestion de l’immobilier de l’État français, Paris, France", "AGILE, the French State’s property management agency, Paris, France"], ["2021 – 2022", "2021 – 2022", "Ingénieur stagiaire puis chargé d’études SIG en alternance", "Engineering intern, then work-study GIS analyst", "Bureau d’études techniques Groupe NAT, Les Ulis, France", "Groupe NAT, technical design office, Les Ulis, France"], ["2020", "2020", "Stage en topographie", "Surveying internship", "CET, Cabinet d’études topographiques, Tunis, Tunisie", "CET, topographic survey firm, Tunis, Tunisia"], ["2015 – 2018", "2015 – 2018", "Géomaticien et topographe", "GIS and surveying technician", "Cabinet SOLAM, Abidjan, Côte d’Ivoire", "SOLAM, Abidjan, Côte d’Ivoire"]];
+const D=[["2021 – 2022", "2021 – 2022", "Mastère spécialisé SILAT, en alternance au bureau d’études techniques Groupe NAT", "Advanced Master’s degree in GIS (SILAT), work-study at Groupe NAT, technical design office", "AgroParisTech, Paris-Saclay, France", "AgroParisTech, Paris-Saclay, France"], ["2018 – 2021", "2018 – 2021", "Diplôme d’ingénieur en géomatique et topographie", "Engineering degree in geomatics and surveying", "ESAT, Tunis, Tunisie", "ESAT, Tunis, Tunisia"], ["2013 – 2014", "2013 – 2014", "Licence de géographie", "Bachelor’s degree in geography", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire"]];
 const TH=[["","Tous","All"],["web","Web SIG","Web GIS"],["topo","Topographie","Surveying"],["data","Données et IA","Data and AI"],["energy","Énergie","Energy"],["net","Réseaux","Utilities"]];
 const $=i=>document.getElementById(i);
 let en=new URLSearchParams(location.search).get('lang')==='en';
