@@ -445,7 +445,7 @@ button.openLidar:focus-visible{outline-offset:3px}
  </div>
  </section>
  <section class="film" id="video"><div class="frame">
-  <div><div class="kicker" data-en="Video">Vidéo</div><h2 data-en="My career in 30 seconds.">Mon parcours en 30 secondes.</h2><p data-en="From my first surveys in Abidjan to GIS applications in France. No sound.">De mes premiers levés à Abidjan aux applications SIG en France. Sans son.</p></div>
+  <div><div class="kicker" data-en="Video">Vidéo</div><h2 data-en="My career in 30 seconds.">Mon parcours en 35 secondes.</h2><p data-en="From my first surveys in Abidjan to GIS applications in France. No sound.">De mes premiers levés à Abidjan aux applications SIG en France, avec ma voix. Activez le son.</p></div>
   <div class="fv"></div>
  </div></section>
  <section id="missions" class="section light">
@@ -740,8 +740,8 @@ $('#copyMail').onclick=async()=>{
 };
 function film(){
  const l=en?'en':'fr';
- $('.fv').innerHTML='<video src="video/presentation-'+l+'.mp4" poster="video/presentation-'+l+'.webp" width="1920" height="1080" preload="none" muted playsinline aria-label="'+t('Vidéo de présentation d’Ibrahim SOUMAHORO','Video introduction to Ibrahim SOUMAHORO')+'"></video><button type="button" class="action yellow">'+ico('play')+'<span>'+t('Voir la vidéo','Watch the video')+'</span></button>';
- const v=$('.fv video'),b=$('.fv button');v.onplay=()=>{b.hidden=true};b.onclick=()=>{v.controls=true;v.play();v.focus({preventScroll:true})};
+ $('.fv').innerHTML='<video src="video/presentation-'+(en?'en':'fr-voix')+'.mp4" poster="video/presentation-'+l+'.webp" width="1920" height="1080" preload="none" '+(en?'muted ':'')+'playsinline aria-label="'+t('Vidéo de présentation d’Ibrahim SOUMAHORO','Video introduction to Ibrahim SOUMAHORO')+'"></video><button type="button" class="action yellow">'+ico('play')+'<span>'+t('Voir la vidéo','Watch the video')+'</span></button>';
+ const v=$('.fv video'),b=$('.fv button');v.onplay=()=>{b.hidden=true};b.onclick=()=>{v.controls=true;v.muted=en;v.volume=1;v.play();v.focus({preventScroll:true})};
 }
 function translate(){
  document.documentElement.lang=en?'en':'fr';document.title='Ibrahim SOUMAHORO · '+t('Consultant SIG senior et ingénieur géomaticien','Senior GIS consultant and geomatics engineer');
