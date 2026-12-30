@@ -483,36 +483,8 @@ const P=[
 ]
 },
 {
-"id": "calepinage",
-"categories": [
-"energy"
-],
-"year": "",
-"tools": [
-"SIG / GIS",
-"Données parcellaires / Parcel data"
-],
-"fr": [
-"Calepinage photovoltaïque",
-"France",
-"Application métier",
-"Étudier la disposition des panneaux solaires dans l’emprise d’un site.",
-"Une fois le site repéré, quelle partie du terrain permet d’envisager une implantation ?",
-"J’ai développé des outils SIG reliant l’analyse de la parcelle au dessin d’une première disposition des panneaux. La géométrie du site guide l’étude de la surface utilisable.",
-"L’application fournit un support cartographique pour discuter de l’implantation en phase d’étude, avant le dimensionnement technique."
-],
-"en": [
-"Photovoltaic layouts",
-"France",
-"Planning application",
-"Explore panel layouts within a candidate site boundary.",
-"Once a site is shortlisted, which part of it can accommodate solar panels?",
-"I developed GIS tools connecting plot analysis to preliminary solar layouts. Site geometry informs the assessment of usable space.",
-"The application supports early layout discussions before detailed engineering design."
-]
-},
-{
 "id": "geomarketing",
+"client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
 "categories": [
 "web",
 "data"
@@ -523,8 +495,8 @@ const P=[
 "Cartographie / Mapping"
 ],
 "fr": [
-"Géomarketing et prospection",
-"France",
+"Géomarketing et prospection foncière",
+"Boulogne-Billancourt, France",
 "Analyse territoriale",
 "Qualifier des opportunités locales et cibler les secteurs à prospecter.",
 "Les équipes commerciales doivent savoir quels secteurs étudier en priorité et quels éléments justifient ce choix.",
@@ -532,8 +504,8 @@ const P=[
 "Des cartes et des indicateurs pour passer d’une première lecture du territoire à une liste de secteurs à approfondir."
 ],
 "en": [
-"Location analysis for prospecting",
-"France",
+"Location analysis and land prospecting",
+"Boulogne-Billancourt, France",
 "Spatial analysis",
 "Assess local opportunities and prioritise areas for further research.",
 "Sales teams need to understand which locations to investigate first and why.",
