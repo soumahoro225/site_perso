@@ -376,23 +376,24 @@ button.openLidar:focus-visible{outline-offset:3px}
 }
 
 .byline strong{white-space:nowrap}
-.clients{display:grid;grid-template-columns:repeat(4,auto);gap:10px clamp(24px,2.3vw,44px)}
-.clients span{grid-column:1/-1;font:400 .81rem var(--mono);color:#9bb7c1;text-transform:uppercase;letter-spacing:.11em}
-.clients strong{font:700 clamp(1rem,1.1vw,1.15rem)/1.3 var(--head);letter-spacing:-.035em;color:#e4edef;white-space:nowrap}
-.clients .last{grid-column:3}
-@media(max-width:1380px){
+.clients{display:grid;gap:14px;margin:0}
+.clients>div{display:grid;grid-template-columns:118px auto;align-items:baseline}
+.clients dt{font:400 .81rem var(--mono);color:#9bb7c1;text-transform:uppercase;letter-spacing:.11em}
+.clients dd{margin:0;display:flex;flex-wrap:wrap;gap:6px 28px}
+.clients strong{font:700 clamp(1rem,1.1vw,1.15rem)/1.35 var(--head);letter-spacing:-.035em;color:#fff;white-space:nowrap}
+.clients .emp dd{display:grid;grid-template-columns:repeat(2,auto);justify-content:start}
+.clients .emp strong{font-size:1rem;color:#b9cdd4}
+@media(max-width:1240px){
 .proof{flex-direction:column;align-items:flex-start;gap:20px}
 }
-@media(max-width:1060px){
-.clients{grid-template-columns:repeat(2,auto)}
-.clients .long{order:1}
-.clients .last{grid-column:auto}
+@media(max-width:860px){
+.clients>div{grid-template-columns:1fr;gap:6px}
+.clients dd{gap:4px 22px}
 }
-@media(max-width:800px){
-.clients{display:flex;flex-wrap:wrap;gap:8px 24px}
-.clients span{flex-basis:100%}
+@media(max-width:740px){
+.clients .emp dd{grid-template-columns:1fr}
 }
-@media(max-width:365px){.clients strong{font-size:.9rem;letter-spacing:-.045em}}
+@media(max-width:365px){.clients strong,.clients .emp strong{font-size:.9rem;letter-spacing:-.045em}}
 </style>
 </head>
 <body>
@@ -443,7 +444,7 @@ button.openLidar:focus-visible{outline-offset:3px}
  </div>
  <div class="frame proof">
   <div class="byline"><img src="visuels/portrait-accueil.webp" alt="Ibrahim SOUMAHORO" width="52" height="52"><div><strong data-en="Over 8 years of experience">Plus de 8 ans d’expérience</strong><span data-en="France, Tunisia and Côte d’Ivoire">France, Tunisie et Côte d’Ivoire</span></div></div>
-  <div class="clients"><span data-en="Clients and employers">Références</span><strong>Paris La Défense</strong><strong>IDEX</strong><strong data-en="Greater Valenciennes authority" class="long">Agglomération de Valenciennes</strong><strong data-en="French State property management agency" class="long">Agence de gestion de l’immobilier de l’État</strong><strong>Niort Agglo</strong><strong>Tenergie</strong><strong data-en="Groupe NAT, technical design office" class="long">Bureau d’études techniques Groupe NAT</strong><strong data-en="OMÉA, engineering and consulting firm" class="long">Cabinet d’ingénierie et de conseils OMÉA</strong><strong data-en="SOLAM, licensed land surveying firm" class="long last">Cabinet de géomètre expert SOLAM</strong></div>
+  <dl class="clients"><div><dt data-en="Clients">Clients</dt><dd><strong>Paris La Défense</strong><strong>IDEX</strong><strong>Niort Agglo</strong><strong data-en="Greater Valenciennes authority">Agglomération de Valenciennes</strong><strong>Tenergie</strong></dd></div><div class="emp"><dt data-en="Employers">Employeurs</dt><dd><strong data-en="OMÉA, engineering and consulting firm">Cabinet d’ingénierie et de conseils OMÉA</strong><strong data-en="French State property management agency">Agence de gestion de l’immobilier de l’État</strong><strong data-en="Groupe NAT, technical design office">Bureau d’études techniques Groupe NAT</strong><strong data-en="SOLAM, licensed land surveying firm">Cabinet de géomètre expert SOLAM</strong></dd></div></dl>
  </div>
  </section>
  <section class="film" id="video"><div class="frame">
