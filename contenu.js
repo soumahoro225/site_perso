@@ -77,6 +77,8 @@ const P=[
 },
 {
 "id": "terrains-solaires",
+"img": ["plateforme-solaire-fr", "plateforme-solaire-en", "Plateforme des parcelles retenues. Reconstitution, données fictives.", "Web map of the shortlisted parcels. Recreated view, fictional data.", 1920, 1000],
+"img2": ["collecte-solaire-fr", "collecte-solaire-en", "Les cinq sources collectées. Couches dessinées à titre d’illustration.", "The five data sources collected. Layers drawn for illustration.", 1920, 1000],
 "client": ["AGILE, Agence de gestion de l’immobilier de l’État français", "AGILE, the French State’s property management agency"],
 "role": ["Responsable SIG, AGILE, Agence de gestion de l’immobilier de l’État français", "GIS Manager, AGILE, the French State’s property management agency"],
 "categories": [
