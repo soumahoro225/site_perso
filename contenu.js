@@ -7,7 +7,7 @@ const P=[
 "img2": ["observatoire-2","observatoire-2","Évolution des valeurs foncières depuis 2010. Capture de l’application, noms des communes masqués.","Property values since 2010. Application screenshot, municipality names masked.",1431,941],
 "img3": ["observatoire-fr","observatoire-en","Des sources foncières à l’application SIG.","From property data sources to the GIS application.",1520,2260],
 "client": ["Paris La Défense", "Paris La Défense"],
-"role": ["Consultant SIG senior et référent technique, Cabinet de conseil et d’ingénierie OMÉA", "Senior GIS consultant and technical lead, OMÉA, consulting and engineering firm"],
+"role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
 "categories": [
 "web",
 "data"
@@ -42,7 +42,7 @@ const P=[
 {
 "id": "ztn-reseaux",
 "client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
-"role": ["Consultant SIG senior et référent technique, Cabinet de conseil et d’ingénierie OMÉA", "Senior GIS consultant and technical lead, OMÉA, consulting and engineering firm"],
+"role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
 "categories": [
 "data",
 "net",
@@ -116,7 +116,7 @@ const P=[
 "kf": [["3 104", "3,104", "objets de données", "data objects"], ["44", "44", "schémas", "schemas"], ["9 551", "9,551", "droits effectifs", "effective privileges"]],
 "img": ["migration-fr", "migration-en", "Schéma de la migration.", "Migration diagram.", 1920, 856],
 "client": ["Niort Agglo", "Niort Agglo"],
-"role": ["Consultant SIG senior et référent technique, Cabinet de conseil et d’ingénierie OMÉA", "Senior GIS consultant and technical lead, OMÉA, consulting and engineering firm"],
+"role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
 "categories": [
 "data"
 ],
@@ -152,7 +152,7 @@ const P=[
 "kf": [["3 755", "3,755", "communes comparées", "municipalities compared"], ["6 402", "6,402", "friches recensées", "brownfield sites listed"], ["17 282", "17,282", "parkings de plus de 500 m²", "car parks over 500 m²"]],
 "img": ["etude-communale", "etude-communale", "Étude communale. Capture de l’application, éléments confidentiels masqués.", "Municipal study. Application screenshot, confidential items masked.", 1910, 865],
 "client": ["Idex Énergies, Boulogne-Billancourt", "Idex Énergies, Boulogne-Billancourt"],
-"role": ["Consultant SIG senior et référent technique, Cabinet de conseil et d’ingénierie OMÉA", "Senior GIS consultant and technical lead, OMÉA, consulting and engineering firm"],
+"role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
 "categories": [
 "energy",
 "web",
@@ -188,7 +188,7 @@ const P=[
 },
 {
 "id": "toitures",
-"role": ["Consultant SIG senior et référent technique, Cabinet de conseil et d’ingénierie OMÉA", "Senior GIS consultant and technical lead, OMÉA, consulting and engineering firm"],
+"role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
 "categories": [
 "data",
 "energy"
@@ -357,7 +357,7 @@ const P=[
 },
 {
 "id": "extraction-parcelles",
-"role": ["Consultant SIG senior et référent technique, Cabinet de conseil et d’ingénierie OMÉA", "Senior GIS consultant and technical lead, OMÉA, consulting and engineering firm"],
+"role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
 "categories": [
 "data",
 "topo",
@@ -427,7 +427,7 @@ const P=[
 {
 "id": "eau",
 "client": ["Niort Agglo", "Niort Agglo"],
-"role": ["Consultant SIG senior et référent technique, Cabinet de conseil et d’ingénierie OMÉA", "Senior GIS consultant and technical lead, OMÉA, consulting and engineering firm"],
+"role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
 "categories": [
 "net",
 "data"
@@ -835,7 +835,7 @@ const P=[
 ];
 // Les six réalisations mises en avant après l'accueil : fiche, nom, accroche, résultat (français, anglais).
 const S=[["Topographie et cadastre", "Surveying and cadastre", "Levés, calculs de coordonnées, plans et pièces foncières, contrôles de terrain et règles de saisie. GNSS, station totale, AutoCAD, Covadis.", "Surveys, coordinate calculations, plans and property records, field checks and data entry rules. GNSS, total station, AutoCAD, Covadis."], ["SIG et cartographie web", "GIS and web mapping", "Applications qui relient les objets d’une carte aux dossiers qui les décrivent. ArcGIS Enterprise, Experience Builder, QGIS, Leaflet.", "Applications that link map features to their records. ArcGIS Enterprise, Experience Builder, QGIS, Leaflet."], ["Bases de données spatiales", "Spatial databases", "Migration de géodatabases, de l’inventaire des dépendances aux contrôles après transfert. PostgreSQL, PostGIS, Oracle Spatial, SQL.", "Geodatabase migration, from dependency inventory to post-transfer checks. PostgreSQL, PostGIS, Oracle Spatial, SQL."], ["Automatisation et imagerie", "Automation and imagery", "Scripts et extensions pour les opérations répétitives, apprentissage profond sur images aériennes. Python, ArcPy, FME, PyTorch, LiDAR.", "Scripts and extensions for repetitive work, deep learning on aerial imagery. Python, ArcPy, FME, PyTorch, LiDAR."]];
-const X=[["Depuis 2024", "Since 2024", "Consultant SIG senior et référent technique", "Senior GIS consultant and technical lead", "Cabinet de conseil et d’ingénierie OMÉA, Boulogne-Billancourt, France", "OMÉA, consulting and engineering firm, Boulogne-Billancourt, France"], ["2023", "2023", "Responsable SIG", "GIS Manager", "AGILE, Agence de gestion de l’immobilier de l’État français, Paris, France", "AGILE, the French State’s property management agency, Paris, France"], ["2021 – 2022", "2021 – 2022", "Ingénieur stagiaire puis chargé d’études SIG en alternance", "Engineering intern, then work-study GIS analyst", "Bureau d’études techniques Groupe NAT, Les Ulis, France", "Groupe NAT, technical design office, Les Ulis, France"], ["2020", "2020", "Stage en topographie", "Surveying internship", "CET, Cabinet d’études topographiques, Tunis, Tunisie", "CET, topographic survey firm, Tunis, Tunisia"], ["2015 – 2018", "2015 – 2018", "Géomaticien et topographe", "GIS and surveying technician", "Cabinet de géomètre expert SOLAM, Abidjan, Côte d’Ivoire", "SOLAM, licensed land surveying firm, Abidjan, Côte d’Ivoire"]];
+const X=[["Depuis 2024", "Since 2024", "Consultant SIG senior et référent technique", "Senior GIS consultant and technical lead", "Cabinet d’ingénierie et de conseils OMÉA, Boulogne-Billancourt, France", "OMÉA, engineering and consulting firm, Boulogne-Billancourt, France"], ["2023", "2023", "Responsable SIG", "GIS Manager", "AGILE, Agence de gestion de l’immobilier de l’État français, Paris, France", "AGILE, the French State’s property management agency, Paris, France"], ["2021 – 2022", "2021 – 2022", "Ingénieur stagiaire puis chargé d’études SIG en alternance", "Engineering intern, then work-study GIS analyst", "Bureau d’études techniques Groupe NAT, Les Ulis, France", "Groupe NAT, technical design office, Les Ulis, France"], ["2020", "2020", "Stage en topographie", "Surveying internship", "CET, Cabinet d’études topographiques, Tunis, Tunisie", "CET, topographic survey firm, Tunis, Tunisia"], ["2015 – 2018", "2015 – 2018", "Géomaticien et topographe", "GIS and surveying technician", "Cabinet de géomètre expert SOLAM, Abidjan, Côte d’Ivoire", "SOLAM, licensed land surveying firm, Abidjan, Côte d’Ivoire"]];
 const D=[["2021 – 2022", "2021 – 2022", "Mastère spécialisé SILAT, en alternance au bureau d’études techniques Groupe NAT", "Advanced Master’s degree in GIS (SILAT), work-study at Groupe NAT, technical design office", "AgroParisTech, Paris-Saclay, France", "AgroParisTech, Paris-Saclay, France"], ["2018 – 2021", "2018 – 2021", "Diplôme d’ingénieur en géomatique et topographie", "Engineering degree in geomatics and surveying", "ESAT, Tunis, Tunisie", "ESAT, Tunis, Tunisia"], ["2013 – 2014", "2013 – 2014", "Licence de géographie", "Bachelor’s degree in geography", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire", "Université Félix Houphouët-Boigny, Abidjan, Côte d’Ivoire"]];
 const TH=[["","Tous","All"],["web","Web SIG","Web GIS"],["topo","Topographie","Surveying"],["data","Données et IA","Data and AI"],["energy","Énergie","Energy"],["net","Réseaux","Utilities"]];
 const $=i=>document.getElementById(i);
