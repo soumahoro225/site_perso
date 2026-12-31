@@ -4,7 +4,7 @@ const Mouvement=(()=>{
 const calme=matchMedia('(prefers-reduced-motion: reduce)');
 const borne=(x,a,b)=>Math.max(a,Math.min(b,x));
 
-/* 1. Un faisceau lumineux révèle les courbes de niveau, puis le relief. */
+/* 1. Un faisceau lumineux révèle la carte à plat, puis le terrain prend du volume. */
 const traces=new Image;traces.src='visuels/courbes-relief.webp';
 function scan(stage,fin){
  const img=stage.querySelector('img');
@@ -24,25 +24,35 @@ function scan(stage,fin){
   const toile=()=>{const c=document.createElement('canvas');c.width=W*k;c.height=H*k;return c};
   const nette=toile(),jour=toile();nette.getContext('2d').drawImage(traces,0,0,nette.width,nette.height);
   jour.getContext('2d').drawImage(img,0,0,jour.width,jour.height);
-  const voile=toile(),vg=voile.getContext('2d');
-  cv=toile();cv.className='nuage';stage.append(cv);img.style.opacity=1;
-  const g=cv.getContext('2d'),duree=W<520?4300:4900,u=borne(W/760,.62,1.1),L=cv.width,T=cv.height;let avant=0,ecoule=0;
+  cv=toile();cv.className='nuage';stage.append(cv);
+  const g=cv.getContext('2d'),duree=W<520?5200:5900,u=borne(W/760,.62,1.1),L=cv.width,T=cv.height;let avant=0,ecoule=0;
+  // chaque colonne du relief passe de la carte à plat au terrain en volume
+  const ligne=(P,x)=>{let n=1;while(n<P.length-1&&x>P[n][0])n++;const[a,b]=P[n-1],[c,d]=P[n];return b+(d-b)*borne((x-a)/(c-a),0,1)};
+  const AV=[[22,597],[770,862],[1280,460]].map(([a,b])=>[a/1300,b/946]),AR=[[22,597],[540,402],[1280,460]].map(([a,b])=>[a/1300,b/946]);
+  const n=Math.ceil(L/(W<520?3:4)),lc=L/n,cols=[];
+  {const o=document.createElement('canvas');o.width=n;o.height=T/3|0;const c=o.getContext('2d',{willReadFrequently:true});c.drawImage(img,0,0,n,o.height);let px;try{px=c.getImageData(0,0,n,o.height).data}catch{return clore(true)}
+   for(let x=0;x<n;x++){const X=(x+.5)/n,av=ligne(AV,X)*T;let y=0;while(y<o.height&&px[(y*n+x)*4+3]<110)y++;const ci=Math.min(y/o.height*T,av-2);cols.push([X,ci,av,Math.max(ligne(AR,X)*T,ci)])}}
   const image=now=>{
    if(mort)return;
    ecoule+=Math.min(50,now-(avant||now));avant=now;
-   const f=ecoule/duree,front=-.1+f*1.75,fx=front*L,sx=Math.min(fx,L*1.4);
-   img.style.maskImage=img.style.webkitMaskImage='linear-gradient(90deg,#000 '+(front-.62)*100+'%,transparent '+(front-.1)*100+'%)';
-   g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.clearRect(0,0,L,T);
-   // courbes déjà éclairées
-   vg.globalCompositeOperation='source-over';vg.clearRect(0,0,L,T);vg.drawImage(nette,0,0);
-   vg.globalCompositeOperation='destination-in';const m=vg.createLinearGradient(fx-L,0,fx,0);m.addColorStop(0,'rgba(0,0,0,0)');m.addColorStop(.28,'rgba(0,0,0,0)');m.addColorStop(.62,'rgba(0,0,0,.8)');m.addColorStop(.995,'#000');m.addColorStop(1,'rgba(0,0,0,0)');vg.fillStyle=m;vg.fillRect(0,0,L,T);
-   g.drawImage(voile,0,0);
+   const f=ecoule/duree,front=-.1+f*1.92,sx=front*L;
+   g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='source-over';g.clearRect(0,0,L,T);
+      for(let i=0;i<n;i++){
+    const[X,ci,av,ar]=cols[i];if(X>front+.14)break;if(X<.012||X>.99)continue;
+    const d=front-X,q0=borne((d-.2)/.56,0,1),q=q0*q0*(3-2*q0),haut=ar+(ci-ar)*q+(q>0&&q<1?Math.sin(q*9+X*14)*T*.006*(1-q):0);
+    if(d<0)continue;const x=i*lc,l=lc+.6;
+    g.globalAlpha=.62*(1-q);g.fillStyle='#10505a';g.fillRect(x,haut,l,av-haut);
+    if(q>0){g.globalAlpha=q;g.drawImage(jour,x,ci,lc,av-ci,x,haut,l,av-haut);g.drawImage(jour,x,av,lc,T-av,x,av,l,T-av)}
+    g.globalAlpha=borne(1.5-q*1.5,0,1);if(q<1)g.drawImage(nette,x,ci,lc,av-ci,x,haut,l,av-haut);
+   }
+   g.globalAlpha=1;
    if(front<1.04){
     const vif=borne((1.04-front)/.16,0,1)*borne((front+.1)/.08,0,1);
     const ay=(H*.045+Math.sin(ecoule/260)*2)*k,ax=sx,bas=T*.94,large=L*.135;
     // le relief en pleine lumière, dans le cône
     g.save();g.beginPath();g.moveTo(ax,ay+6*k);g.lineTo(ax+large,bas);g.ellipse(ax,bas,large,T*.035,0,0,Math.PI);g.closePath();g.clip();
-    g.globalAlpha=.95*vif;g.drawImage(jour,0,0);g.globalCompositeOperation='lighter';g.globalAlpha=.9*vif;g.drawImage(nette,0,0);
+    for(let i=Math.max(0,Math.floor((ax-large)/lc));i<Math.min(n,(ax+large)/lc);i++){const[X,ci,av,ar]=cols[i];if(X<.012||X>.99)continue;const x=i*lc,l=lc+.6;g.globalAlpha=.8*vif;g.drawImage(jour,x,ci,lc,av-ci,x,ar,l,av-ar);g.globalCompositeOperation='lighter';g.globalAlpha=vif;g.drawImage(nette,x,ci,lc,av-ci,x,ar,l,av-ar);g.globalCompositeOperation='source-over'}
+    g.globalCompositeOperation='lighter';
     const c=g.createLinearGradient(0,ay,0,bas);c.addColorStop(0,'rgba(255,240,190,.8)');c.addColorStop(.25,'rgba(255,232,165,.3)');c.addColorStop(.7,'rgba(255,226,150,.12)');c.addColorStop(1,'rgba(255,226,150,0)');g.globalAlpha=vif;g.fillStyle=c;g.fillRect(ax-large,ay,2*large,T);
     const h=g.createRadialGradient(ax,T*.6,0,ax,T*.6,large*1.1);h.addColorStop(0,'rgba(255,244,205,.26)');h.addColorStop(1,'rgba(255,244,205,0)');g.fillStyle=h;g.fillRect(ax-large*1.1,0,large*2.2,T);g.restore();
     // halo et drone
