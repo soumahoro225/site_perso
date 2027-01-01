@@ -17,3 +17,4 @@ Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.co
 ## Mettre à jour les CV
 
 Après chaque remplacement des PDF dans `cv/`, changer la date `?v=AAAAMMJJ` des liens dans `index.html`, `carte.html` et `contenu.js`. Les navigateurs chargent ainsi la nouvelle version.
+- `contact/` : carte de visite virtuelle, fichiers contact (.vcf) et QR code.
