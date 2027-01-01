@@ -17,8 +17,5 @@ Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.co
 ## Mettre à jour les CV
 
 Après chaque remplacement des PDF dans `cv/`, changer la date `?v=AAAAMMJJ` des liens dans `index.html`, `carte.html` et `contenu.js`. Les navigateurs chargent ainsi la nouvelle version.
-<<<<<<< Updated upstream
 - `contact/` : carte de visite virtuelle, fichiers contact (.vcf) et QR code.
-=======
 - Cartes : relief Mapzen (AWS Terrain Tiles), occupation du sol ESA WorldCover 2021 (CC BY 4.0), limites Natural Earth et france-geojson. Images dans `visuels/cartes/`.
->>>>>>> Stashed changes
