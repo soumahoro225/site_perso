@@ -520,6 +520,8 @@ button.openLidar:focus-visible{outline-offset:3px}
 .scene[hidden]{display:none}
 .scene h2,.fluxs h2{font-size:clamp(2.3rem,3.5vw,4rem);margin:18px 0 18px}
 .scene p{color:#c3d6db;font-size:1.08rem;line-height:1.65;max-width:32em}
+.scene .vecu{margin-top:20px;font-size:1rem}
+.vecu strong{display:block;color:#fff}
 .releve{margin:26px 0 24px}
 .releve strong{display:block;font:700 clamp(1.7rem,2.3vw,2.5rem)/1.2 var(--head);letter-spacing:-.04em;color:#fff;font-variant-numeric:tabular-nums}
 .releve span{font-size:.92rem;color:#a5bfca}
@@ -654,6 +656,7 @@ button.openLidar:focus-visible{outline-offset:3px}
     <div class="kicker" data-en="Surveying">Topographie</div>
     <h2 data-en="From point cloud to building.">Du nuage de points au bâtiment.</h2>
     <p data-en="Each surveyed point has a position in X, Y and Z. Together, they rebuild the façade, the roof and the surroundings.">Chaque point levé a une position en X, Y et Z. Ensemble, ils reconstituent la façade, la toiture et les abords.</p>
+    <p class="vecu"><strong data-en="I have practised drone photogrammetry">J’ai pratiqué la photogrammétrie par drone</strong><span data-en="At CGE SOLAM in Abidjan (2015 – 2018), then during my engineering degree at ESAT in Tunis (2018 – 2021).">Chez CGE SOLAM à Abidjan (2015 – 2018), puis pendant mon cycle ingénieur à l’ESAT de Tunis (2018 – 2021).</span></p>
     <p class="releve"><strong id="points">0 points</strong><span data-en="Fictional building. Drag to rotate it.">Bâtiment fictif. Faites-le tourner avec le doigt ou la souris.</span></p>
     <div id="modes" role="group" aria-label="Animation"><button type="button" data-m="0" aria-pressed="true" data-en="Point cloud">Nuage de points</button><button type="button" data-m="1" aria-pressed="false" data-en="Drone, orthophoto, 3D">Drone, orthophoto, 3D</button></div>
     <button type="button" class="action ghost" id="rebatir"><span data-en="Replay">Rejouer</span></button>
