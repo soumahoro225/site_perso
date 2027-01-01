@@ -378,17 +378,26 @@ button.openLidar:focus-visible{outline-offset:3px}
 
 .byline strong{white-space:nowrap}
 .clients{display:grid;gap:14px;margin:0}
-.clients>div{display:grid;grid-template-columns:118px auto;align-items:center}
+.clients{flex:0 1 760px;min-width:0}
+.clients>div{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:center}
 .clients dt{font:400 .81rem var(--mono);color:#9bb7c1;text-transform:uppercase;letter-spacing:.11em}
 .clients dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .logo{display:flex;align-items:center;justify-content:center;gap:8px;height:60px;padding:0 15px;border-radius:8px;background:#fff;color:#0a4180;font:800 1.05rem var(--head);letter-spacing:-.02em}
 .logo img{display:block;width:auto;height:34px}
 .logo .h{height:48px}
+.logo{flex:none}
+.clients .file{display:block;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.ruban{display:flex;width:max-content;animation:ruban var(--duree) linear infinite}
+.ruban>span{display:flex;gap:8px;padding-right:8px}
+.emp .ruban{animation-direction:reverse}
+.file:hover .ruban,.file.pause .ruban,.file.loin .ruban{animation-play-state:paused}
+@keyframes ruban{to{transform:translateX(calc(-1*var(--pas)))}}
 @media(max-width:1240px){
 .proof{flex-direction:column;align-items:flex-start;gap:20px}
+.clients{flex:none;width:100%}
 }
 @media(max-width:860px){
-.clients>div{grid-template-columns:1fr;gap:6px}
+.clients>div{grid-template-columns:minmax(0,1fr);gap:6px}
 }
 @media(max-width:570px){.logo{height:54px;padding:0 11px}.logo img{height:29px}.logo .h{height:44px}}
 /* Animations */
@@ -591,7 +600,7 @@ button.openLidar:focus-visible{outline-offset:3px}
  </div>
  <div class="frame proof">
   <div class="byline"><img src="visuels/portrait-accueil.webp" alt="Ibrahim SOUMAHORO" width="52" height="52"><div><strong data-en="Over 8 years of experience">Plus de 8 ans d’expérience</strong><span data-en="France, Tunisia and Côte d’Ivoire">France, Tunisie et Côte d’Ivoire</span></div></div>
-  <dl class="clients"><div><dt data-en="Clients">Clients</dt><dd><span class="logo"><img class="h" src="visuels/logos/paris-la-defense.webp" alt="Paris La Défense" title="Paris La Défense"></span><span class="logo"><img src="visuels/logos/idex.svg" alt="IDEX" title="IDEX"></span><span class="logo"><img src="visuels/logos/niort-agglo.svg" alt="Niort Agglo" title="Niort Agglo"></span><span class="logo"><img src="visuels/logos/valenciennes.webp" alt="Agglomération de Valenciennes" title="Agglomération de Valenciennes" data-alt="Greater Valenciennes authority"></span><span class="logo"><img src="visuels/logos/tenergie.webp" alt="Tenergie" title="Tenergie"></span></dd></div><div><dt data-en="Employers">Employeurs</dt><dd><span class="logo"><img class="h" src="visuels/logos/omea.webp" alt="Cabinet d’ingénierie et de conseils OMÉA" title="Cabinet d’ingénierie et de conseils OMÉA" data-alt="OMÉA, engineering and consulting firm"></span><span class="logo"><img class="h" src="visuels/logos/agile.webp" alt="Agence de gestion de l’immobilier de l’État" title="Agence de gestion de l’immobilier de l’État" data-alt="French State property management agency"></span><span class="logo"><img class="h" src="visuels/logos/groupe-nat.webp" alt="Bureau d’études techniques Groupe NAT" title="Bureau d’études techniques Groupe NAT" data-alt="Groupe NAT, technical design office"></span><span class="logo"><img class="h" src="visuels/logos/solam.svg" alt="Cabinet de géomètre expert SOLAM" title="Cabinet de géomètre expert SOLAM" data-alt="SOLAM, licensed land surveying firm"><span aria-hidden="true">CGE SOLAM</span></span></dd></div></dl>
+  <dl class="clients"><div><dt data-en="Clients">Clients</dt><dd><span class="logo"><img class="h" src="visuels/logos/paris-la-defense.webp" alt="Paris La Défense" title="Paris La Défense"></span><span class="logo"><img src="visuels/logos/idex.svg" alt="IDEX" title="IDEX"></span><span class="logo"><img src="visuels/logos/niort-agglo.svg" alt="Niort Agglo" title="Niort Agglo"></span><span class="logo"><img src="visuels/logos/valenciennes.webp" alt="Agglomération de Valenciennes" title="Agglomération de Valenciennes" data-alt="Greater Valenciennes authority"></span><span class="logo"><img src="visuels/logos/tenergie.webp" alt="Tenergie" title="Tenergie"></span></dd></div><div class="emp"><dt data-en="Employers">Employeurs</dt><dd><span class="logo"><img class="h" src="visuels/logos/omea.webp" alt="Cabinet d’ingénierie et de conseils OMÉA" title="Cabinet d’ingénierie et de conseils OMÉA" data-alt="OMÉA, engineering and consulting firm"></span><span class="logo"><img class="h" src="visuels/logos/agile.webp" alt="Agence de gestion de l’immobilier de l’État" title="Agence de gestion de l’immobilier de l’État" data-alt="French State property management agency"></span><span class="logo"><img class="h" src="visuels/logos/groupe-nat.webp" alt="Bureau d’études techniques Groupe NAT" title="Bureau d’études techniques Groupe NAT" data-alt="Groupe NAT, technical design office"></span><span class="logo"><img class="h" src="visuels/logos/solam.svg" alt="Cabinet de géomètre expert SOLAM" title="Cabinet de géomètre expert SOLAM" data-alt="SOLAM, licensed land surveying firm"><span aria-hidden="true">CGE SOLAM</span></span></dd></div></dl>
  </div>
  </section>
  <section class="film" id="video"><div class="frame">
@@ -949,6 +958,16 @@ $('#next').onclick=()=>showCase(current+1);
 $('#projectGrid').onclick=e=>{let x=e.target.closest('[data-id]');if(x)showCase(+x.dataset.id)};
 function sync(){let i=work.findIndex(p=>location.hash==='#mission-'+p.key);if(i>=0)showCase(i,false);else dismiss(false)}
 window.addEventListener('popstate',sync);
+/* Références : deux rubans de logos, arrêtés au survol ou d'un appui */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)all('.clients dd').forEach(dd=>{
+ const serie=document.createElement('span'),ruban=document.createElement('div');serie.append(...dd.childNodes);ruban.className='ruban';ruban.append(serie);dd.append(ruban);dd.classList.add('file');
+ const regler=()=>{const w=serie.getBoundingClientRect().width;if(!w)return;const n=Math.ceil(dd.clientWidth/w)+1;
+  while(ruban.children.length<n){const c=serie.cloneNode(true);c.ariaHidden='true';c.querySelectorAll('img').forEach(x=>{x.alt='';x.removeAttribute('data-alt')});ruban.append(c)}
+  ruban.style.setProperty('--pas',w+'px');ruban.style.setProperty('--duree',w/32+'s')};
+ const o=new ResizeObserver(regler);o.observe(dd);o.observe(serie);
+ new IntersectionObserver(([e])=>dd.classList.toggle('loin',!e.isIntersecting)).observe(dd);
+ dd.onclick=()=>dd.classList.toggle('pause');
+});
 all('a[href^="#mission-"]').forEach(a=>a.onclick=e=>{const i=work.findIndex(p=>'#mission-'+p.key===a.getAttribute('href'));if(i>=0){e.preventDefault();showCase(i)}});
 let timer=0;
 $('#copyMail').onclick=async()=>{
