@@ -8,7 +8,7 @@ Portfolio d'un ingénieur géomaticien et topographe : https://ibrahsoumahoro.co
 - `demos.js` : démonstrations interactives, sur données fictives.
 - `fond.js` : contours des pays, simplifiés depuis Natural Earth (domaine public).
 - `polices/` : Red Hat Display et Red Hat Text, avec leurs licences.
-- Charte bleu marine et magenta depuis le 1er janvier 2027. La charte « Clair et bleu » est au commit 1b53459, la charte vert et jaune au commit f626231.
+- Charte ivoire, vert sapin et cuivre (Playfair Display, DM Sans, Manrope) depuis le 1er janvier 2027. Chartes précédentes : bleu marine et magenta au commit 24c580a, « Clair et bleu » au commit 1b53459, vert et jaune au commit f626231.
 - `video/` : présentation, avec voix et musique en français et muette en anglais.
 - `cv/` : CV en français et en anglais.
 - `visuels/` : captures anonymisées et schéma.
