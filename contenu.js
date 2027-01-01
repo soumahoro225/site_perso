@@ -77,6 +77,7 @@ const P=[
 },
 {
 "id": "terrains-solaires",
+"kf": [["16 982", "16,982", "parcelles de l’État analysées", "state-owned parcels analysed"], ["242", "242", "sites identifiés", "sites identified"], ["20", "20", "parcelles retenues sans contrainte environnementale", "parcels shortlisted with no environmental constraint"]],
 "img": ["plateforme-solaire-fr", "plateforme-solaire-en", "Plateforme des parcelles retenues. Reconstitution, données fictives.", "Web map of the shortlisted parcels. Recreated view, fictional data.", 1920, 1000],
 "img2": ["collecte-solaire-fr", "collecte-solaire-en", "Les cinq sources collectées. Couches dessinées à titre d’illustration.", "The five data sources collected. Layers drawn for illustration.", 1920, 1000],
 "client": ["AGILE, Agence de gestion de l’immobilier de l’État français", "AGILE, the French State’s property management agency"],
@@ -115,7 +116,7 @@ const P=[
 },
 {
 "id": "migration-geodatabase",
-"kf": [["3 104", "3,104", "objets de données", "data objects"], ["44", "44", "schémas", "schemas"], ["9 551", "9,551", "droits effectifs", "effective privileges"]],
+"kf": [["3 104", "3,104", "objets de données", "data objects"], ["50", "50", "schémas migrés", "schemas migrated"], ["9 551", "9,551", "droits effectifs", "effective privileges"]],
 "img": ["migration-fr", "migration-en", "Schéma de la migration.", "Migration diagram.", 1920, 856],
 "client": ["Niort Agglo", "Niort Agglo"],
 "role": ["Consultant SIG senior et référent technique, Cabinet d’ingénierie et de conseils OMÉA", "Senior GIS consultant and technical lead, OMÉA, engineering and consulting firm"],
@@ -851,7 +852,7 @@ const parts=p=>{const a=tx(p),L=en?['The need','My contribution','Outcome']:['Le
 const rows=A=>A.map(x=>`<li><span>${x[+en]}</span><div><b>${x[2+en]}</b>${x[4+en]}</div></li>`).join('');
 function words(){document.documentElement.lang=en?'en':'fr';document.title=en?'Ibrahim SOUMAHORO, senior GIS consultant and land surveyor':'Ibrahim SOUMAHORO, consultant SIG senior et topographe';
 for(const n of document.querySelectorAll('[data-en]')){n.dataset.fr??=n.textContent;n.textContent=en?n.dataset.en:n.dataset.fr}
-for(const a of document.querySelectorAll('.cv'))a.href='cv/Ibrahim-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf?v=20270101';
+for(const a of document.querySelectorAll('.cv'))a.href='cv/Ibrahim-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf?v=20270101b';
 $('lang').textContent=en?'FR':'EN';$('lang').setAttribute('aria-label',en?'Passer en français':'Switch to English');
 $('q').placeholder=en?'Search a project, place or tool':'Rechercher un projet, un lieu, un outil';$('q').setAttribute('aria-label',$('q').placeholder);
 $('s').innerHTML=S.map(s=>`<div><h3>${s[+en]}</h3><p>${s[2+en]}</p></div>`).join('');$('xp').innerHTML=rows(X);$('ed').innerHTML=rows(D)}
