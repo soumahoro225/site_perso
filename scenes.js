@@ -251,7 +251,7 @@ function globe(){
   // trajets en arc
   arcs.forEach((ar,j)=>{const m=doux(borne(pos-j,0,1));if(m<=0)return;g.strokeStyle='#ffcf30';g.lineWidth=3;g.lineCap='round';g.beginPath();let fin;ar.forEach((v,n)=>{const h=n/(ar.length-1);if(h>m)return;const p=P(v,1+Math.sin(h*Math.PI)*.09);n?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]);fin=p});g.globalAlpha=z>3?.55:1;g.stroke();g.globalAlpha=1;if(m<1&&fin){g.fillStyle='#fff';g.beginPath();g.arc(fin[0],fin[1],5,0,7);g.fill()}});
   const fm=borne((pos-2.55)/.45,0,1);
-  const marque=(lo,la,nom,fort,sens,al)=>{const p=P(vec(lo,la));if(p[2]<.05||al<=0)return;g.globalAlpha=al;g.fillStyle=fort?'#ffcf30':'#fff';g.strokeStyle='#07232c';g.lineWidth=2.5;g.beginPath();g.arc(p[0],p[1],fort?7:5,0,7);g.fill();g.stroke();
+  const marque=(lo,la,nom,fort,sens,al)=>{const p=P(vec(lo,la));al*=borne((H-26-p[1])/18,0,1);if(p[2]<.05||al<=0)return;g.globalAlpha=al;g.fillStyle=fort?'#ffcf30':'#fff';g.strokeStyle='#07232c';g.lineWidth=2.5;g.beginPath();g.arc(p[0],p[1],fort?7:5,0,7);g.fill();g.stroke();
    police(g,W<420?13.5:15);const w=g.measureText(nom).width+16,x=sens<0?p[0]-w-12:p[0]+12,y=p[1]-13+(sens<0?10:-4);g.fillStyle='#071e2bdd';rond(g,borne(x,4,W-w-4),y,w,26,6);g.fill();g.fillStyle='#fff';g.textAlign='left';g.fillText(nom,borne(x,4,W-w-4)+8,y+18);g.globalAlpha=1};
   LIEUX.slice(0,3).forEach((l,j)=>marque(...l.c,l.n[0],j===Math.round(pos),1,Math.min(j<=pos+.3?1:.0,1-fm)));
   MISSIONS.forEach(m=>marque(m[0],m[1],m[2],1,m[3],fm));

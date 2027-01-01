@@ -378,23 +378,19 @@ button.openLidar:focus-visible{outline-offset:3px}
 
 .byline strong{white-space:nowrap}
 .clients{display:grid;gap:14px;margin:0}
-.clients>div{display:grid;grid-template-columns:118px auto;align-items:baseline}
+.clients>div{display:grid;grid-template-columns:118px auto;align-items:center}
 .clients dt{font:400 .81rem var(--mono);color:#9bb7c1;text-transform:uppercase;letter-spacing:.11em}
-.clients dd{margin:0;display:flex;flex-wrap:wrap;gap:6px 28px}
-.clients strong{font:700 clamp(1rem,1.1vw,1.15rem)/1.35 var(--head);letter-spacing:-.035em;color:#fff;white-space:nowrap}
-.clients .emp dd{display:grid;grid-template-columns:repeat(2,auto);justify-content:start}
-.clients .emp strong{font-size:1rem;color:#b9cdd4}
+.clients dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.logo{display:flex;align-items:center;justify-content:center;gap:8px;height:60px;padding:0 15px;border-radius:8px;background:#fff;color:#0a4180;font:800 1.05rem var(--head);letter-spacing:-.02em}
+.logo img{display:block;width:auto;height:34px}
+.logo .h{height:48px}
 @media(max-width:1240px){
 .proof{flex-direction:column;align-items:flex-start;gap:20px}
 }
 @media(max-width:860px){
 .clients>div{grid-template-columns:1fr;gap:6px}
-.clients dd{gap:4px 22px}
 }
-@media(max-width:740px){
-.clients .emp dd{grid-template-columns:1fr}
-}
-@media(max-width:365px){.clients strong,.clients .emp strong{font-size:.9rem;letter-spacing:-.045em}}
+@media(max-width:570px){.logo{height:54px;padding:0 11px}.logo img{height:29px}.logo .h{height:44px}}
 /* Animations */
 .visual.scan>img{opacity:0}
 .visual .nuage{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -541,7 +537,7 @@ button.openLidar:focus-visible{outline-offset:3px}
 .chronicle article{transition:background .4s;margin-left:-10px;padding-left:10px}
 .chronicle article.ici{background:linear-gradient(90deg,#c6e2dc,#c6e2dc00)}
 @media(max-width:1000px){.fluxGrid{grid-template-columns:1fr 1fr}}
-@media(max-width:800px){.scene,.bio,.history{grid-template-columns:minmax(0,1fr);gap:22px}.bio{gap:0}.globe{position:static}.history{gap:34px}#nuage{height:clamp(340px,96vw,560px)}}
+@media(max-width:800px){.scene,.bio,.history{grid-template-columns:minmax(0,1fr);gap:22px}.bio{gap:0}.globe{position:static;top:auto}.history{gap:34px}#nuage{height:clamp(340px,96vw,560px)}}
 @media(max-width:640px){.fluxGrid{grid-template-columns:1fr;gap:34px}.fluxGrid canvas{height:270px}.etapes{grid-template-columns:1fr 1fr}.globe canvas{height:92vw}}
 @media(max-width:570px){.chronicle{padding-left:44px}.pillars article{display:grid;grid-template-columns:104px 1fr;column-gap:18px;align-content:center;border-top:2px solid var(--green);padding-top:14px}.croquis{width:104px;margin:0;grid-row:1/3;align-self:center;stroke-width:3.4}.pillars h3{border:0;padding:0}.pillars p{margin-top:3px}.rescan{min-height:44px;width:44px;justify-content:center;top:0;left:4%;padding:0}.rescan span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}}
 </style>
@@ -595,7 +591,7 @@ button.openLidar:focus-visible{outline-offset:3px}
  </div>
  <div class="frame proof">
   <div class="byline"><img src="visuels/portrait-accueil.webp" alt="Ibrahim SOUMAHORO" width="52" height="52"><div><strong data-en="Over 8 years of experience">Plus de 8 ans d’expérience</strong><span data-en="France, Tunisia and Côte d’Ivoire">France, Tunisie et Côte d’Ivoire</span></div></div>
-  <dl class="clients"><div><dt data-en="Clients">Clients</dt><dd><strong>Paris La Défense</strong><strong>IDEX</strong><strong>Niort Agglo</strong><strong data-en="Greater Valenciennes authority">Agglomération de Valenciennes</strong><strong>Tenergie</strong></dd></div><div class="emp"><dt data-en="Employers">Employeurs</dt><dd><strong data-en="OMÉA, engineering and consulting firm">Cabinet d’ingénierie et de conseils OMÉA</strong><strong data-en="French State property management agency">Agence de gestion de l’immobilier de l’État</strong><strong data-en="Groupe NAT, technical design office">Bureau d’études techniques Groupe NAT</strong><strong data-en="SOLAM, licensed land surveying firm">Cabinet de géomètre expert SOLAM</strong></dd></div></dl>
+  <dl class="clients"><div><dt data-en="Clients">Clients</dt><dd><span class="logo"><img class="h" src="visuels/logos/paris-la-defense.webp" alt="Paris La Défense" title="Paris La Défense"></span><span class="logo"><img src="visuels/logos/idex.svg" alt="IDEX" title="IDEX"></span><span class="logo"><img src="visuels/logos/niort-agglo.svg" alt="Niort Agglo" title="Niort Agglo"></span><span class="logo"><img src="visuels/logos/valenciennes.webp" alt="Agglomération de Valenciennes" title="Agglomération de Valenciennes" data-alt="Greater Valenciennes authority"></span><span class="logo"><img src="visuels/logos/tenergie.webp" alt="Tenergie" title="Tenergie"></span></dd></div><div><dt data-en="Employers">Employeurs</dt><dd><span class="logo"><img class="h" src="visuels/logos/omea.webp" alt="Cabinet d’ingénierie et de conseils OMÉA" title="Cabinet d’ingénierie et de conseils OMÉA" data-alt="OMÉA, engineering and consulting firm"></span><span class="logo"><img class="h" src="visuels/logos/agile.webp" alt="Agence de gestion de l’immobilier de l’État" title="Agence de gestion de l’immobilier de l’État" data-alt="French State property management agency"></span><span class="logo"><img class="h" src="visuels/logos/groupe-nat.webp" alt="Bureau d’études techniques Groupe NAT" title="Bureau d’études techniques Groupe NAT" data-alt="Groupe NAT, technical design office"></span><span class="logo"><img class="h" src="visuels/logos/solam.svg" alt="Cabinet de géomètre expert SOLAM" title="Cabinet de géomètre expert SOLAM" data-alt="SOLAM, licensed land surveying firm"><span aria-hidden="true">CGE SOLAM</span></span></dd></div></dl>
  </div>
  </section>
  <section class="film" id="video"><div class="frame">
@@ -973,6 +969,7 @@ function translate(){
  document.documentElement.lang=en?'en':'fr';document.title='Ibrahim SOUMAHORO · '+t('Consultant SIG senior et ingénieur géomaticien','Senior GIS consultant and geomatics engineer');
  document.querySelectorAll('[data-en]').forEach(x=>{x.dataset.fr??=x.textContent;x.textContent=en?x.dataset.en:x.dataset.fr});
  $('.brand').ariaLabel=t('Ibrahim SOUMAHORO, accueil','Ibrahim SOUMAHORO, home');
+ all('.logo [data-alt]').forEach(x=>{x.dataset.fr??=x.alt;x.alt=x.title=t(x.dataset.fr,x.dataset.alt)});
  $('#lang').ariaLabel=t('Switch to English','Passer en français');$('#nuage').ariaLabel=t('Bâtiment reconstitué en nuage de points','Building rebuilt as a point cloud');$('.globe .etapes').ariaLabel=t('Étapes du parcours','Career steps');$('#territoire .etapes').ariaLabel=t('Étapes de la scène','Scene steps');$('#criteres').ariaLabel=t('Carte fictive des terrains filtrés par critère','Fictional map of plots filtered by criterion');$('#copyMail').ariaLabel=t('Copier l’adresse e-mail','Copy email');$('#closeCase').ariaLabel=t('Fermer','Close');
  all('[data-p]').forEach(a=>a.href=page(a.dataset.p));film();
  all('.cv').forEach(a=>a.href='cv/Ibrahim-Soumahoro-CV-'+(en?'EN':'FR')+'.pdf?v=20261230');
@@ -983,7 +980,7 @@ translate();sync();
 Mouvement.croquis();Mouvement.cheminement();Mouvement.courbes($('#contact'));
 
 </script>
-<script src="scenes.js?v=20261231f"></script>
+<script src="scenes.js?v=20270101"></script>
 <script src="territoire.js?v=20261231b"></script>
 
 </body></html>
