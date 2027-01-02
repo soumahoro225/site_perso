@@ -179,6 +179,7 @@ footer .sectionHead{margin-bottom:34px}
 #feedback{font-size:.875rem}
 .end{margin-top:76px;padding-top:24px;border-top:1px solid #416d5c;color:#d0dacc;font-size:.87rem}
 .end a{min-height:40px;line-height:40px}
+.sig{display:block;font:400 1.75rem/1.25 var(--titre);letter-spacing:-.03em;color:#f6f5f0;margin-bottom:8px;white-space:nowrap}.sig em{color:#e0a983}.end{flex-wrap:wrap;gap:14px 24px}
 .panelOn{overflow:hidden}
 dialog{background:#f6f5f0;color:var(--ink);width:min(1120px,93vw);max-width:100%;max-height:91svh;border:0;border-radius:0;box-shadow:0 24px 80px #20252240;padding:0;overscroll-behavior:contain}
 dialog::backdrop{background:#173d32e3;backdrop-filter:blur(8px)}
@@ -795,8 +796,8 @@ main .section .kicker,.chiffres .kicker{color:#173d32}
    <a class="action yellow cv" href="cv/Ibrahim-Soumahoro-CV-FR.pdf?v=20270102a" download><svg class="ico"><use href="#file"/></svg><span data-en="Download CV">Télécharger mon CV</span><small>PDF</small></a>
   </div>
  </div>
- <div class="end"><span>© Ibrahim SOUMAHORO</span><a href="#accueil" data-en="Back to top">Retour en haut</a></div>
-</div></footer>
+ <div class="end"><div><b class="sig" aria-hidden="true">Ibrahim <em>SOUMAHORO</em></b>© <span class="an">2027</span> Ibrahim SOUMAHORO. <span data-en="All rights reserved.">Tous droits réservés.</span></div><a href="#accueil" data-en="Back to top">Retour en haut</a></div>
+</div></footer><script>document.querySelector('.an').textContent=Math.max(2027,new Date().getFullYear())</script>
 <dialog id="caseDialog" aria-labelledby="caseTitle">
  <div class="caseBar"><span id="casePos"></span><div><button id="prev" data-en="Previous">Précédent</button><button id="next" data-en="Next">Suivant</button><button id="closeCase" aria-label="Fermer"><svg class="ico"><use href="#close"/></svg></button></div></div>
  <div id="caseBody"></div>
